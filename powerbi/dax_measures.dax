@@ -1,0 +1,49 @@
+// USDA nutrition data audit: Power BI measures
+// Tables from data/results:
+//   foods (one row per food), rule_failures (one row per food and failed rule), rules,
+//   energy_at_4_9_4, cross_check_energy
+// Relationships: foods[fdc_id] -> rule_failures[fdc_id]; rules[rule] -> rule_failures[rule]
+
+Foods Checked =
+COUNTROWS ( foods )
+
+Foods Failing =
+DISTINCTCOUNT ( rule_failures[fdc_id] )
+
+Failure Rate % =
+DIVIDE ( [Foods Failing], [Foods Checked] )
+
+Foods Unexplained =
+CALCULATE ( DISTINCTCOUNT ( rule_failures[fdc_id] ), rule_failures[explanation] = "Unexplained" )
+
+Foods Explained =
+[Foods Failing] - [Foods Unexplained]
+
+Share Explained % =
+DIVIDE ( [Foods Explained], [Foods Failing] )
+
+// ---------- 4-9-4 recalculation ----------
+
+Foods Recalculated =
+COUNTROWS ( energy_at_4_9_4 )
+
+Recalculated Off by 10%+ =
+CALCULATE ( COUNTROWS ( energy_at_4_9_4 ), energy_at_4_9_4[off_by_more_than_10pct] = TRUE () )
+
+Recalculated Off % =
+DIVIDE ( [Recalculated Off by 10%+], [Foods Recalculated] )
+
+// ---------- Database cross-check ----------
+
+Single-Ingredient Pairs =
+COUNTROWS ( cross_check_energy )
+
+Pairs Differing 10%+ =
+CALCULATE ( COUNTROWS ( cross_check_energy ), ABS ( cross_check_energy[kcal_diff_pct] ) > 10 )
+
+Pairs Explained by 4-9-4 =
+CALCULATE (
+    COUNTROWS ( cross_check_energy ),
+    ABS ( cross_check_energy[kcal_diff_pct] ) > 10,
+    cross_check_energy[survey_uses_4_9_4] = TRUE ()
+)

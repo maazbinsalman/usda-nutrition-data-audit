@@ -1,0 +1,202 @@
+database,fdc_id,description,rule,rule_name,severity,detail,explanation
+SR Legacy,167715,"Cereals ready-to-eat, POST, Shredded Wheat n' Bran, spoon-size",R1,"Energy matches protein, fat, carbs and alcohol",error,"339 kcal listed, 385 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+SR Legacy,167724,"Millet, puffed",R1,"Energy matches protein, fat, carbs and alcohol",error,"354 kcal listed, 403 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+SR Legacy,167749,"Lemon peel, raw",R1,"Energy matches protein, fat, carbs and alcohol",error,"47 kcal listed, 73 expected",Explained: high fibre gives little energy
+SR Legacy,167806,Baobab powder,R1,"Energy matches protein, fat, carbs and alcohol",error,"250 kcal listed, 303 expected",Explained: high fibre gives little energy
+SR Legacy,169269,"Potato salad, home-prepared",R1,"Energy matches protein, fat, carbs and alcohol",error,"143 kcal listed, 129 expected",Unexplained
+SR Legacy,169882,"Chewing gum, sugarless",R1,"Energy matches protein, fat, carbs and alcohol",error,"268 kcal listed, 383 expected",Explained: sweeteners or sugar alcohols give little energy
+SR Legacy,170260,"Frozen novelties, KLONDIKE, SLIM-A-BEAR Fudge Bar, 98% fat free, no sugar added",R1,"Energy matches protein, fat, carbs and alcohol",error,"124 kcal listed, 154 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+SR Legacy,170267,"Frozen novelties, Sugar Free, CREAMSICLE Pops",R1,"Energy matches protein, fat, carbs and alcohol",error,"49 kcal listed, 74 expected",Explained: sweeteners or sugar alcohols give little energy
+SR Legacy,170269,"Ice creams, BREYERS, 98% Fat Free Chocolate",R1,"Energy matches protein, fat, carbs and alcohol",error,"136 kcal listed, 156 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+SR Legacy,170447,"Potatoes, au gratin, dry mix, unprepared",R1,"Energy matches protein, fat, carbs and alcohol",error,"314 kcal listed, 366 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+SR Legacy,170661,"Ice creams, BREYERS, 98% Fat Free Vanilla",R1,"Energy matches protein, fat, carbs and alcohol",error,"137 kcal listed, 155 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+SR Legacy,170677,"Syrups, chocolate, HERSHEY'S Sugar free, Genuine Chocolate Flavored, Lite Syrup",R1,"Energy matches protein, fat, carbs and alcohol",error,"43 kcal listed, 87 expected",Explained: sweeteners or sugar alcohols give little energy
+SR Legacy,170679,"Sweetener, herbal extract powder from Stevia leaf",R1,"Energy matches protein, fat, carbs and alcohol",error,"0 kcal listed, 400 expected",Explained: sweeteners or sugar alcohols give little energy
+SR Legacy,171650,"Cereals ready-to-eat, POST Raisin Bran Cereal",R1,"Energy matches protein, fat, carbs and alcohol",error,"324 kcal listed, 360 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+SR Legacy,171887,"Cocoa mix, NESTLE, Rich Chocolate Hot Cocoa Mix",R1,"Energy matches protein, fat, carbs and alcohol",error,"400 kcal listed, 447 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+SR Legacy,172237,"Vinegar, distilled",R1,"Energy matches protein, fat, carbs and alcohol",error,"18 kcal listed, 0 expected",Explained: standard energy factors don't apply
+SR Legacy,172240,"Vinegar, red wine",R1,"Energy matches protein, fat, carbs and alcohol",error,"19 kcal listed, 1 expected",Explained: standard energy factors don't apply
+SR Legacy,172241,"Vinegar, balsamic",R1,"Energy matches protein, fat, carbs and alcohol",error,"88 kcal listed, 70 expected",Explained: standard energy factors don't apply
+SR Legacy,172243,"Seasoning mix, dry, taco, original",R1,"Energy matches protein, fat, carbs and alcohol",error,"322 kcal listed, 250 expected",Unexplained
+SR Legacy,172683,"Bread, reduced-calorie, oat bran, toasted",R1,"Energy matches protein, fat, carbs and alcohol",error,"239 kcal listed, 269 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+SR Legacy,172987,"Cereals ready-to-eat, QUAKER, Shredded Wheat, bagged cereal",R1,"Energy matches protein, fat, carbs and alcohol",error,"348 kcal listed, 387 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+SR Legacy,172988,"Cereals ready-to-eat, SUN COUNTRY, KRETSCHMER Wheat Germ, Regular",R1,"Energy matches protein, fat, carbs and alcohol",error,"366 kcal listed, 409 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+SR Legacy,173017,"Cereals ready-to-eat, NATURE'S PATH, Organic FLAX PLUS flakes",R1,"Energy matches protein, fat, carbs and alcohol",error,"350 kcal listed, 398 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+SR Legacy,173018,"Cereals ready-to-eat, BARBARA'S PUFFINS, original",R1,"Energy matches protein, fat, carbs and alcohol",error,"333 kcal listed, 399 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+SR Legacy,173237,"Beverages, Orange-flavor drink, breakfast type, low calorie, powder",R1,"Energy matches protein, fat, carbs and alcohol",error,"217 kcal listed, 358 expected",Explained: sweeteners or sugar alcohols give little energy
+SR Legacy,173469,"Vinegar, cider",R1,"Energy matches protein, fat, carbs and alcohol",error,"21 kcal listed, 4 expected",Explained: standard energy factors don't apply
+SR Legacy,173755,Carob flour,R1,"Energy matches protein, fat, carbs and alcohol",error,"222 kcal listed, 380 expected",Explained: high fibre gives little energy
+SR Legacy,173886,"Cereals ready-to-eat, QUAKER, QUAKER CRUNCHY BRAN",R1,"Energy matches protein, fat, carbs and alcohol",error,"331 kcal listed, 397 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+SR Legacy,173888,"Cereals ready-to-eat, POST Bran Flakes",R1,"Energy matches protein, fat, carbs and alcohol",error,"328 kcal listed, 380 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+SR Legacy,173910,"Cereals ready-to-eat, POST, Shredded Wheat, original big biscuit",R1,"Energy matches protein, fat, carbs and alcohol",error,"337 kcal listed, 379 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+SR Legacy,173911,"Cereals ready-to-eat, POST, Shredded Wheat, original spoon-size",R1,"Energy matches protein, fat, carbs and alcohol",error,"351 kcal listed, 392 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+SR Legacy,174124,"Beverages, Cocoa mix, NESTLE, Hot Cocoa Mix Rich Chocolate With Marshmallows",R1,"Energy matches protein, fat, carbs and alcohol",error,"400 kcal listed, 446 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+SR Legacy,174635,"Cereals ready-to-eat, SUN COUNTRY, KRETSCHMER Toasted Wheat Bran",R1,"Energy matches protein, fat, carbs and alcohol",error,"200 kcal listed, 355 expected",Explained: high fibre gives little energy
+SR Legacy,174639,"Cereals ready-to-eat, UNCLE SAM CEREAL",R1,"Energy matches protein, fat, carbs and alcohol",error,"346 kcal listed, 431 expected",Explained: high fibre gives little energy
+SR Legacy,175231,SILK Original Creamer,R1,"Energy matches protein, fat, carbs and alcohol",error,"100 kcal listed, 87 expected",Unexplained
+FNDDS,2705587,"Cocoa powder, not reconstituted",R1,"Energy matches protein, fat, carbs and alcohol",error,"228 kcal listed, 433 expected",Explained: high fibre gives little energy
+FNDDS,2707391,"Baked beans, vegetarian",R1,"Energy matches protein, fat, carbs and alcohol",error,"94 kcal listed, 107 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2707635,"Bread, reduced calorie and/or high fiber, white or NFS",R1,"Energy matches protein, fat, carbs and alcohol",error,"207 kcal listed, 234 expected",Explained: sweeteners or sugar alcohols give little energy
+FNDDS,2707636,"Bread, reduced calorie and/or high fiber, white or NFS, toasted",R1,"Energy matches protein, fat, carbs and alcohol",error,"227 kcal listed, 258 expected",Explained: sweeteners or sugar alcohols give little energy
+FNDDS,2707637,"Bread, reduced calorie and/or high fiber, white or NFS, with fruit and/or nuts",R1,"Energy matches protein, fat, carbs and alcohol",error,"222 kcal listed, 250 expected",Explained: sweeteners or sugar alcohols give little energy
+FNDDS,2707638,"Bread, reduced calorie and/or high fiber, white or NFS, with fruit and/or nuts, toasted",R1,"Energy matches protein, fat, carbs and alcohol",error,"244 kcal listed, 275 expected",Explained: sweeteners or sugar alcohols give little energy
+FNDDS,2707726,"Bread, wheat or cracked wheat, reduced calorie and/or high fiber",R1,"Energy matches protein, fat, carbs and alcohol",error,"207 kcal listed, 238 expected",Explained: sweeteners or sugar alcohols give little energy
+FNDDS,2707727,"Bread, wheat or cracked wheat, reduced calorie and/or high fiber, toasted",R1,"Energy matches protein, fat, carbs and alcohol",error,"228 kcal listed, 262 expected",Explained: sweeteners or sugar alcohols give little energy
+FNDDS,2707780,"Bread, multigrain, reduced calorie and/or high fiber",R1,"Energy matches protein, fat, carbs and alcohol",error,"207 kcal listed, 238 expected",Explained: sweeteners or sugar alcohols give little energy
+FNDDS,2707781,"Bread, multigrain, reduced calorie and/or high fiber, toasted",R1,"Energy matches protein, fat, carbs and alcohol",error,"228 kcal listed, 262 expected",Explained: sweeteners or sugar alcohols give little energy
+FNDDS,2708191,"Baby Toddler puffs, fruit",R1,"Energy matches protein, fat, carbs and alcohol",error,"344 kcal listed, 389 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2708192,"Baby Toddler puffs, vegetable",R1,"Energy matches protein, fat, carbs and alcohol",error,"344 kcal listed, 389 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2708444,"Oat bran cereal, cooked",R1,"Energy matches protein, fat, carbs and alcohol",error,"46 kcal listed, 74 expected",Unexplained
+FNDDS,2708488,Wheat bran,R1,"Energy matches protein, fat, carbs and alcohol",error,"216 kcal listed, 358 expected",Explained: high fibre gives little energy
+FNDDS,2709168,"Lemon, raw",R1,"Energy matches protein, fat, carbs and alcohol",error,"29 kcal listed, 44 expected",Explained: high fibre gives little energy
+FNDDS,2709170,"Lime, raw",R1,"Energy matches protein, fat, carbs and alcohol",error,"30 kcal listed, 47 expected",Explained: citrus acids give less energy than carbohydrate
+FNDDS,2709183,"Lime juice, 100%, NS as to form",R1,"Energy matches protein, fat, carbs and alcohol",error,"25 kcal listed, 36 expected",Explained: citrus acids give less energy than carbohydrate
+FNDDS,2709184,"Lime juice, 100%, freshly squeezed",R1,"Energy matches protein, fat, carbs and alcohol",error,"25 kcal listed, 36 expected",Explained: citrus acids give less energy than carbohydrate
+FNDDS,2709196,"Apple, dried",R1,"Energy matches protein, fat, carbs and alcohol",error,"243 kcal listed, 270 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709197,"Apricot, dried",R1,"Energy matches protein, fat, carbs and alcohol",error,"241 kcal listed, 269 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709198,"Blueberries, dried",R1,"Energy matches protein, fat, carbs and alcohol",error,"317 kcal listed, 352 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709201,"Currants, dried",R1,"Energy matches protein, fat, carbs and alcohol",error,"290 kcal listed, 324 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709203,Date,R1,"Energy matches protein, fat, carbs and alcohol",error,"282 kcal listed, 313 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709207,"Peach, dried",R1,"Energy matches protein, fat, carbs and alcohol",error,"239 kcal listed, 267 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709208,"Pear, dried",R1,"Energy matches protein, fat, carbs and alcohol",error,"262 kcal listed, 292 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709211,"Prune, dried",R1,"Energy matches protein, fat, carbs and alcohol",error,"240 kcal listed, 268 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709212,Raisins,R1,"Energy matches protein, fat, carbs and alcohol",error,"299 kcal listed, 333 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709248,"Passion fruit, raw",R1,"Energy matches protein, fat, carbs and alcohol",error,"97 kcal listed, 109 expected",Explained: high fibre gives little energy
+FNDDS,2709269,Tamarind,R1,"Energy matches protein, fat, carbs and alcohol",error,"239 kcal listed, 267 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709276,"Bluberries, canned",R1,"Energy matches protein, fat, carbs and alcohol",error,"88 kcal listed, 98 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709351,Vinegar,R1,"Energy matches protein, fat, carbs and alcohol",error,"21 kcal listed, 4 expected",Explained: standard energy factors don't apply
+FNDDS,2709560,"Plantain, raw",R1,"Energy matches protein, fat, carbs and alcohol",error,"122 kcal listed, 136 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709633,"Taro leaves, cooked",R1,"Energy matches protein, fat, carbs and alcohol",error,"68 kcal listed, 80 expected",Explained: high fibre gives little energy
+FNDDS,2709709,"Sweet potato fries, NFS",R1,"Energy matches protein, fat, carbs and alcohol",error,"192 kcal listed, 243 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709711,"Sweet potato fries, frozen",R1,"Energy matches protein, fat, carbs and alcohol",error,"192 kcal listed, 243 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709713,"Sweet potato fries, fast food / restaurant",R1,"Energy matches protein, fat, carbs and alcohol",error,"305 kcal listed, 350 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709714,"Sweet potato fries, school",R1,"Energy matches protein, fat, carbs and alcohol",error,"192 kcal listed, 243 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709715,Sweet potato tots,R1,"Energy matches protein, fat, carbs and alcohol",error,"191 kcal listed, 242 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709716,"Sweet potato tots, fast food / restaurant",R1,"Energy matches protein, fat, carbs and alcohol",error,"240 kcal listed, 288 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709717,"Sweet potato tots, school",R1,"Energy matches protein, fat, carbs and alcohol",error,"192 kcal listed, 243 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709727,Sun-dried tomatoes,R1,"Energy matches protein, fat, carbs and alcohol",error,"258 kcal listed, 306 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709734,"Ketchup, reduced sodium",R1,"Energy matches protein, fat, carbs and alcohol",error,"101 kcal listed, 115 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709783,"Corn, raw",R1,"Energy matches protein, fat, carbs and alcohol",error,"86 kcal listed, 100 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709909,"Corn, cooked, from restaurant",R1,"Energy matches protein, fat, carbs and alcohol",error,"119 kcal listed, 132 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709910,"Corn, fresh, cooked, no added fat",R1,"Energy matches protein, fat, carbs and alcohol",error,"86 kcal listed, 100 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709911,"Corn, frozen, cooked, no added fat",R1,"Energy matches protein, fat, carbs and alcohol",error,"81 kcal listed, 93 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709912,"Corn, canned, cooked, no added fat",R1,"Energy matches protein, fat, carbs and alcohol",error,"67 kcal listed, 78 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709913,"Corn, NS as to form, cooked",R1,"Energy matches protein, fat, carbs and alcohol",error,"88 kcal listed, 98 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709914,"Corn, fresh, cooked, fat added, NS as to fat type",R1,"Energy matches protein, fat, carbs and alcohol",error,"106 kcal listed, 120 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709915,"Corn, frozen, cooked, fat added, NS as to fat type",R1,"Energy matches protein, fat, carbs and alcohol",error,"101 kcal listed, 113 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709916,"Corn, canned, cooked, fat added, NS as to fat type",R1,"Energy matches protein, fat, carbs and alcohol",error,"88 kcal listed, 98 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709917,"Corn, fresh, cooked with oil",R1,"Energy matches protein, fat, carbs and alcohol",error,"109 kcal listed, 123 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709918,"Corn, fresh, cooked with butter or margarine",R1,"Energy matches protein, fat, carbs and alcohol",error,"103 kcal listed, 117 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709920,"Corn, frozen, cooked with butter or margarine",R1,"Energy matches protein, fat, carbs and alcohol",error,"98 kcal listed, 110 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709921,"Corn, canned, cooked with oil",R1,"Energy matches protein, fat, carbs and alcohol",error,"91 kcal listed, 101 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709922,"Corn, canned, cooked with butter or margarine",R1,"Energy matches protein, fat, carbs and alcohol",error,"85 kcal listed, 95 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709923,"Corn, creamed",R1,"Energy matches protein, fat, carbs and alcohol",error,"72 kcal listed, 83 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709925,"Corn, canned, reduced sodium, cooked, fat added, NS as to fat type",R1,"Energy matches protein, fat, carbs and alcohol",error,"88 kcal listed, 98 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2709988,"Seaweed, dried",R1,"Energy matches protein, fat, carbs and alcohol",error,"298 kcal listed, 373 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2710005,Yeast,R1,"Energy matches protein, fat, carbs and alcohol",error,"325 kcal listed, 395 expected",Explained: high fibre gives little energy
+FNDDS,2710079,"Relish, pickle",R1,"Energy matches protein, fat, carbs and alcohol",error,"130 kcal listed, 146 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2710264,"Sugar substitute, stevia, powder",R1,"Energy matches protein, fat, carbs and alcohol",error,"0 kcal listed, 400 expected",Explained: sweeteners or sugar alcohols give little energy
+FNDDS,2710266,"Sugar substitute, monk fruit, powder",R1,"Energy matches protein, fat, carbs and alcohol",error,"0 kcal listed, 400 expected",Explained: sweeteners or sugar alcohols give little energy
+FNDDS,2710333,Chocolate chips,R1,"Energy matches protein, fat, carbs and alcohol",error,"480 kcal listed, 542 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2710344,"Chocolate candy, cream filled",R1,"Energy matches protein, fat, carbs and alcohol",error,"366 kcal listed, 414 expected","Explained: energy uses food-specific factors, lower than 4-9-4"
+FNDDS,2710372,"Chewing gum, sugar free",R1,"Energy matches protein, fat, carbs and alcohol",error,"268 kcal listed, 383 expected",Explained: sweeteners or sugar alcohols give little energy
+FNDDS,2710614,"Fruit flavored drink, powdered, not reconstituted, diet",R1,"Energy matches protein, fat, carbs and alcohol",error,"218 kcal listed, 352 expected",Explained: sweeteners or sugar alcohols give little energy
+SR Legacy,167612,"Oopah (tunicate), whole animal (Alaska Native)",R2,Composition adds up to 100 g,error,parts add to 96.9 g,"Explained: traditional food, older analysis methods"
+SR Legacy,167618,"Sea cucumber, yane (Alaska Native)",R2,Composition adds up to 100 g,error,parts add to 96.9 g,"Explained: traditional food, older analysis methods"
+SR Legacy,167696,"Frankfurter, beef, low fat",R2,Composition adds up to 100 g,error,parts add to 90.0 g,Unexplained
+SR Legacy,168863,"Snacks, tortilla chips, low fat, made with olestra, nacho cheese",R2,Composition adds up to 100 g,error,parts add to 81.9 g,Explained: fat substitute (olestra) not counted as fat
+SR Legacy,168864,"Snacks, potato chips, made from dried potatoes, fat-free, made with olestra",R2,Composition adds up to 100 g,error,parts add to 67.5 g,Explained: fat substitute (olestra) not counted as fat
+SR Legacy,169487,"Beef, composite of trimmed retail cuts, separable lean and fat, trimmed to 1/8"" fat, select, raw",R2,Composition adds up to 100 g,error,parts add to 94.3 g,Explained: carbohydrate not measured for meat or fish
+SR Legacy,169684,"Snacks, potato chips, fat-free, made with olestra",R2,Composition adds up to 100 g,error,parts add to 80.0 g,Explained: fat substitute (olestra) not counted as fat
+SR Legacy,170931,"Spices, pepper, black",R2,Composition adds up to 100 g,error,parts add to 94.5 g,Unexplained
+SR Legacy,170933,"Spices, pepper, white",R2,Composition adds up to 100 g,error,parts add to 94.1 g,Unexplained
+SR Legacy,171778,"Beef, composite of trimmed retail cuts, separable lean only, trimmed to 1/8"" fat, select, cooked",R2,Composition adds up to 100 g,error,parts add to 95.0 g,Explained: carbohydrate not measured for meat or fish
+SR Legacy,171816,"Beef, round, top round, steak, separable lean only, trimmed to 1/8"" fat, all grades, raw",R2,Composition adds up to 100 g,error,parts add to 103.1 g,Unexplained
+SR Legacy,171949,"Fish, bluefish, raw",R2,Composition adds up to 100 g,error,parts add to 96.2 g,Explained: carbohydrate not measured for meat or fish
+SR Legacy,171991,"Fish, cusk, cooked, dry heat",R2,Composition adds up to 100 g,error,parts add to 96.5 g,Explained: carbohydrate not measured for meat or fish
+SR Legacy,171998,"Fish, salmon, Atlantic, wild, cooked, dry heat",R2,Composition adds up to 100 g,error,parts add to 96.5 g,Explained: carbohydrate not measured for meat or fish
+SR Legacy,171999,"Fish, salmon, chinook, cooked, dry heat",R2,Composition adds up to 100 g,error,parts add to 106.5 g,Unexplained
+SR Legacy,172005,"Fish, tuna, skipjack, fresh, cooked, dry heat",R2,Composition adds up to 100 g,error,parts add to 93.5 g,Explained: carbohydrate not measured for meat or fish
+SR Legacy,172237,"Vinegar, distilled",R2,Composition adds up to 100 g,error,parts add to 94.8 g,Explained: acetic acid isn't counted in the main parts
+SR Legacy,172240,"Vinegar, red wine",R2,Composition adds up to 100 g,error,parts add to 95.0 g,Explained: acetic acid isn't counted in the main parts
+SR Legacy,172241,"Vinegar, balsamic",R2,Composition adds up to 100 g,error,parts add to 94.3 g,Explained: acetic acid isn't counted in the main parts
+SR Legacy,172512,"Lamb, New Zealand, imported, frozen, composite of trimmed retail cuts, separable fat, cooked",R2,Composition adds up to 100 g,error,parts add to 96.9 g,Explained: carbohydrate not measured for meat or fish
+SR Legacy,173469,"Vinegar, cider",R2,Composition adds up to 100 g,error,parts add to 94.9 g,Explained: acetic acid isn't counted in the main parts
+SR Legacy,173669,"Fish, herring, Pacific, raw",R2,Composition adds up to 100 g,error,parts add to 104.2 g,Unexplained
+SR Legacy,173688,"Fish, salmon, chinook, raw",R2,Composition adds up to 100 g,error,parts add to 103.3 g,Unexplained
+SR Legacy,173707,"Fish, tuna, fresh, bluefin, cooked, dry heat",R2,Composition adds up to 100 g,error,parts add to 96.8 g,Explained: carbohydrate not measured for meat or fish
+SR Legacy,174229,"Fish, bluefish, cooked, dry heat",R2,Composition adds up to 100 g,error,parts add to 95.1 g,Explained: carbohydrate not measured for meat or fish
+SR Legacy,174233,"Fish, herring, Pacific, cooked, dry heat",R2,Composition adds up to 100 g,error,parts add to 105.3 g,Unexplained
+SR Legacy,174248,"Fish, yellowtail, mixed species, cooked, dry heat",R2,Composition adds up to 100 g,error,parts add to 105.1 g,Unexplained
+SR Legacy,174251,"Fish, roughy, orange, cooked, dry heat",R2,Composition adds up to 100 g,error,parts add to 91.5 g,Explained: carbohydrate not measured for meat or fish
+SR Legacy,175040,"Leavening agents, baking soda",R2,Composition adds up to 100 g,error,parts add to 37.1 g,Explained: carbohydrate not measured for meat or fish
+SR Legacy,175120,"Fish, mackerel, Atlantic, cooked, dry heat",R2,Composition adds up to 100 g,error,parts add to 96.5 g,Explained: carbohydrate not measured for meat or fish
+SR Legacy,175126,"Fish, ocean perch, Atlantic, cooked, dry heat",R2,Composition adds up to 100 g,error,parts add to 96.2 g,Explained: carbohydrate not measured for meat or fish
+SR Legacy,175133,"Fish, roughy, orange, raw",R2,Composition adds up to 100 g,error,parts add to 93.9 g,Explained: carbohydrate not measured for meat or fish
+SR Legacy,175156,"Fish, tuna, fresh, skipjack, raw",R2,Composition adds up to 100 g,error,parts add to 94.9 g,Explained: carbohydrate not measured for meat or fish
+SR Legacy,175163,"Fish, yellowtail, mixed species, raw",R2,Composition adds up to 100 g,error,parts add to 104.0 g,Unexplained
+FNDDS,2706083,"Chicken, tail",R2,Composition adds up to 100 g,error,parts add to 101.3 g,Unexplained
+SR Legacy,167743,"Syrup, Cane",R3,Sugars no more than total carbohydrate,error,"sugars 73.20 g, carbohydrate 73.14 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,168189,"Grapefruit juice, white, bottled, unsweetened, OCEAN SPRAY",R3,Sugars no more than total carbohydrate,error,"sugars 7.69 g, carbohydrate 7.51 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,168277,"Pork, cured, bacon, unprepared",R3,Sugars no more than total carbohydrate,error,"sugars 0.35 g, carbohydrate 0.00 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,169016,"Restaurant, family style, sirloin steak",R3,Sugars no more than total carbohydrate,error,"sugars 0.55 g, carbohydrate 0.00 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,169117,"Peach nectar, canned, with sucralose, without added ascorbic acid",R3,Sugars no more than total carbohydrate,error,"sugars 12.08 g, carbohydrate 11.61 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,170859,"Cream, fluid, heavy whipping",R3,Sugars no more than total carbohydrate,error,"sugars 2.92 g, carbohydrate 2.84 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,170872,"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",R3,Sugars no more than total carbohydrate,error,"sugars 5.20 g, carbohydrate 4.99 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,170874,"Milk, buttermilk, fluid, cultured, lowfat",R3,Sugars no more than total carbohydrate,error,"sugars 5.36 g, carbohydrate 4.79 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,171020,"Salad dressing, french dressing, commercial, regular, without salt",R3,Sugars no more than total carbohydrate,error,"sugars 15.95 g, carbohydrate 15.58 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,171265,"Milk, whole, 3.25% milkfat, with added vitamin D",R3,Sugars no more than total carbohydrate,error,"sugars 5.05 g, carbohydrate 4.80 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,171267,"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",R3,Sugars no more than total carbohydrate,error,"sugars 5.06 g, carbohydrate 4.80 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,171269,"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",R3,Sugars no more than total carbohydrate,error,"sugars 5.09 g, carbohydrate 4.96 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,171402,"Salad dressing, thousand island, commercial, regular",R3,Sugars no more than total carbohydrate,error,"sugars 15.18 g, carbohydrate 14.64 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,171624,"Frankfurter, chicken",R3,Sugars no more than total carbohydrate,error,"sugars 2.98 g, carbohydrate 2.74 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,171627,"Ham, chopped, not canned",R3,Sugars no more than total carbohydrate,error,"sugars 5.00 g, carbohydrate 0.00 g",Unexplained
+SR Legacy,172205,"Milk, reduced fat, fluid, 2% milkfat, without added vitamin A and vitamin D",R3,Sugars no more than total carbohydrate,error,"sugars 5.06 g, carbohydrate 4.80 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,172217,"Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",R3,Sugars no more than total carbohydrate,error,"sugars 5.05 g, carbohydrate 4.78 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,172324,"Infant formula, ABBOTT NUTRITION, SIMILAC, NEOSURE, powder, with ARA and DHA",R3,Sugars no more than total carbohydrate,error,"sugars 52.02 g, carbohydrate 51.75 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,173038,"Grapefruit juice, pink or red, with added calcium",R3,Sugars no more than total carbohydrate,error,"sugars 7.96 g, carbohydrate 7.74 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,173411,"Butter, whipped, with salt",R3,Sugars no more than total carbohydrate,error,"sugars 0.06 g, carbohydrate 0.00 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,173432,"Milk, nonfat, fluid, without added vitamin A and vitamin D (fat free or skim)",R3,Sugars no more than total carbohydrate,error,"sugars 5.09 g, carbohydrate 4.86 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,173441,"Milk, fluid, 1% fat, without added vitamin A and vitamin D",R3,Sugars no more than total carbohydrate,error,"sugars 5.20 g, carbohydrate 4.99 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,173522,"Infant formula, MEAD JOHNSON, Enfamil 24, ready to feed, with ARA and DHA",R3,Sugars no more than total carbohydrate,error,"sugars 8.10 g, carbohydrate 6.93 g",Unexplained
+SR Legacy,173558,"Infant formula, ABBOTT NUTRITION, SIMILAC, SENSITIVE, (LACTOSE FREE), liquid concentrate, with ARA and DHA",R3,Sugars no more than total carbohydrate,error,"sugars 13.78 g, carbohydrate 13.64 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,173590,"Salad dressing, italian dressing, fat-free",R3,Sugars no more than total carbohydrate,error,"sugars 8.85 g, carbohydrate 8.75 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,174574,"Peppered loaf, pork, beef",R3,Sugars no more than total carbohydrate,error,"sugars 4.61 g, carbohydrate 4.53 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,174678,"Grapefruit juice, white, canned or bottled, unsweetened",R3,Sugars no more than total carbohydrate,error,"sugars 7.69 g, carbohydrate 7.54 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,174828,"Beverages, yellow green colored citrus soft drink with caffeine",R3,Sugars no more than total carbohydrate,error,"sugars 12.90 g, carbohydrate 12.83 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,174846,"Beverages, carbonated, ginger ale",R3,Sugars no more than total carbohydrate,error,"sugars 8.90 g, carbohydrate 8.76 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2705385,"Milk, whole",R3,Sugars no more than total carbohydrate,error,"sugars 4.81 g, carbohydrate 4.63 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2705388,"Milk, fat free (skim)",R3,Sugars no more than total carbohydrate,error,"sugars 5.05 g, carbohydrate 4.92 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2705390,"Milk, lactose free, fat free (skim)",R3,Sugars no more than total carbohydrate,error,"sugars 5.05 g, carbohydrate 4.92 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2705392,"Milk, lactose free, whole",R3,Sugars no more than total carbohydrate,error,"sugars 4.81 g, carbohydrate 4.63 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2705393,Buttermilk,R3,Sugars no more than total carbohydrate,error,"sugars 5.36 g, carbohydrate 4.81 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2705603,"Coffee creamer, liquid, fat free, flavored",R3,Sugars no more than total carbohydrate,error,"sugars 31.78 g, carbohydrate 31.72 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2705740,"Cheese, paneer",R3,Sugars no more than total carbohydrate,error,"sugars 23.33 g, carbohydrate 22.46 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2709179,"Grapefruit juice, 100%, with calcium added",R3,Sugars no more than total carbohydrate,error,"sugars 7.96 g, carbohydrate 7.74 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2709346,Peach nectar,R3,Sugars no more than total carbohydrate,error,"sugars 12.08 g, carbohydrate 11.61 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2710154,"Butter, NFS",R3,Sugars no more than total carbohydrate,error,"sugars 0.58 g, carbohydrate 0.06 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2710155,"Butter, stick",R3,Sugars no more than total carbohydrate,error,"sugars 0.58 g, carbohydrate 0.06 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2710156,"Butter, tub",R3,Sugars no more than total carbohydrate,error,"sugars 0.06 g, carbohydrate 0.00 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2710213,Thousand Island dressing,R3,Sugars no more than total carbohydrate,error,"sugars 15.18 g, carbohydrate 14.64 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2710234,"Italian dressing, fat free",R3,Sugars no more than total carbohydrate,error,"sugars 8.85 g, carbohydrate 8.75 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2710256,"Bacon, for use on a sandwich",R3,Sugars no more than total carbohydrate,error,"sugars 2.45 g, carbohydrate 2.01 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2710257,"Sugar, NFS",R3,Sugars no more than total carbohydrate,error,"sugars 99.80 g, carbohydrate 99.60 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2710258,"Sugar, white, granulated or lump",R3,Sugars no more than total carbohydrate,error,"sugars 99.80 g, carbohydrate 99.60 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2710278,Simple syrup,R3,Sugars no more than total carbohydrate,error,"sugars 45.68 g, carbohydrate 45.58 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2710292,"Caramel dip, regular",R3,Sugars no more than total carbohydrate,error,"sugars 48.54 g, carbohydrate 48.47 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2710334,"Candy, sprinkles",R3,Sugars no more than total carbohydrate,error,"sugars 84.83 g, carbohydrate 84.66 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2710363,"Candy, cotton",R3,Sugars no more than total carbohydrate,error,"sugars 99.80 g, carbohydrate 99.60 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2710553,"Soft drink, fruit flavored, caffeine containing",R3,Sugars no more than total carbohydrate,error,"sugars 12.90 g, carbohydrate 12.83 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2710555,"Soft drink, ginger ale",R3,Sugars no more than total carbohydrate,error,"sugars 8.90 g, carbohydrate 8.76 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2710623,Liqueur,R3,Sugars no more than total carbohydrate,error,"sugars 33.27 g, carbohydrate 33.20 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2710645,Moscow mule,R3,Sugars no more than total carbohydrate,error,"sugars 8.71 g, carbohydrate 8.60 g","Explained: under 1 g, separate lab tests or rounding"
+FNDDS,2710659,Whiskey and ginger ale,R3,Sugars no more than total carbohydrate,error,"sugars 6.70 g, carbohydrate 6.59 g","Explained: under 1 g, separate lab tests or rounding"
+SR Legacy,168246,"Pork, fresh, loin, sirloin (chops or roasts), bone-in, separable lean and fat, raw",R5,Fatty acids no more than total fat,error,"fatty acids 12.11 g, fat 8.96 g",Unexplained
+SR Legacy,168314,"Pork, fresh, loin, top loin (roasts), boneless, separable lean and fat, raw",R5,Fatty acids no more than total fat,error,"fatty acids 11.23 g, fat 8.33 g",Unexplained
+SR Legacy,168662,"Beef, chuck eye roast, boneless, America's Beef Roast, separable lean and fat, trimmed to 0"" fat, select, raw",R5,Fatty acids no more than total fat,error,"fatty acids 11.26 g, fat 10.67 g",Unexplained
+SR Legacy,168964,"Rice mix, white and wild, flavored, unprepared",R5,Fatty acids no more than total fat,error,"fatty acids 3.22 g, fat 2.57 g",Unexplained
+SR Legacy,169191,"Pork, ground, 72% lean / 28% fat, cooked, crumbles",R5,Fatty acids no more than total fat,error,"fatty acids 49.28 g, fat 32.93 g",Unexplained
+SR Legacy,170603,"Beef, chuck, under blade pot roast or steak, boneless, separable lean only, trimmed to 0"" fat, select, raw",R5,Fatty acids no more than total fat,error,"fatty acids 9.06 g, fat 5.41 g",Unexplained
+SR Legacy,174513,"Turkey, retail parts, breast, meat only, with added solution, raw",R5,Fatty acids no more than total fat,error,"fatty acids 7.21 g, fat 2.53 g",Unexplained
+SR Legacy,174935,"Cake, pudding-type, chocolate, dry mix",R5,Fatty acids no more than total fat,error,"fatty acids 10.17 g, fat 8.14 g",Unexplained
+FNDDS,2705383,"Milk, human",R7,"Energy, protein, fat and carbs all present",warning,core value missing,Unexplained

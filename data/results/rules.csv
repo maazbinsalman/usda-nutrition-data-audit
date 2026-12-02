@@ -1,0 +1,9 @@
+rule,rule_name,severity
+R1,"Energy matches protein, fat, carbs and alcohol",error
+R2,Composition adds up to 100 g,error
+R3,Sugars no more than total carbohydrate,error
+R4,Fibre no more than total carbohydrate,error
+R5,Fatty acids no more than total fat,error
+R6,Sodium possible (no more than pure salt),error
+R7,"Energy, protein, fat and carbs all present",warning
+R8,No negative amounts,error

@@ -1,0 +1,1379 @@
+fdc_id,description,sr_fdc_id,sr_description,sr_kcal,survey_kcal,kcal_diff_pct,cooked_or_prepared,survey_uses_4_9_4
+2705385,"Milk, whole",171265,"Milk, whole, 3.25% milkfat, with added vitamin D",61.0,61.0,0.0,False,True
+2705386,"Milk, reduced fat (2%)",171267,"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",50.0,50.0,0.0,False,True
+2705387,"Milk, low fat (1%)",170872,"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",42.0,43.0,2.4,False,True
+2705388,"Milk, fat free (skim)",171269,"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",34.0,34.0,0.0,False,True
+2705389,"Milk, lactose free, low fat (1%)",170872,"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",42.0,43.0,2.4,False,True
+2705390,"Milk, lactose free, fat free (skim)",171269,"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",34.0,34.0,0.0,False,True
+2705391,"Milk, lactose free, reduced fat (2%)",171267,"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",50.0,50.0,0.0,False,True
+2705392,"Milk, lactose free, whole",171265,"Milk, whole, 3.25% milkfat, with added vitamin D",61.0,61.0,0.0,False,True
+2705393,Buttermilk,170874,"Buttermilk, low fat",40.0,43.0,7.5,False,True
+2705395,Goat milk,171278,"Milk, goat, fluid, with added vitamin D",69.0,69.0,0.0,False,True
+2705398,"Milk, evaporated, NS as to fat content",171276,"Milk, canned, evaporated, with added vitamin D and without added vitamin A",134.0,134.0,0.0,False,True
+2705399,"Milk, evaporated, whole",171276,"Milk, canned, evaporated, with added vitamin D and without added vitamin A",134.0,134.0,0.0,False,True
+2705401,"Milk, evaporated, fat free (skim)",170878,"Milk, canned, evaporated, nonfat, with added vitamin A and vitamin D",78.0,78.0,0.0,False,True
+2705402,"Milk, condensed, sweetened",171275,"Milk, canned, condensed, sweetened",321.0,321.0,0.0,False,False
+2705405,"Soy milk, unsweetened",175215,"Soy milk, unsweetened, plain, shelf stable",33.0,38.0,15.2,False,True
+2705409,"Almond milk, unsweetened",174832,"Almond milk, unsweetened, plain, shelf stable",15.0,15.0,0.0,False,True
+2705411,Rice milk,171942,"Beverages, rice milk, unsweetened",47.0,47.0,0.0,False,True
+2705413,Coconut milk,174116,"Beverages, coconut milk, sweetened, fortified with calcium, vitamins A, B12, D2",31.0,31.0,0.0,False,True
+2705422,"Yogurt, Greek, whole milk, plain",171304,"Yogurt, Greek, plain, whole milk",97.0,94.0,-3.1,False,True
+2705424,"Yogurt, Greek, nonfat milk, plain",170894,"Yogurt, Greek, plain, nonfat",59.0,59.0,0.0,False,True
+2705451,"Frozen yogurt, NFS",168105,"Frozen yogurts, flavors other than chocolate",127.0,127.0,0.0,False,False
+2705452,"Frozen yogurt, vanilla",168105,"Frozen yogurts, flavors other than chocolate",127.0,127.0,0.0,False,False
+2705453,"Frozen yogurt, chocolate",168104,"Frozen yogurts, chocolate",131.0,131.0,0.0,False,True
+2705454,"Frozen yogurt, soft serve, vanilla",168815,"Frozen yogurts, vanilla, soft-serve",159.0,159.0,0.0,False,False
+2705457,"Frozen yogurt bar, vanilla",168105,"Frozen yogurts, flavors other than chocolate",127.0,127.0,0.0,False,False
+2705458,"Frozen yogurt bar, chocolate",168104,"Frozen yogurts, chocolate",131.0,131.0,0.0,False,True
+2705467,"Chocolate milk, whole",170879,"Milk, chocolate, fluid, commercial, whole, with added vitamin A and vitamin D",83.0,83.0,0.0,False,False
+2705468,"Chocolate milk, reduced fat (2%)",170880,"Milk, chocolate, fluid, commercial, reduced fat, with added vitamin A and vitamin D",76.0,76.0,0.0,False,False
+2705469,"Chocolate milk, fat free (skim)",171303,"Milk, chocolate, fat free, with added vitamin A and vitamin D",67.0,67.0,0.0,False,True
+2705470,"Chocolate milk, low fat (1%)",170881,"Milk, chocolate, lowfat, with added vitamin A and vitamin D",64.0,64.0,0.0,False,True
+2705502,Eggnog,171258,Eggnog,88.0,88.0,0.0,False,True
+2705509,"Milk shake, fast food, flavors other than chocolate",173226,"Shake, fast food, vanilla",148.0,148.0,0.0,False,False
+2705511,"Milk shake, bottled, flavors other than chocolate",173226,"Shake, fast food, vanilla",148.0,148.0,0.0,False,False
+2705516,"Fruit smoothie juice drink, with dairy",170775,"Fast foods, strawberry banana smoothie made with ice and low-fat yogurt",65.0,65.0,0.0,False,True
+2705517,Chocolate milk drink,167711,"Beverages, Chocolate-flavored drink, whey and milk based",49.0,49.0,0.0,False,True
+2705520,"Infant formula, Similac Alimentum, ready-to-feed",172318,"Infant formula, ABBOTT NUTRITION, SIMILAC, ALIMENTUM, ADVANCE, ready-to-feed, with ARA and DHA",67.0,67.0,0.0,False,True
+2705521,"Infant formula, Similac Alimentum, powder, made with water",172318,"Infant formula, ABBOTT NUTRITION, SIMILAC, ALIMENTUM, ADVANCE, ready-to-feed, with ARA and DHA",67.0,67.0,0.0,False,True
+2705545,"Toddler formula, PediaSure",172313,"Child formula, ABBOTT NUTRITION, PEDIASURE, ready-to-feed",99.0,99.0,0.0,False,True
+2705548,"Toddler formula, store brand, pediatric shake",172313,"Child formula, ABBOTT NUTRITION, PEDIASURE, ready-to-feed",99.0,99.0,0.0,False,True
+2705573,"Infant formula, Similac for Diarrhea",171396,"Infant formula, ABBOTT NUTRITION, SIMILAC, Expert Care, Diarrhea, ready- to- feed with ARA and DHA",66.0,66.0,0.0,False,True
+2705585,"Milk, dry, not reconstituted",172195,"Milk, dry, nonfat, regular, with added vitamin A and vitamin D",362.0,362.0,0.0,False,False
+2705586,"Whey, sweet, dry",171283,"Whey, sweet, dried",353.0,353.0,0.0,False,False
+2705587,"Cocoa powder, not reconstituted",169593,"Cocoa, dry powder, unsweetened",228.0,228.0,0.0,False,False
+2705588,"Chocolate beverage powder, dry mix, not reconstituted",174159,"Beverages, chocolate-flavor beverage mix for milk, powder, with added nutrients",400.0,400.0,0.0,False,True
+2705589,"Chocolate beverage powder, light, dry mix, not reconstituted",174824,"Beverages, chocolate powder, no sugar added",350.0,350.0,0.0,False,True
+2705590,"Milk, malted, dry mix, not reconstituted",173222,"Beverages, OVALTINE, chocolate malt powder",372.0,372.0,0.0,False,True
+2705591,"Strawberry beverage powder, dry mix, not reconstituted",174869,"Strawberry-flavor beverage mix, powder",389.0,389.0,0.0,False,False
+2705593,"Cream, light",170857,"Cream, fluid, light (coffee cream or table cream)",195.0,195.0,0.0,False,False
+2705594,"Cream, half and half",171255,"Cream, fluid, half and half",131.0,131.0,0.0,False,False
+2705596,"Cream, half and half, fat free",172212,"Cream, half and half, fat free",59.0,59.0,0.0,False,True
+2705597,"Cream, heavy",170859,"Cream, heavy",340.0,343.0,0.9,False,True
+2705599,"Coffee creamer, NFS",171261,"Cream substitute, liquid, with hydrogenated vegetable oil and soy protein",136.0,136.0,0.0,False,False
+2705600,"Coffee creamer, liquid",171261,"Cream substitute, liquid, with hydrogenated vegetable oil and soy protein",136.0,136.0,0.0,False,False
+2705601,"Coffee creamer, liquid, flavored",173453,"Cream substitute, flavored, liquid",251.0,251.0,0.0,False,False
+2705602,"Coffee creamer, liquid, fat free",168097,"Cream substitute, liquid, light",71.0,71.0,0.0,False,True
+2705604,"Coffee creamer, liquid, fat free, sugar free, flavored",168097,"Cream substitute, liquid, light",71.0,71.0,0.0,False,True
+2705605,"Coffee creamer, liquid, sugar free, flavored",168097,"Cream substitute, liquid, light",71.0,71.0,0.0,False,True
+2705606,"Coffee creamer, powder",171263,"Cream substitute, powdered",529.0,529.0,0.0,False,False
+2705607,"Coffee creamer, powder, flavored",172214,"Cream substitute, flavored, powdered",482.0,482.0,0.0,False,False
+2705608,"Coffee creamer, powder, fat free",167688,"Cream substitute, powdered, light",431.0,431.0,0.0,False,False
+2705609,"Coffee creamer,powder, sugar free, flavored",171263,"Cream substitute, powdered",529.0,529.0,0.0,False,False
+2705610,"Coffee creamer, soy, liquid",171261,"Cream substitute, liquid, with hydrogenated vegetable oil and soy protein",136.0,136.0,0.0,False,False
+2705611,Whipped topping,170868,"Dessert topping, semi solid, frozen",318.0,318.0,0.0,False,False
+2705612,"Whipped topping, fat free",167687,"Whipped topping, frozen, low fat",224.0,224.0,0.0,False,True
+2705613,"Whipped topping, sugar free",167687,"Whipped topping, frozen, low fat",224.0,224.0,0.0,False,True
+2705614,"Sour cream, regular",171257,"Cream, sour, full fat",198.0,196.0,-1.0,False,True
+2705615,"Sour cream, light",173443,"Sour cream, light",136.0,136.0,0.0,False,False
+2705616,"Sour cream, fat free",173444,"Sour cream, fat free",74.0,74.0,0.0,False,True
+2705617,"Sour cream, imitation",170869,"Sour cream, imitation, cultured",208.0,208.0,0.0,False,False
+2705630,"Ice cream, vanilla",167575,"Ice creams, vanilla",207.0,207.0,0.0,False,True
+2705632,"Ice cream, chocolate",168809,"Ice creams, chocolate",216.0,216.0,0.0,False,False
+2705634,"Ice cream, soft serve, vanilla",167572,"Ice creams, vanilla, light",180.0,180.0,0.0,False,True
+2705635,"Ice cream, soft serve, chocolate",167585,"Ice creams, chocolate, light",187.0,187.0,0.0,False,True
+2705636,"Gelato, vanilla",167573,"Ice creams, vanilla, rich",249.0,249.0,0.0,False,True
+2705637,"Gelato, chocolate",168136,"Ice creams, chocolate, rich",251.0,251.0,0.0,False,True
+2705638,"Ice cream bar, vanilla",171294,"Ice cream bar, stick or nugget, with crunch coating",358.0,358.0,0.0,False,False
+2705639,"Ice cream bar, vanilla, chocolate coated",173466,"Ice cream, bar or stick, chocolate covered",331.0,331.0,0.0,False,True
+2705640,Ice cream candy bar,168130,"Frozen novelties, ice cream type, chocolate or caramel covered, with nuts",323.0,323.0,0.0,False,True
+2705654,"Ice cream cone, vanilla, prepackaged",172228,"Ice cream cone, chocolate covered, with nuts, flavors other than chocolate",354.0,354.0,0.0,False,True
+2705673,Creamsicle,171307,"Light ice cream, Creamsicle",165.0,165.0,0.0,False,True
+2705677,"Sherbet, all flavors",167577,"Sherbet, orange",144.0,144.0,0.0,False,True
+2705678,"Fudgesicle, light",170258,"Frozen novelties, No Sugar Added, FUDGSICLE pops",124.0,124.0,0.0,False,True
+2705679,"Pudding, chocolate, NFS",168778,"Puddings, chocolate, ready-to-eat",142.0,142.0,0.0,False,True
+2705681,"Pudding, flavors other than chocolate, NFS",169608,"Puddings, vanilla, ready-to-eat",130.0,130.0,0.0,False,True
+2705685,"Pudding, rice",168782,"Puddings, rice, ready-to-eat",108.0,108.0,0.0,False,False
+2705687,"Pudding, tapioca, made from dry mix",169614,"Puddings, tapioca, ready-to-eat",130.0,130.0,0.0,False,True
+2705692,"Pudding, flavors other than chocolate, ready-to-eat",169608,"Puddings, vanilla, ready-to-eat",130.0,130.0,0.0,False,True
+2705694,"Pudding, chocolate, ready-to-eat",168778,"Puddings, chocolate, ready-to-eat",142.0,142.0,0.0,False,True
+2705696,"Pudding, tapioca, ready-to-eat",169614,"Puddings, tapioca, ready-to-eat",130.0,130.0,0.0,False,True
+2705699,Dulce de leche,173461,Dulce de Leche,315.0,315.0,0.0,False,True
+2705705,"Cheese, Blue or Roquefort",172175,"Cheese, blue",353.0,353.0,0.0,False,True
+2705706,"Cheese, Brick",172176,"Cheese, brick",371.0,371.0,0.0,False,True
+2705707,"Cheese, Camembert",172178,"Cheese, camembert",300.0,300.0,0.0,False,True
+2705708,"Cheese, Brie",172177,"Cheese, brie",334.0,334.0,0.0,False,True
+2705709,"Cheese, Cheddar",173414,"Cheese, cheddar",403.0,409.0,1.5,False,True
+2705710,"Cheese, Cheddar, reduced fat",171292,"Cheese, cheddar, reduced fat (Includes foods for USDA's Food Distribution Program)",316.0,316.0,0.0,False,False
+2705711,"Cheese, Cheddar, nonfat or fat free",171295,"Cheese, cheddar, nonfat or fat free",157.0,157.0,0.0,False,True
+2705712,"Cheese, Colby",173416,"Cheese, colby",394.0,394.0,0.0,False,True
+2705714,"Cheese, Feta",173420,"Cheese, feta, whole milk, crumbled",265.0,273.0,3.0,False,True
+2705715,"Cheese, Fontina",170843,"Cheese, fontina",389.0,389.0,0.0,False,True
+2705716,"Cheese, goat",173433,"Cheese, goat, semisoft type",364.0,364.0,0.0,False,False
+2705717,"Cheese, Gouda or Edam",171241,"Cheese, gouda",356.0,356.0,0.0,False,True
+2705718,"Cheese, Gruyere",171242,"Cheese, gruyere",413.0,413.0,0.0,False,True
+2705719,"Cheese, Limburger",171243,"Cheese, limburger",327.0,327.0,0.0,False,True
+2705721,"Cheese, Monterey, reduced fat",168098,"Cheese, monterey, low fat",313.0,313.0,0.0,False,False
+2705722,"Cheese, Mozzarella, NFS",171244,"Cheese, mozzarella, low moisture, part-skim",295.0,296.0,0.3,False,True
+2705723,"Cheese, Mozzarella, part skim",171244,"Cheese, mozzarella, low moisture, part-skim",295.0,296.0,0.3,False,True
+2705724,"Cheese, Mozzarella, reduced sodium",167735,"Cheese, mozzarella, low sodium",280.0,280.0,0.0,False,False
+2705725,"Cheese, Mozzarella, nonfat or fat free",169051,"Cheese, mozzarella, nonfat",141.0,141.0,0.0,False,True
+2705726,"Cheese, Muenster",171245,"Cheese, muenster",368.0,368.0,0.0,False,True
+2705727,"Cheese, Muenster, reduced fat",169050,"Cheese, muenster, low fat",271.0,271.0,0.0,False,True
+2705731,"Cheese, Parmesan, dry grated, fat free",172206,"Parmesan cheese topping, fat free",370.0,370.0,0.0,False,False
+2705732,"Cheese, Port du Salut",171241,"Cheese, gouda",356.0,356.0,0.0,False,True
+2705734,"Cheese, provolone, reduced fat",172215,"Cheese, provolone, reduced fat",274.0,274.0,0.0,False,False
+2705735,"Cheese, Swiss",171251,"Cheese, swiss",393.0,393.0,0.0,False,True
+2705736,"Cheese, Swiss, reduced sodium",168124,"Cheese, swiss, low sodium",374.0,374.0,0.0,False,True
+2705737,"Cheese, Swiss, reduced fat",168141,"Cheese, swiss, low fat",179.0,179.0,0.0,False,False
+2705738,"Cheese, Swiss, nonfat or fat free",170897,"Cheese, Swiss, nonfat or fat free",127.0,127.0,0.0,False,True
+2705739,"Cheese, Cheddar, reduced sodium",173440,"Cheese, low-sodium, cheddar or colby",398.0,398.0,0.0,False,True
+2705742,"Cheese, Mexican blend, reduced fat",172216,"Cheese, Mexican, blend, reduced fat",282.0,282.0,0.0,False,False
+2705743,"Queso Anejo, aged Mexican cheese",172201,"Cheese, mexican, queso anejo",373.0,373.0,0.0,False,True
+2705747,"Cheese, cottage, NFS",172182,"Cheese, cottage, lowfat, 2% milkfat",81.0,82.0,1.2,False,True
+2705748,"Cheese, cottage, creamed, large or small curd",172179,"Cottage cheese, full fat, large or small curd",98.0,103.0,5.1,False,True
+2705753,"Cheese, cottage, dry curd",172181,"Cheese, cottage, nonfat, uncreamed, dry, large or small curd",72.0,72.0,0.0,False,True
+2705756,"Cheese, cottage, low fat",172182,"Cheese, cottage, lowfat, 2% milkfat",81.0,82.0,1.2,False,True
+2705758,"Cheese, cottage, lowfat, low sodium",168114,"Cheese, cottage, lowfat, 1% milkfat, no sodium added",72.0,72.0,0.0,False,False
+2705759,"Cheese, cottage, lowfat, lactose reduced",172182,"Cheese, cottage, lowfat, 2% milkfat",81.0,82.0,1.2,False,True
+2705760,"Cream cheese, regular, plain",173418,"Cream cheese, full fat, block",350.0,343.0,-2.0,False,True
+2705765,"Cheese, American, reduced fat",173455,"Cheese product, pasteurized process, American, reduced fat, fortified with vitamin D",240.0,240.0,0.0,False,True
+2705766,"Cheese, American, nonfat or fat free",170863,"Cheese, American, nonfat or fat free",126.0,126.0,0.0,False,True
+2705767,"Cheese, American, reduced sodium",168121,"Cheese, pasteurized process, cheddar or American, low sodium",376.0,376.0,0.0,False,True
+2705768,"Cheese spread, American or Cheddar cheese base, reduced fat",170896,"Cheese spread, American or Cheddar cheese base, reduced fat",176.0,176.0,0.0,False,True
+2705769,"Cream cheese, fat free",172207,"Cheese, cream, fat free",105.0,105.0,0.0,False,False
+2705770,"Cheese, processed cheese food",171289,"Cheese product, pasteurized process, American, vitamin D fortified",307.0,307.0,0.0,False,True
+2705772,"Cheese,  with wine",171289,"Cheese product, pasteurized process, American, vitamin D fortified",307.0,307.0,0.0,False,True
+2705773,"Cheese spread, American or Cheddar cheese base",171254,"Cheese spread, pasteurized process, American",290.0,290.0,0.0,False,False
+2705774,"Cheese spread, Swiss cheese base",171254,"Cheese spread, pasteurized process, American",290.0,290.0,0.0,False,False
+2705775,"Cheese spread, cream cheese",169081,"Cheese spread, cream cheese base",295.0,295.0,0.0,False,False
+2705776,"Cheese spread, pressurized can",171254,"Cheese spread, pasteurized process, American",290.0,290.0,0.0,False,False
+2705777,Imitation cheese,168089,"Imitation cheese, american or cheddar, low cholesterol",390.0,390.0,0.0,False,False
+2705785,Cheese dip with chili pepper,174068,"Dip, salsa con queso, cheese and salsa- medium",143.0,143.0,0.0,False,True
+2705817,"Mozzarella sticks, breaded, baked, or fried",169015,"Restaurant, family style, fried mozzarella sticks",325.0,325.0,0.0,False,True
+2705850,"Beef, corned",170200,"Beef, cured, corned beef, brisket, cooked",251.0,251.0,0.0,False,False
+2705856,"Beef, bacon, cooked",170198,"Beef, cured, breakfast strips, cooked",449.0,449.0,0.0,False,False
+2705857,"Beef, bacon, reduced sodium, cooked",167712,"Pork, cured, bacon, cooked, broiled, pan-fried or roasted, reduced sodium",541.0,541.0,0.0,False,False
+2705858,"Beef, dried, chipped, uncooked",170604,"Beef, cured, dried",153.0,153.0,0.0,False,True
+2705860,Beef jerky,167536,"Snacks, beef jerky, chopped and formed",410.0,410.0,0.0,False,False
+2705861,Baby Toddler beef,173479,"Babyfood, meat, beef, strained",81.0,81.0,0.0,False,True
+2705879,"Ham, prosciutto",168282,"Pork, cured, ham, center slice, country-style, separable lean only, raw",195.0,195.0,0.0,False,False
+2705880,"Ham, canned",167886,"Pork, cured, ham, extra lean and regular, canned, roasted",167.0,167.0,0.0,False,False
+2705881,"Ham, ground",167886,"Pork, cured, ham, extra lean and regular, canned, roasted",167.0,167.0,0.0,False,False
+2705884,"Canadian bacon, cooked",168383,"Canadian bacon, cooked, pan-fried",146.0,146.0,0.0,False,True
+2705886,"Bacon, NS as to type of meat, reduced sodium, cooked",171640,"Bacon, turkey, low sodium",253.0,253.0,0.0,False,True
+2705888,"Pork bacon, NS as to fresh, smoked or cured, reduced sodium, cooked",167712,"Pork, cured, bacon, cooked, broiled, pan-fried or roasted, reduced sodium",541.0,541.0,0.0,False,False
+2705889,"Pork bacon, smoked or cured, cooked",168322,"Pork, cured, bacon, pre-sliced, cooked, pan-fried",468.0,468.0,0.0,False,False
+2705890,"Bacon or side pork, fresh, cooked",168322,"Pork, cured, bacon, pre-sliced, cooked, pan-fried",468.0,468.0,0.0,False,False
+2705891,"Pork bacon, smoked or cured, reduced sodium, cooked",167712,"Pork, cured, bacon, cooked, broiled, pan-fried or roasted, reduced sodium",541.0,541.0,0.0,False,False
+2705899,"Pork, pig's feet, pickled",167870,"Pork, cured, feet, pickled",140.0,140.0,0.0,False,False
+2705902,Pork skin rinds,167961,"Snacks, pork skins, plain",544.0,544.0,0.0,False,False
+2705903,Baby Toddler ham,172247,"Babyfood, meat, ham, strained",97.0,97.0,0.0,False,False
+2705904,Baby Toddler meat stick,173484,"Babyfood, meat, turkey sticks, junior",188.0,188.0,0.0,False,True
+2705953,"Chicken breast, NS as to cooking method, skin eaten",171125,"Chicken, broiler, rotisserie, BBQ, breast, meat and skin",175.0,175.0,0.0,False,True
+2705954,"Chicken breast, NS as to cooking method, skin not eaten",171445,"Chicken, broiler, rotisserie, BBQ, breast, meat only",144.0,144.0,0.0,False,True
+2705957,"Chicken breast, baked or broiled, skin eaten, from pre-cooked",171125,"Chicken, broiler, rotisserie, BBQ, breast, meat and skin",175.0,175.0,0.0,False,True
+2705958,"Chicken breast, baked or broiled, skin not eaten, from pre-cooked",171445,"Chicken, broiler, rotisserie, BBQ, breast, meat only",144.0,144.0,0.0,False,True
+2705963,"Chicken breast, rotisserie, skin eaten",171125,"Chicken, broiler, rotisserie, BBQ, breast, meat and skin",175.0,175.0,0.0,False,True
+2705964,"Chicken breast, rotisserie, skin not eaten",171445,"Chicken, broiler, rotisserie, BBQ, breast, meat only",144.0,144.0,0.0,False,True
+2706000,"Chicken drumstick, NS as to cooking method, skin eaten",171126,"Chicken, broiler, rotisserie, BBQ, drumstick, meat and skin",206.0,206.0,0.0,False,True
+2706001,"Chicken drumstick, NS as to cooking method, skin not eaten",171114,"Chicken, broiler, rotisserie, BBQ, drumstick, meat only",172.0,172.0,0.0,False,True
+2706004,"Chicken drumstick, baked or broiled, skin eaten, from pre-cooked",171126,"Chicken, broiler, rotisserie, BBQ, drumstick, meat and skin",206.0,206.0,0.0,False,True
+2706005,"Chicken drumstick, baked or broiled, skin not eaten, from pre-cooked",171114,"Chicken, broiler, rotisserie, BBQ, drumstick, meat only",172.0,172.0,0.0,False,True
+2706008,"Chicken drumstick, rotisserie, skin eaten",171126,"Chicken, broiler, rotisserie, BBQ, drumstick, meat and skin",206.0,206.0,0.0,False,True
+2706009,"Chicken drumstick, rotisserie, skin not eaten",171114,"Chicken, broiler, rotisserie, BBQ, drumstick, meat only",172.0,172.0,0.0,False,True
+2706027,"Chicken thigh, NS as to cooking method, skin eaten",171127,"Chicken, broiler, rotisserie, BBQ, thigh, meat and skin",226.0,226.0,0.0,False,True
+2706028,"Chicken thigh, NS as to cooking method, skin not eaten",171118,"Chicken, broiler, rotisserie, BBQ, thigh, meat only",193.0,193.0,0.0,False,True
+2706031,"Chicken thigh, baked or broiled, skin eaten, from pre-cooked",171127,"Chicken, broiler, rotisserie, BBQ, thigh, meat and skin",226.0,226.0,0.0,False,True
+2706032,"Chicken thigh, baked or broiled, skin not eaten, from pre-cooked",171118,"Chicken, broiler, rotisserie, BBQ, thigh, meat only",193.0,193.0,0.0,False,True
+2706035,"Chicken thigh, rotisserie, skin eaten",171127,"Chicken, broiler, rotisserie, BBQ, thigh, meat and skin",226.0,226.0,0.0,False,True
+2706036,"Chicken thigh, rotisserie, skin not eaten",171118,"Chicken, broiler, rotisserie, BBQ, thigh, meat only",193.0,193.0,0.0,False,True
+2706056,"Chicken wing, NS as to cooking method",172830,"Chicken, broiler, rotisserie, BBQ, wing, meat and skin",257.0,257.0,0.0,False,True
+2706058,"Chicken wing, baked or broiled, from pre-cooked",172830,"Chicken, broiler, rotisserie, BBQ, wing, meat and skin",257.0,257.0,0.0,False,True
+2706060,"Chicken wing, rotisserie",172830,"Chicken, broiler, rotisserie, BBQ, wing, meat and skin",257.0,257.0,0.0,False,True
+2706083,"Chicken, tail",171055,"Chicken, broilers or fryers, skin only, cooked, roasted",454.0,454.0,0.0,False,False
+2706085,Chicken feet,171119,"Chicken, feet, boiled",215.0,215.0,0.0,False,False
+2706086,"Chicken, canned, meat only",171110,"Chicken, canned, no broth",185.0,185.0,0.0,False,False
+2706088,"Chicken patty, breaded",171513,"Chicken patty, frozen, cooked",287.0,287.0,0.0,False,True
+2706089,"Chicken fillet, breaded",173346,"Chicken tenders, breaded, frozen, prepared",240.0,240.0,0.0,False,True
+2706093,"Chicken nuggets, from fast food",170718,"Fast foods, chicken, breaded and fried, boneless pieces, plain",307.0,307.0,0.0,False,True
+2706094,"Chicken nuggets, from restaurant",170718,"Fast foods, chicken, breaded and fried, boneless pieces, plain",307.0,307.0,0.0,False,True
+2706095,"Chicken nuggets, from school lunch",170795,"School Lunch, chicken nuggets, whole grain breaded",270.0,270.0,0.0,False,True
+2706096,"Chicken nuggets, from frozen",172111,"Chicken, nuggets, dark and white meat, precooked, frozen, not reheated",268.0,298.0,11.2,True,True
+2706099,"Chicken tenders or strips, breaded, from fast food",173321,"Fast foods, chicken tenders",271.0,271.0,0.0,False,True
+2706101,"Chicken tenders or strips, breaded, from school lunch",170795,"School Lunch, chicken nuggets, whole grain breaded",270.0,270.0,0.0,False,True
+2706102,"Chicken tenders or strips, breaded, from frozen",173346,"Chicken tenders, breaded, frozen, prepared",240.0,240.0,0.0,False,True
+2706119,"Turkey, light or dark meat, smoked, skin eaten",168120,"Turkey, light or dark meat, smoked, cooked, with skin, bone removed",208.0,208.0,0.0,False,False
+2706120,"Turkey, light or dark meat, smoked, skin not eaten",167713,"Turkey, light or dark meat, smoked, cooked, skin and bone removed",162.0,162.0,0.0,False,True
+2706132,"Turkey, canned",171110,"Chicken, canned, no broth",185.0,185.0,0.0,False,False
+2706135,"Turkey bacon, cooked",171639,"Bacon, turkey, microwaved",368.0,368.0,0.0,False,True
+2706136,"Turkey bacon, reduced sodium, cooked",171640,"Bacon, turkey, low sodium",253.0,253.0,0.0,False,True
+2706151,Baby Toddler chicken,173483,"Babyfood, meat, chicken, strained",130.0,130.0,0.0,False,False
+2706152,Baby Toddler turkey,172250,"Babyfood, meat, turkey, strained",111.0,111.0,0.0,False,False
+2706155,"Liver, paste or pate",172928,"Pate, chicken liver, canned",201.0,201.0,0.0,False,False
+2706166,"Hot dog, NFS",173862,"Frankfurter, beef, unheated",315.0,310.0,-1.6,True,True
+2706167,"Hot dog, beef",173862,"Frankfurter, beef, unheated",315.0,310.0,-1.6,True,True
+2706168,"Hot dog, meat and poultry",173875,"Frankfurter, meat and poultry, unheated",277.0,277.0,0.0,True,True
+2706170,"Hot dog, turkey",171625,"Frankfurter, turkey",223.0,223.0,0.0,True,False
+2706171,Beef sausage,174616,"Sausage, breakfast sausage, beef, pre-cooked, unprepared",327.0,341.0,4.3,False,False
+2706173,Blood sausage,171618,Blood sausage,379.0,379.0,0.0,False,False
+2706174,Bratwurst,171620,"Bratwurst, pork, cooked",333.0,333.0,0.0,False,False
+2706176,Bologna,171637,"Bologna, meat and poultry",281.0,281.0,0.0,False,True
+2706177,"Bologna, reduced fat",168101,"Bologna, beef, low fat",204.0,204.0,0.0,False,False
+2706180,Head cheese,171630,"Headcheese, pork",157.0,157.0,0.0,False,False
+2706181,Knockwurst,173867,"Knackwurst, knockwurst, pork, beef",307.0,307.0,0.0,False,True
+2706182,Mortadella,174573,"Mortadella, beef, pork",311.0,311.0,0.0,False,False
+2706183,"Pastrami, NFS",170204,"Beef, cured, pastrami",147.0,147.0,0.0,False,False
+2706184,"Pastrami, made from any kind of meat, reduced fat",174570,"Roast beef, deli style, prepackaged, sliced",115.0,115.0,0.0,False,False
+2706185,"Pepperoni, NFS",174575,"Pepperoni, beef and pork, sliced",504.0,504.0,0.0,False,False
+2706186,"Pepperoni, reduced fat",174582,"Salami, dry or hard, pork, beef",378.0,378.0,0.0,False,False
+2706188,Polish sausage,173877,"Kielbasa, fully cooked, grilled",337.0,337.0,0.0,False,True
+2706189,Italian sausage,174586,"Sausage, Italian, pork, mild, cooked, pan-fried",324.0,317.0,-2.2,False,True
+2706190,"Sausage, NFS",174578,"Pork sausage, link/patty, cooked, pan-fried",325.0,325.0,0.0,False,True
+2706191,Pork sausage,174578,"Pork sausage, link/patty, cooked, pan-fried",325.0,325.0,0.0,False,True
+2706192,"Pork sausage, reduced fat",171636,"Pork sausage, link/patty, reduced fat, cooked, pan-fried",267.0,267.0,0.0,False,True
+2706195,"Salami, NFS",174582,"Salami, dry or hard, pork, beef",378.0,378.0,0.0,False,False
+2706196,"Salami, made from any type of meat, reduced fat",172937,"Salami, cooked, turkey",172.0,172.0,0.0,False,False
+2706198,"Scrapple, cooked",172969,"Scrapple, pork",213.0,227.0,6.6,True,True
+2706199,Thuringer,172940,"Thuringer, cervelat, summer sausage, beef, pork",362.0,362.0,0.0,False,False
+2706200,Turkey or chicken sausage,174600,"Sausage, turkey, breakfast links, mild, raw",174.0,193.0,10.9,False,True
+2706202,Turkey or chicken and pork sausage,167694,"Sausage, turkey and pork, fresh, bulk, patty or link, cooked",307.0,307.0,0.0,False,False
+2706203,"Vienna sausage, canned",172942,"Sausage, Vienna, canned, chicken, beef, pork",230.0,230.0,0.0,False,False
+2706205,"Luncheon meat, NFS",173863,"Ham, sliced, pre-packaged, deli meat (96%fat free, water added)",107.0,101.0,-5.6,False,True
+2706206,"Ham, prepackaged or deli, luncheon meat",173863,"Ham, sliced, pre-packaged, deli meat (96%fat free, water added)",107.0,101.0,-5.6,False,True
+2706208,"Chicken, prepackaged or deli, luncheon meat",173874,"Chicken breast, deli, rotisserie seasoned, sliced, prepackaged",98.0,98.0,0.0,False,True
+2706210,"Ham luncheon meat, loaf type",169148,"Pork, cured, ham -- water added, whole, boneless, separable lean only, heated, roasted",117.0,117.0,0.0,False,True
+2706211,Spam,172951,"Luncheon meat, pork with ham, minced, canned, includes Spam (Hormel)",315.0,315.0,0.0,False,False
+2706212,"Spam, reduced sodium",172950,"Luncheon meat, pork, ham, and chicken, minced, canned, reduced sodium, added ascorbic acid, includes SPAM, 25% less sodium",293.0,293.0,0.0,False,False
+2706213,Liverwurst,171621,"Braunschweiger (a liver sausage), pork",327.0,327.0,0.0,False,True
+2706214,"Luncheon meat, loaf type",174576,"Pickle and pimiento loaf, pork",225.0,225.0,0.0,False,False
+2706215,"Turkey, prepackaged or deli, luncheon meat",172941,"Turkey breast, sliced, prepackaged",106.0,106.0,0.0,False,False
+2706217,"Turkey ham, prepackaged or deli, luncheon meat",172941,"Turkey breast, sliced, prepackaged",106.0,106.0,0.0,False,False
+2706218,"Beef, prepackaged or deli, luncheon meat",174570,"Roast beef, deli style, prepackaged, sliced",115.0,115.0,0.0,False,False
+2706220,"Meat spread or potted meat, NFS",174583,"Sandwich spread, pork, beef",235.0,235.0,0.0,False,True
+2706221,Chicken salad spread,174581,Poultry salad sandwich spread,200.0,200.0,0.0,False,False
+2706222,Ham salad spread,173866,Ham salad spread,216.0,216.0,0.0,False,True
+2706229,"Fish, canned",175121,"Fish, mackerel, jack, canned, drained solids",156.0,156.0,0.0,False,False
+2706230,"Fish, smoked",174199,"Fish, haddock, smoked",116.0,116.0,0.0,False,False
+2706231,"Fish, stick",174195,"Fish, fish sticks, frozen, prepared",277.0,277.0,0.0,False,True
+2706232,"Fish, anchovy",174183,"Fish, anchovy, european, canned in oil, drained solids",210.0,210.0,0.0,False,False
+2706262,"Fish, pickled",175118,"Fish, herring, Atlantic, pickled",262.0,262.0,0.0,False,False
+2706268,"Fish, mackerel, canned",175121,"Fish, mackerel, jack, canned, drained solids",156.0,156.0,0.0,False,False
+2706291,"Fish, salmon, canned",173724,"Fish, Salmon, pink, canned, drained solids, without skin and bones",136.0,136.0,0.0,False,True
+2706292,"Fish, salmon, smoked",173687,"Fish, salmon, chinook, smoked",117.0,117.0,0.0,False,False
+2706293,"Fish, sardines, canned",175139,"Fish, sardine, Atlantic, canned in oil, drained solids with bone",208.0,208.0,0.0,False,False
+2706308,"Fish, tuna, raw",175159,"Fish, tuna, fresh, yellowfin, raw",109.0,109.0,0.0,False,False
+2706311,"Fish, tuna, canned",173709,"Fish, tuna, light, canned in water, drained solids",86.0,85.0,-1.2,False,True
+2706332,Caviar,174188,"Fish, caviar, black and red, granular",264.0,264.0,0.0,False,False
+2706338,"Clams, raw",174214,"Mollusks, clam, mixed species, raw",86.0,86.0,0.0,False,False
+2706342,"Clams, steamed or boiled",174214,"Mollusks, clam, mixed species, raw",86.0,109.0,26.7,True,False
+2706343,"Clams, canned",174214,"Mollusks, clam, mixed species, raw",86.0,108.0,25.6,True,False
+2706344,Crab,174205,"Crustaceans, crab, blue, cooked, moist heat",83.0,83.0,0.0,False,False
+2706345,"Crab, canned",171966,"Crustaceans, crab, blue, canned",83.0,83.0,0.0,False,False
+2706348,"Crayfish, cooked",174206,"Crustaceans, crayfish, mixed species, wild, raw",77.0,97.0,26.0,True,False
+2706349,Lobster,174208,"Crustaceans, lobster, northern, raw",77.0,97.0,26.0,True,False
+2706350,Mussels,174216,"Mollusks, mussel, blue, raw",86.0,109.0,26.7,True,False
+2706351,"Oysters, raw",171978,"Mollusks, oyster, eastern, wild, raw",51.0,51.0,0.0,False,False
+2706353,"Oysters, steamed",171978,"Mollusks, oyster, eastern, wild, raw",51.0,65.0,27.5,True,False
+2706355,"Oysters, canned",171981,"Mollusks, oyster, eastern, canned",68.0,74.0,8.8,False,False
+2706366,"Shrimp, dried",171972,"Crustaceans, shrimp, mixed species, canned",100.0,250.0,150.0,False,False
+2706367,"Shrimp, canned",171972,"Crustaceans, shrimp, mixed species, canned",100.0,100.0,0.0,False,False
+2706380,Salisbury steak with gravy,168965,"Salisbury steak with gravy, frozen",149.0,149.0,0.0,False,True
+2706401,Sweet and sour pork,168082,"Restaurant, Chinese, sweet and sour pork",270.0,260.0,-3.7,False,True
+2706435,Sweet and sour chicken or turkey,168081,"Restaurant, Chinese, sweet and sour chicken",250.0,250.0,0.0,False,True
+2706436,"Sweet and sour chicken or turkey, without vegetables",168081,"Restaurant, Chinese, sweet and sour chicken",250.0,250.0,0.0,False,True
+2706443,Orange chicken,167679,"Restaurant, Chinese, orange chicken",262.0,262.0,0.0,False,True
+2706444,Sesame chicken,168087,"Restaurant, Chinese, sesame chicken",293.0,293.0,0.0,False,True
+2706457,Fish sauce,174531,"Sauce, fish, ready-to-serve",35.0,35.0,0.0,False,True
+2706477,Corned beef hash,173332,"Beef, corned beef hash, with potato, canned",164.0,164.0,0.0,False,True
+2706502,Corned beef patty,173332,"Beef, corned beef hash, with potato, canned",164.0,164.0,0.0,False,True
+2706568,Imitation crab meat,174203,"Crustaceans, crab, alaska king, imitation, made from surimi",95.0,95.0,0.0,False,True
+2706584,"Hash, NS as to type of meat",173332,"Beef, corned beef hash, with potato, canned",164.0,164.0,0.0,False,True
+2706740,Szechuan beef,168072,"Restaurant, Chinese, beef and vegetables",105.0,105.0,0.0,False,True
+2706741,Hunan beef,168072,"Restaurant, Chinese, beef and vegetables",105.0,105.0,0.0,False,True
+2706790,"Chicken or turkey and vegetables including carrots, broccoli, and/or dark-green leafy; no potatoes, soy-based sauce",167678,"Restaurant, Chinese, chicken and vegetables",95.0,95.0,0.0,False,True
+2706794,General Tso chicken,167675,"Restaurant, Chinese, general tso's chicken",295.0,295.0,0.0,False,True
+2706796,Kung pao chicken,167676,"Restaurant, Chinese, kung pao chicken",129.0,129.0,0.0,False,True
+2706892,Cheeseburger (McDonalds),170691,"Fast foods, cheeseburger; single, regular patty, with condiments",270.0,270.0,0.0,False,False
+2706898,Quarter Pounder (McDonalds),170710,"Fast foods, hamburger, large, single patty, with condiments",256.0,256.0,0.0,False,True
+2706899,Whopper with cheese (Burger King),172081,"Fast foods, cheeseburger; single, large patty; with condiments, vegetables and mayonnaise",268.0,268.0,0.0,False,True
+2706900,Quarter Pounder with cheese (McDonalds),172082,"Fast foods, cheeseburger; single, large patty; with condiments",269.0,269.0,0.0,False,True
+2706914,Double cheeseburger (McDonalds),173319,"Fast foods, cheeseburger; double, regular patty; with condiments",282.0,282.0,0.0,False,True
+2706915,McDouble (McDonalds),173319,"Fast foods, cheeseburger; double, regular patty; with condiments",282.0,282.0,0.0,False,True
+2706916,Big Mac (McDonalds),172084,"Fast foods, cheeseburger; double, regular patty; double decker bun with condiments and special sauce",261.0,261.0,0.0,False,True
+2706924,Hamburger (McDonalds),170694,"Fast foods, hamburger; single, regular patty; with condiments",263.0,263.0,0.0,False,True
+2706931,Whopper (Burger King),173317,"Fast foods, hamburger; single, large patty; with condiments, vegetables and mayonnaise",226.0,226.0,0.0,False,True
+2707044,Corn dog,173345,"Corn dogs, frozen, prepared",250.0,250.0,0.0,False,True
+2707109,"Teriyaki chicken with rice and vegetable, diet frozen meal",173339,"Rice bowl with chicken, frozen entree, prepared (includes fried, teriyaki, and sweet and sour varieties)",126.0,126.0,0.0,False,True
+2707118,"Turkey with gravy, dressing, potatoes, vegetable, frozen meal",173338,"Turkey, stuffing, mashed potatoes w/gravy, assorted vegetables, frozen, microwaved",128.0,128.0,0.0,False,True
+2707136,"Soup, hot and sour",174808,"Soup, hot and sour, Chinese restaurant",39.0,39.0,0.0,False,True
+2707144,"Gravy, poultry",171566,"Gravy, chicken, canned or bottled, ready-to-serve",48.0,48.0,0.0,False,True
+2707145,"Gravy, beef",171564,"Gravy, beef, canned, ready-to-serve",53.0,53.0,0.0,False,False
+2707146,"Gravy, beef, fat free",171564,"Gravy, beef, canned, ready-to-serve",53.0,53.0,0.0,False,False
+2707147,"Gravy, poultry, fat free",171566,"Gravy, chicken, canned or bottled, ready-to-serve",48.0,48.0,0.0,False,True
+2707150,Oyster sauce,174529,"Sauce, oyster, ready-to-serve",51.0,51.0,0.0,False,True
+2707152,"Egg, whole, raw",171287,"Eggs, Grade A, Large, egg whole",143.0,143.0,0.0,False,True
+2707154,"Egg, whole, boiled or poached",171287,"Eggs, Grade A, Large, egg whole",143.0,143.0,0.0,True,True
+2707168,"Egg, white only, raw",172183,"Eggs, Grade A, Large, egg white",52.0,52.0,0.0,False,True
+2707172,"Egg, yolk only, raw",172184,"Eggs, Grade A, Large, egg yolk",322.0,328.0,1.9,False,True
+2707282,"Soup, egg drop",174807,"Soup, egg drop, Chinese restaurant",27.0,27.0,0.0,False,True
+2707390,Baked beans,173732,"Beans, baked, canned, with pork and sweet sauce",105.0,105.0,0.0,True,False
+2707391,"Baked beans, vegetarian",175182,"Beans, baked, canned, plain or vegetarian",94.0,94.0,0.0,True,False
+2707396,Refried beans,172438,"Refried beans, canned, traditional style",90.0,90.0,0.0,True,False
+2707399,"Refried beans, from canned, reduced sodium",174298,"Refried beans, canned, traditional, reduced sodium",89.0,89.0,0.0,True,False
+2707400,"Bean dip, made with refried beans",171832,"Dip, bean, original flavor",119.0,119.0,0.0,False,True
+2707402,"Hummus, plain",174289,"Hummus, commercial",237.0,243.0,2.5,False,True
+2707406,Pork and beans,173732,"Beans, baked, canned, with pork and sweet sauce",105.0,105.0,0.0,False,False
+2707422,Wasabi peas,173157,"Snacks, peas, roasted, wasabi-flavored",432.0,432.0,0.0,False,True
+2707429,"Papad, grilled or broiled",168106,Papad,371.0,371.0,0.0,False,True
+2707433,Soy nuts,172440,"Soybeans, mature seeds, roasted, salted",469.0,469.0,0.0,False,False
+2707434,Soy chips,173140,"Snacks, soy chips or crisps, salted",385.0,385.0,0.0,False,True
+2707435,Soybean curd,172449,"Tofu, soft, prepared with calcium sulfate and magnesium chloride (nigari)",61.0,61.0,0.0,False,False
+2707437,Soybean curd cheese,169083,"Soybean, curd cheese",151.0,151.0,0.0,False,True
+2707439,Miso,172442,Miso,198.0,198.0,0.0,False,False
+2707440,Natto,172443,Natto,211.0,211.0,0.0,False,False
+2707441,Hoisin sauce,172886,"Sauce, hoisin, ready-to-serve",220.0,220.0,0.0,False,True
+2707442,Soy sauce,174277,Soy sauce made from soy and wheat (shoyu),53.0,53.0,0.0,False,False
+2707443,"Soy sauce, reduced sodium",172473,"Soy sauce made from soy and wheat (shoyu), low sodium",57.0,57.0,0.0,False,False
+2707445,Teriyaki sauce,171167,"Sauce, teriyaki, ready-to-serve",89.0,89.0,0.0,False,False
+2707446,"Teriyaki sauce, reduced sodium",172890,"Sauce, teriyaki, ready-to-serve, reduced sodium",89.0,89.0,0.0,False,False
+2707447,Worcestershire sauce,171610,"Sauce, worcestershire",77.0,77.0,0.0,False,True
+2707448,"Soybean curd, deep fried",172451,"Tofu, fried",270.0,270.0,0.0,False,False
+2707451,"Textured vegetable protein, dry",174275,"Flour, soy, defatted",327.0,366.0,11.9,False,True
+2707465,"Bacon strip, meatless",172439,"Bacon, meatless",309.0,309.0,0.0,False,False
+2707466,Bacon bits,169893,"Bacon bits, meatless",476.0,476.0,0.0,False,True
+2707467,"Breakfast link, pattie, or slice, meatless",174269,"Sausage, meatless",255.0,255.0,0.0,False,False
+2707468,"Chicken, meatless, NFS",169886,"Chicken, meatless",224.0,224.0,0.0,False,True
+2707469,"Chicken, meatless, breaded, fried",167719,"Chicken, meatless, breaded, fried",234.0,234.0,0.0,False,True
+2707470,"Hot dog, vegetarian",169887,"Frankfurter, meatless",233.0,233.0,0.0,False,True
+2707471,"Luncheon slice, meatless-beef, chicken, salami or turkey",169066,"Luncheon slices, meatless",189.0,189.0,0.0,False,True
+2707472,"Meatball, meatless",169067,"Meatballs, meatless",197.0,197.0,0.0,False,True
+2707473,"Veggie burger patty, no bun",174287,"Veggie burgers or soyburgers, unprepared",177.0,177.0,0.0,False,True
+2707478,"Vegetarian, fillet",169068,Vegetarian fillets,290.0,290.0,0.0,False,True
+2707485,"Almonds, NFS",170158,"Nuts, almonds, dry roasted, without salt added",598.0,598.0,0.0,False,False
+2707486,"Almonds, unroasted",170567,"Nuts, almonds, whole, raw",579.0,626.0,8.1,False,True
+2707492,Brazil nuts,170569,"Nuts, brazilnuts, dried, unblanched",659.0,659.0,0.0,False,False
+2707493,"Cashews, NFS",170571,"Nuts, cashew nuts, dry roasted, without salt added",574.0,574.0,0.0,False,False
+2707494,"Cashews, unroasted",170571,"Nuts, cashew nuts, dry roasted, without salt added",574.0,574.0,0.0,False,False
+2707499,Chestnuts,170190,"Nuts, chestnuts, european, roasted",245.0,245.0,0.0,False,True
+2707500,"Coconut, fresh",170169,"Nuts, coconut meat, raw",354.0,354.0,0.0,False,False
+2707501,"Coconut, packaged",170577,"Nuts, coconut meat, dried (desiccated), sweetened, flaked, packaged",456.0,456.0,0.0,False,False
+2707502,Hazelnuts,170581,"Nuts, hazelnuts or filberts",628.0,628.0,0.0,False,False
+2707503,Macadamia nuts,168598,"Nuts, macadamia nuts, dry roasted, with salt added",716.0,716.0,0.0,False,False
+2707512,"Peanuts, NFS",174262,"Peanuts, all types, dry-roasted, with salt",587.0,587.0,0.0,False,False
+2707513,"Peanuts, boiled",174260,"Peanuts, all types, cooked, boiled, with salt",318.0,318.0,0.0,False,False
+2707514,"Peanuts, unroasted",172430,"Peanuts, all types, raw",567.0,567.0,0.0,False,False
+2707515,"Peanuts, roasted, salted",174261,"Peanuts, all types, oil-roasted, with salt",599.0,599.0,0.0,False,False
+2707516,"Peanuts, roasted, unsalted",175258,"Peanuts, all types, oil-roasted, without salt",599.0,599.0,0.0,False,False
+2707517,"Peanuts, dry roasted, salted",174262,"Peanuts, all types, dry-roasted, with salt",587.0,587.0,0.0,False,False
+2707519,"Peanuts, dry roasted, unsalted",173806,"Peanuts, all types, dry-roasted, without salt",587.0,587.0,0.0,False,False
+2707521,"Pecans, NFS",170182,"Nuts, pecans, halves, raw",691.0,750.0,8.5,False,True
+2707522,"Pecans, unroasted",170182,"Nuts, pecans, halves, raw",691.0,750.0,8.5,False,True
+2707526,Pine nuts,170591,"Nuts, pine nuts, dried",673.0,673.0,0.0,False,False
+2707527,"Pistachio nuts, NFS",170185,"Nuts, pistachio nuts, dry roasted, without salt added",572.0,572.0,0.0,False,False
+2707531,"Walnuts, excluding honey roasted",170187,"Nuts, walnuts, English, halves, raw",654.0,730.0,11.6,False,True
+2707534,"Almond butter, lower sodium",168588,"Almond butter, creamy",614.0,645.0,5.0,False,True
+2707535,Almond paste,170160,"Nuts, almond paste",458.0,458.0,0.0,False,False
+2707536,Cashew butter,168597,"Nuts, cashew butter, plain, with salt added",609.0,609.0,0.0,False,False
+2707537,Peanut butter,174266,"Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)",598.0,598.0,0.0,False,False
+2707538,"Peanut butter, lower sodium",172470,"Peanut butter, smooth style, without salt",598.0,598.0,0.0,False,False
+2707540,"Peanut butter, lower sugar",172457,"Peanut spread, reduced sugar",650.0,650.0,0.0,False,True
+2707541,"Peanut butter, reduced fat",172458,"Peanut butter, smooth, reduced fat",520.0,520.0,0.0,False,False
+2707542,"Peanut butter, vitamin and mineral fortified",172459,"Peanut butter, smooth, vitamin and mineral fortified",591.0,591.0,0.0,False,False
+2707546,Peanut sauce,174070,"Sauce, peanut, made from peanut butter, water, soy sauce",257.0,257.0,0.0,False,True
+2707568,"Coconut milk, used in cooking",170172,"Nuts, coconut milk, raw (liquid expressed from grated meat and water)",230.0,230.0,0.0,False,False
+2707571,"Coconut cream, canned, sweetened",170171,"Nuts, coconut cream, canned, sweetened",357.0,357.0,0.0,False,False
+2707572,"Coconut water, unsweetened",174831,"Beverages, Coconut water, ready-to-drink, unsweetened",18.0,18.0,0.0,False,True
+2707579,"Pumpkin seeds, NFS",170557,"Seeds, pumpkin and squash seed kernels, roasted, without salt",574.0,574.0,0.0,False,False
+2707581,"Pumpkin seeds, unsalted",170557,"Seeds, pumpkin and squash seed kernels, roasted, without salt",574.0,574.0,0.0,False,False
+2707582,"Sunflower seeds, plain, unsalted",170563,"Seeds, sunflower seed kernels, dry roasted, without salt",582.0,582.0,0.0,False,False
+2707585,"Sunflower seeds, NFS",170563,"Seeds, sunflower seed kernels, dry roasted, without salt",582.0,582.0,0.0,False,False
+2707586,Sesame seeds,169412,"Seeds, sesame seed kernels, dried (decorticated)",631.0,631.0,0.0,False,False
+2707588,Flax seeds,169414,"Flaxseed, ground",534.0,545.0,2.1,False,True
+2707590,Chia seeds,170554,"Seeds, chia seeds, dried",486.0,486.0,0.0,False,False
+2707591,"Bread, NS as to major flour",174924,"Bread, white, commercially prepared",266.0,267.0,0.4,False,True
+2707595,"Roll, NS as to major flour",172796,"Rolls, hamburger or hotdog, plain",279.0,279.0,0.0,False,False
+2707596,"Roll, hard, NS as to major flour",175031,"Rolls, hard (includes kaiser)",293.0,293.0,0.0,False,False
+2707597,"Roll, bran, NS as to type of bran",172797,"Rolls, hamburger or hotdog, mixed-grain",263.0,263.0,0.0,False,False
+2707598,"Bread, white",174924,"Bread, white, commercially prepared",266.0,267.0,0.4,False,True
+2707599,"Bread, white, toasted",174924,"Bread, white, commercially prepared",266.0,293.0,10.2,True,True
+2707604,"Bread, Cuban",172675,"Bread, french or vienna (includes sourdough)",272.0,272.0,0.0,False,True
+2707605,"Bread, Cuban, toasted",172675,"Bread, french or vienna (includes sourdough)",272.0,299.0,9.9,True,True
+2707610,"Bread, French or Vienna",172675,"Bread, french or vienna (includes sourdough)",272.0,272.0,0.0,False,True
+2707611,"Bread, French or Vienna, toasted",172675,"Bread, french or vienna (includes sourdough)",272.0,299.0,9.9,True,True
+2707612,"Focaccia, Italian, plain",167945,"Focaccia, Italian flatbread, plain",249.0,249.0,0.0,False,True
+2707613,"Bread, naan",174077,"Bread, naan, whole wheat, commercially prepared, refrigerated",286.0,311.0,8.7,True,True
+2707614,"Bread, Italian, Grecian, Armenian",174913,"Bread, Italian",259.0,259.0,0.0,False,False
+2707615,"Bread, Italian, Grecian, Armenian, toasted",174913,"Bread, Italian",259.0,285.0,10.0,True,False
+2707616,"Bread, pita",174915,"Bread, pita, white, enriched",275.0,275.0,0.0,False,False
+2707618,"Bread, cheese",167944,"Bread, cheese",408.0,408.0,0.0,False,True
+2707619,"Bread, cheese, toasted",167944,"Bread, cheese",408.0,448.0,9.8,True,True
+2707620,"Bread, cinnamon",171849,"Bread, cinnamon",253.0,253.0,0.0,False,True
+2707624,"Bread, egg, Challah",172673,"Bread, egg",287.0,287.0,0.0,False,False
+2707625,"Bread, egg, Challah, toasted",172673,"Bread, egg",287.0,315.0,9.8,True,False
+2707628,"Garlic bread, from frozen",167939,"Garlic bread, frozen",350.0,350.0,0.0,True,True
+2707635,"Bread, reduced calorie and/or high fiber, white or NFS",174922,"Bread, reduced-calorie, white",207.0,207.0,0.0,False,False
+2707636,"Bread, reduced calorie and/or high fiber, white or NFS, toasted",174922,"Bread, reduced-calorie, white",207.0,227.0,9.7,True,False
+2707639,"Bread, white, special formula, added fiber",167532,"Bread, white wheat",238.0,238.0,0.0,False,True
+2707641,"Bread, high protein, toasted",174917,"Bread, protein (includes gluten)",245.0,269.0,9.8,True,False
+2707642,"Bread, potato",167943,"Bread, potato",266.0,266.0,0.0,False,True
+2707643,"Bread, potato, toasted",167943,"Bread, potato",266.0,292.0,9.8,True,True
+2707646,"Bread, sour dough",172675,"Bread, french or vienna (includes sourdough)",272.0,272.0,0.0,False,True
+2707647,"Bread, sour dough, toasted",172675,"Bread, french or vienna (includes sourdough)",272.0,299.0,9.9,True,True
+2707654,"Roll, white, soft",172796,"Rolls, hamburger or hotdog, plain",279.0,279.0,0.0,False,False
+2707655,"Roll, white, hard",175031,"Rolls, hard (includes kaiser)",293.0,293.0,0.0,False,False
+2707656,"Roll, white, hot dog bun",174924,"Bread, white, commercially prepared",266.0,267.0,0.4,False,True
+2707657,"Roll, white, hamburger bun",174924,"Bread, white, commercially prepared",266.0,267.0,0.4,False,True
+2707658,"Roll, diet",172675,"Bread, french or vienna (includes sourdough)",272.0,272.0,0.0,False,True
+2707659,"Roll, egg bread",172673,"Bread, egg",287.0,287.0,0.0,False,False
+2707661,"Roll, French or Vienna",172675,"Bread, french or vienna (includes sourdough)",272.0,272.0,0.0,False,True
+2707663,"Roll, white, hoagie, submarine",172796,"Rolls, hamburger or hotdog, plain",279.0,279.0,0.0,False,False
+2707664,"Roll, Mexican, bolillo",174078,"Bread, roll, Mexican, bollilo",318.0,318.0,0.0,False,True
+2707665,"Roll, sour dough",172675,"Bread, french or vienna (includes sourdough)",272.0,272.0,0.0,False,True
+2707666,"Roll, sweet, no frosting",174107,"Rolls, dinner, sweet",321.0,321.0,0.0,False,True
+2707667,"Roll, sweet, cinnamon bun, no frosting",175034,"Sweet rolls, cinnamon, commercially prepared with raisins",372.0,372.0,0.0,False,False
+2707668,"Roll, sweet, cinnamon bun, frosted",167940,"Cinnamon buns, frosted (includes honey buns)",452.0,452.0,0.0,False,True
+2707670,"Pan Dulce, with fruit, no frosting",175034,"Sweet rolls, cinnamon, commercially prepared with raisins",372.0,372.0,0.0,False,False
+2707672,"Roll, sweet, with fruit, frosted, diet",167940,"Cinnamon buns, frosted (includes honey buns)",452.0,452.0,0.0,False,True
+2707674,"Pan Dulce, no topping",167935,"Bread, pan dulce, sweet yeast bread",367.0,367.0,0.0,False,True
+2707677,"Coffee cake, yeast type",175034,"Sweet rolls, cinnamon, commercially prepared with raisins",372.0,372.0,0.0,False,False
+2707678,Croissant,174987,"Croissants, butter",406.0,406.0,0.0,False,True
+2707679,"Croissant, cheese",174989,"Croissants, cheese",414.0,414.0,0.0,False,True
+2707684,Bagel,174899,"Bagels, plain, enriched, with calcium propionate (includes onion, poppy, sesame)",264.0,264.0,0.0,False,True
+2707690,"Breadsticks, hard, NFS",174929,"Bread, sticks, plain",412.0,412.0,0.0,False,False
+2707697,Croutons,172752,"Croutons, seasoned",465.0,465.0,0.0,False,False
+2707698,"Muffin, English",174994,"Muffins, English, plain, enriched, with ca prop (includes sourdough)",227.0,227.0,0.0,False,True
+2707702,Melba toast,174977,"Crackers, melba toast, plain",390.0,390.0,0.0,False,False
+2707705,Zwieback toast,171372,Zwieback,426.0,426.0,0.0,False,False
+2707706,"Bread, whole grain white",167532,"Bread, white wheat",238.0,238.0,0.0,False,True
+2707707,"Bread, whole grain white, toasted",167532,"Bread, white wheat",238.0,262.0,10.1,True,True
+2707708,"Bagel, whole grain white",167533,"Bagels, wheat",250.0,250.0,0.0,False,True
+2707709,"Bread, whole wheat",172688,"Bread, whole-wheat, commercially prepared",252.0,254.0,0.8,False,True
+2707710,"Bread, whole wheat, toasted",172688,"Bread, whole-wheat, commercially prepared",252.0,279.0,10.7,True,True
+2707713,"Bread, chappatti or roti",174075,"Bread, chapati or roti, whole wheat, commercially prepared, frozen",299.0,299.0,0.0,True,True
+2707715,"Bread, paratha",174076,"Bread, paratha, whole wheat, commercially prepared, frozen",326.0,326.0,0.0,True,True
+2707718,"Bread, sprouted wheat",171850,"Bread, wheat, sprouted",188.0,188.0,0.0,False,True
+2707719,"Bread, sprouted wheat, toasted",171850,"Bread, wheat, sprouted",188.0,207.0,10.1,True,True
+2707720,"Bread, wheat or cracked wheat",172686,"Bread, wheat",274.0,274.0,0.0,False,True
+2707721,"Bread, wheat or cracked wheat, toasted",172686,"Bread, wheat",274.0,301.0,9.9,True,True
+2707728,"Bread, French or Vienna, whole wheat",174091,"Bread, french or vienna, whole wheat",239.0,239.0,0.0,False,True
+2707730,"Bread, pita, whole wheat",174916,"Bread, pita, whole-wheat",262.0,262.0,0.0,False,False
+2707731,"Bread, pita, wheat or cracked wheat",174916,"Bread, pita, whole-wheat",262.0,262.0,0.0,False,False
+2707732,"Bagel, wheat",167533,"Bagels, wheat",250.0,250.0,0.0,False,True
+2707733,"Bagel, whole wheat",167533,"Bagels, wheat",250.0,250.0,0.0,False,True
+2707737,"Bagel, wheat bran",167533,"Bagels, wheat",250.0,250.0,0.0,False,True
+2707738,"Muffin, English, wheat bran",172761,"Muffins, English, wheat",223.0,223.0,0.0,False,False
+2707740,"Muffin, English, wheat or cracked wheat",172761,"Muffins, English, wheat",223.0,223.0,0.0,False,False
+2707741,"Muffin, English, whole wheat",172761,"Muffins, English, wheat",223.0,223.0,0.0,False,False
+2707744,"Muffin, English, whole grain white",172761,"Muffins, English, wheat",223.0,223.0,0.0,False,False
+2707746,"Roll, wheat or cracked wheat",175030,"Rolls, dinner, wheat",273.0,273.0,0.0,False,False
+2707747,"Roll, wheat or cracked wheat, hot dog bun",174089,"Rolls, hamburger or hot dog, wheat/cracked wheat",269.0,269.0,0.0,False,True
+2707748,"Roll, wheat or cracked wheat, hamburger bun",174089,"Rolls, hamburger or hot dog, wheat/cracked wheat",269.0,269.0,0.0,False,True
+2707749,"Roll, whole wheat",175030,"Rolls, dinner, wheat",273.0,273.0,0.0,False,False
+2707750,"Roll, whole wheat, hot dog bun",174090,"Rolls, hamburger or hot dog, whole wheat",269.0,269.0,0.0,False,True
+2707751,"Roll, whole wheat, hamburger bun",174090,"Rolls, hamburger or hot dog, whole wheat",269.0,269.0,0.0,False,True
+2707752,"Roll, whole grain white",174094,"Rolls, hamburger, whole grain white, calcium-fortified",255.0,255.0,0.0,False,True
+2707753,"Roll, whole grain white, hot dog bun",174094,"Rolls, hamburger, whole grain white, calcium-fortified",255.0,255.0,0.0,False,True
+2707754,"Roll, whole grain white, hamburger bun",174094,"Rolls, hamburger, whole grain white, calcium-fortified",255.0,255.0,0.0,False,True
+2707755,"Bread, rye",172684,"Bread, rye",259.0,259.0,0.0,False,False
+2707756,"Bread, rye, toasted",172684,"Bread, rye",259.0,285.0,10.0,True,False
+2707757,"Bread, marble rye and pumpernickel",172684,"Bread, rye",259.0,259.0,0.0,False,False
+2707758,"Bread, marble rye and pumpernickel, toasted",172684,"Bread, rye",259.0,285.0,10.0,True,False
+2707759,"Muffin, English, rye",172684,"Bread, rye",259.0,259.0,0.0,False,False
+2707760,"Bread, pumpernickel",174918,"Bread, pumpernickel",250.0,250.0,0.0,False,False
+2707761,"Bread, pumpernickel, toasted",174918,"Bread, pumpernickel",250.0,275.0,10.0,True,False
+2707762,"Bagel, pumpernickel",167533,"Bagels, wheat",250.0,250.0,0.0,False,True
+2707763,"Muffin, English, pumpernickel",174918,"Bread, pumpernickel",250.0,250.0,0.0,False,False
+2707764,"Bread, black",174918,"Bread, pumpernickel",250.0,250.0,0.0,False,False
+2707765,"Bread, black, toasted",174918,"Bread, pumpernickel",250.0,275.0,10.0,True,False
+2707766,"Roll, rye",172684,"Bread, rye",259.0,259.0,0.0,False,False
+2707767,"Roll, pumpernickel",174918,"Bread, pumpernickel",250.0,250.0,0.0,False,False
+2707768,"Bread, oatmeal",172678,"Bread, oatmeal",269.0,269.0,0.0,False,False
+2707769,"Bread, oatmeal, toasted",172678,"Bread, oatmeal",269.0,296.0,10.0,True,False
+2707770,"Bread, oat bran",172678,"Bread, oatmeal",269.0,299.0,11.2,False,False
+2707771,"Bread, oat bran, toasted",172678,"Bread, oatmeal",269.0,296.0,10.0,True,False
+2707772,"Bagel, oat bran",167533,"Bagels, wheat",250.0,250.0,0.0,False,True
+2707773,"Roll, oatmeal",172678,"Bread, oatmeal",269.0,269.0,0.0,False,False
+2707774,"Muffin, English, oat bran",172678,"Bread, oatmeal",269.0,269.0,0.0,False,False
+2707776,"Bread, multigrain, toasted",168013,"Bread, multi-grain (includes whole-grain)",265.0,291.0,9.8,True,True
+2707777,"Bread, multigrain",168013,"Bread, multi-grain (includes whole-grain)",265.0,265.0,0.0,False,True
+2707782,"Roll, multigrain",172797,"Rolls, hamburger or hotdog, mixed-grain",263.0,263.0,0.0,False,False
+2707783,"Roll, multigrain, hot dog bun",172797,"Rolls, hamburger or hotdog, mixed-grain",263.0,263.0,0.0,False,False
+2707784,"Roll, multigrain, hamburger bun",172797,"Rolls, hamburger or hotdog, mixed-grain",263.0,263.0,0.0,False,False
+2707785,"Bagel, multigrain",167533,"Bagels, wheat",250.0,250.0,0.0,False,True
+2707787,"Muffin, English, multigrain",172761,"Muffins, English, wheat",223.0,223.0,0.0,False,False
+2707788,"Bread, barley",172686,"Bread, wheat",274.0,274.0,0.0,False,True
+2707794,"Bread, rice",174100,"Bread, gluten-free, white, made with rice flour, corn starch, and/or tapioca",248.0,248.0,0.0,False,True
+2707795,"Bread, rice, toasted",174100,"Bread, gluten-free, white, made with rice flour, corn starch, and/or tapioca",248.0,273.0,10.1,True,True
+2707797,"Bread, gluten free",174100,"Bread, gluten-free, white, made with rice flour, corn starch, and/or tapioca",248.0,248.0,0.0,False,True
+2707798,"Bread, gluten free, toasted",174100,"Bread, gluten-free, white, made with rice flour, corn starch, and/or tapioca",248.0,273.0,10.1,True,True
+2707799,"Breadsticks, hard, gluten free",174104,"Crackers, gluten-free, multi-seeded and multigrain",453.0,453.0,0.0,False,True
+2707800,"Roll, gluten free",171862,"Rolls, gluten-free, white, made with rice flour, rice starch, and corn starch",239.0,239.0,0.0,False,True
+2707802,"Biscuit, from refrigerated dough",172669,"Biscuits, plain or buttermilk, refrigerated dough, higher fat, baked",324.0,324.0,0.0,False,True
+2707803,"Biscuit, from fast food / restaurant",170302,"Fast food, biscuit",370.0,370.0,0.0,False,True
+2707810,"Cornbread, prepared from mix",174909,"Bread, cornbread, dry mix, prepared with 2% milk, 80% margarine, and eggs",330.0,330.0,0.0,False,True
+2707812,Cornbread stuffing,172693,"Bread, stuffing, cornbread, dry mix, prepared",179.0,179.0,0.0,False,True
+2707813,"Cornbread muffin, stick, round",175002,"Muffins, corn, commercially prepared",305.0,305.0,0.0,False,False
+2707819,Hush puppy,170301,"Fast foods, hush puppies",296.0,296.0,0.0,False,False
+2707823,"Tortilla, corn",175036,"Tortillas, ready-to-bake or -fry, corn",218.0,218.0,0.0,False,False
+2707824,"Tortilla, flour",175037,"Tortillas, ready-to-bake or -fry, flour, refrigerated",306.0,306.0,0.0,False,False
+2707825,"Tortilla, whole wheat",174081,"Tortillas, ready-to-bake or -fry, whole wheat",310.0,310.0,0.0,True,True
+2707826,"Taco shell, corn",172800,"Taco shells, baked",476.0,476.0,0.0,False,True
+2707829,"Muffin, NFS",172765,"Muffins, blueberry, commercially prepared (Includes mini-muffins)",375.0,375.0,0.0,False,True
+2707830,"Muffin, fruit",172765,"Muffins, blueberry, commercially prepared (Includes mini-muffins)",375.0,375.0,0.0,False,True
+2707831,"Muffin, fruit, low fat",167929,"Muffin, blueberry, commercially prepared, low-fat",255.0,255.0,0.0,False,True
+2707840,"Muffin, oat bran",172769,"Muffins, oat bran",270.0,270.0,0.0,False,False
+2707847,"Bread, Boston Brown",172686,"Bread, wheat",274.0,274.0,0.0,False,True
+2707854,"Cake, angel food",172695,"Cake, angelfood, dry mix, prepared",257.0,257.0,0.0,True,False
+2707858,"Cake, Boston cream pie",172696,"Cake, boston cream pie, commercially prepared",252.0,252.0,0.0,False,False
+2707873,"Snack cake, chocolate",174942,"Cake, snack cakes, creme-filled, chocolate with frosting",399.0,399.0,0.0,False,True
+2707874,"Snack cake, white",174943,"Cake, snack cakes, creme-filled, sponge",374.0,374.0,0.0,False,True
+2707875,"Cake, fruit cake",174939,"Cake, fruitcake, commercially prepared",324.0,324.0,0.0,False,False
+2707882,"Cake, pound",172704,"Cake, pound, commercially prepared, butter (includes fresh and frozen)",353.0,353.0,0.0,False,False
+2707886,"Cake, sponge",172706,"Cake, sponge, commercially prepared",290.0,290.0,0.0,False,True
+2707899,"Cookie, NFS",172716,"Cookies, chocolate chip, commercially prepared, regular, higher fat, enriched",492.0,492.0,0.0,False,False
+2707900,"Cookie, almond",174967,"Cookies, shortbread, commercially prepared, plain",514.0,514.0,0.0,False,True
+2707901,"Cookie, applesauce",172725,"Cookies, oatmeal, commercially prepared, regular",450.0,450.0,0.0,False,False
+2707903,"Cookie, brownie, NS as to icing",172713,"Cookies, brownies, commercially prepared",405.0,405.0,0.0,False,False
+2707904,"Cookie, brownie, without icing",172713,"Cookies, brownies, commercially prepared",405.0,405.0,0.0,False,False
+2707906,"Cookie, brownie, reduced fat, NS as to icing",171840,"Cookies, brownies, commercially prepared, reduced fat, with added fiber",345.0,345.0,0.0,False,True
+2707907,"Cookie, butterscotch, brownie",172713,"Cookies, brownies, commercially prepared",405.0,405.0,0.0,False,False
+2707908,"Cookie, bar, with chocolate",172716,"Cookies, chocolate chip, commercially prepared, regular, higher fat, enriched",492.0,492.0,0.0,False,False
+2707909,"Cookie, chocolate chip",172716,"Cookies, chocolate chip, commercially prepared, regular, higher fat, enriched",492.0,492.0,0.0,False,False
+2707911,"Cookie, chocolate chip, reduced fat",172715,"Cookies, chocolate chip, commercially prepared, regular, lower fat",451.0,451.0,0.0,False,False
+2707912,"Cookie, chocolate chip sandwich",174095,"Cookies, chocolate chip sandwich, with creme filling",425.0,425.0,0.0,False,True
+2707913,"Cookie, chocolate, made with rice cereal",174096,"Cookies, chocolate, made with rice cereal",440.0,440.0,0.0,False,True
+2707914,"Cookie, chocolate, made with oatmeal and coconut, no bake",172725,"Cookies, oatmeal, commercially prepared, regular",450.0,450.0,0.0,False,False
+2707915,"Cookie, chocolate or fudge",172714,"Cookies, chocolate wafers",433.0,433.0,0.0,False,False
+2707916,"Cookie, marshmallow, chocolate-covered",172723,"Cookies, marshmallow, chocolate-coated (includes marshmallow pies)",421.0,421.0,0.0,False,False
+2707917,"Cookie, marshmallow pie, chocolate covered",172723,"Cookies, marshmallow, chocolate-coated (includes marshmallow pies)",421.0,421.0,0.0,False,False
+2707918,"Cookie, chocolate, with icing or coating",174080,"Cookie, chocolate, with icing or coating",507.0,507.0,0.0,False,True
+2707919,"Cookie, sugar wafer, chocolate-covered",174088,"Cookies, sugar wafer, chocolate-covered",526.0,526.0,0.0,False,True
+2707920,"Cookie, chocolate sandwich",172718,"Cookies, chocolate sandwich, with creme filling, regular",464.0,464.0,0.0,False,False
+2707921,"Cookie, chocolate sandwich, reduced fat",171841,"Cookies, chocolate sandwich, with creme filling, reduced fat",436.0,436.0,0.0,False,True
+2707922,"Cookie, chocolate, sandwich, with extra filling",172720,"Cookies, chocolate sandwich, with extra creme filling",497.0,497.0,0.0,False,False
+2707923,"Cookie, chocolate and vanilla sandwich",172718,"Cookies, chocolate sandwich, with creme filling, regular",464.0,464.0,0.0,False,False
+2707924,"Cookie, chocolate wafer",172714,"Cookies, chocolate wafers",433.0,433.0,0.0,False,False
+2707926,"Cookie bar, with chocolate, nuts, and graham crackers",172716,"Cookies, chocolate chip, commercially prepared, regular, higher fat, enriched",492.0,492.0,0.0,False,False
+2707927,"Cookie, coconut",171847,"Cookies, coconut macaroon",460.0,460.0,0.0,False,True
+2707928,"Cookie, fruit-filled bar",172721,"Cookies, fig bars",348.0,348.0,0.0,False,False
+2707929,"Cookie, fig bar",172721,"Cookies, fig bars",348.0,348.0,0.0,False,False
+2707930,"Cookie, fortune",172722,"Cookies, fortune",378.0,378.0,0.0,False,True
+2707931,"Cookie, cone shell, ice cream type, wafer or cake",175000,"Ice cream cones, cake or wafer-type",417.0,417.0,0.0,False,False
+2707932,"Cookie, gingersnaps",174956,"Cookies, gingersnaps",416.0,416.0,0.0,False,False
+2707933,"Cookie, granola",169063,"Breakfast bars, oats, sugar, raisins, coconut (include granola bar)",464.0,464.0,0.0,False,True
+2707934,"Cookie, ladyfinger",174959,"Cookies, ladyfingers, with lemon juice and rind",365.0,365.0,0.0,False,False
+2707936,"Cookie, macaroon",171847,"Cookies, coconut macaroon",460.0,460.0,0.0,False,True
+2707937,"Cookie, marshmallow, with coconut",172723,"Cookies, marshmallow, chocolate-coated (includes marshmallow pies)",421.0,421.0,0.0,False,False
+2707938,"Cookie, marshmallow, with rice cereal, no bake",169687,"Snacks, KELLOGG, KELLOGG'S RICE KRISPIES TREATS Squares",417.0,417.0,0.0,False,True
+2707939,"Cookie, marshmallow, with rice cereal and chocolate chips",174097,"Cookies, marshmallow, with rice cereal and chocolate chips",435.0,435.0,0.0,False,True
+2707940,"Cookie, marshmallow and peanut butter, with oat cereal, no bake",169687,"Snacks, KELLOGG, KELLOGG'S RICE KRISPIES TREATS Squares",417.0,417.0,0.0,False,True
+2707942,"Cookie, molasses",172724,"Cookies, molasses",430.0,430.0,0.0,False,False
+2707943,"Cookie, Lebkuchen",172724,"Cookies, molasses",430.0,430.0,0.0,False,False
+2707944,"Cookie, multigrain, high fiber",169063,"Breakfast bars, oats, sugar, raisins, coconut (include granola bar)",464.0,464.0,0.0,False,True
+2707945,"Cookie, oatmeal",172725,"Cookies, oatmeal, commercially prepared, regular",450.0,450.0,0.0,False,False
+2707946,"Cookie, oatmeal, with raisins",172725,"Cookies, oatmeal, commercially prepared, regular",450.0,450.0,0.0,False,False
+2707947,"Cookie, oatmeal, reduced fat, NS as to raisins",171865,"Cookies, oatmeal, reduced fat",365.0,365.0,0.0,False,True
+2707948,"Cookie, oatmeal sandwich, with creme filling",171842,"Cookies, oatmeal sandwich, with creme filling",398.0,398.0,0.0,False,True
+2707950,"Cookie, oatmeal sandwich, with peanut butter and jelly filling",171842,"Cookies, oatmeal sandwich, with creme filling",398.0,398.0,0.0,False,True
+2707951,"Cookie, oatmeal, with chocolate and peanut butter, no bake",172725,"Cookies, oatmeal, commercially prepared, regular",450.0,450.0,0.0,False,False
+2707952,"Cookie, peanut butter",172727,"Cookies, peanut butter, commercially prepared, regular",473.0,473.0,0.0,False,False
+2707954,"Cookie, peanut butter with rice cereal, no bake",169687,"Snacks, KELLOGG, KELLOGG'S RICE KRISPIES TREATS Squares",417.0,417.0,0.0,False,True
+2707955,"Cookie, peanut butter sandwich",174965,"Cookies, peanut butter sandwich, regular",478.0,478.0,0.0,False,False
+2707956,"Cookie, with peanut butter filling, chocolate-coated",171836,"Cookie, with peanut butter filling, chocolate-coated",562.0,562.0,0.0,False,True
+2707957,"Cookie, Pfeffernusse",174967,"Cookies, shortbread, commercially prepared, plain",514.0,514.0,0.0,False,True
+2707958,"Cookie, Pizzelle",175000,"Ice cream cones, cake or wafer-type",417.0,417.0,0.0,False,False
+2707959,"Cookie, pumpkin",172725,"Cookies, oatmeal, commercially prepared, regular",450.0,450.0,0.0,False,False
+2707960,"Cookie, raisin",174966,"Cookies, raisin, soft-type",401.0,401.0,0.0,False,False
+2707961,"Cookie, raisin sandwich, cream-filled",171842,"Cookies, oatmeal sandwich, with creme filling",398.0,398.0,0.0,False,True
+2707962,"Cookie, rum ball, no bake",174967,"Cookies, shortbread, commercially prepared, plain",514.0,514.0,0.0,False,True
+2707963,"Cookie, sandwich-type, not chocolate or vanilla",172737,"Cookies, vanilla sandwich with creme filling",483.0,483.0,0.0,False,False
+2707964,"Cookie, shortbread",174967,"Cookies, shortbread, commercially prepared, plain",514.0,514.0,0.0,False,True
+2707965,"Cookie, shortbread, reduced fat",174087,"Cookies, shortbread, reduced fat",451.0,451.0,0.0,False,True
+2707967,Pocky,171866,"Cookies, chocolate cream covered biscuit sticks",447.0,447.0,0.0,False,True
+2707968,"Cookie, animal",168014,"Cookies, animal crackers (includes arrowroot, tea biscuits)",446.0,446.0,0.0,False,False
+2707969,"Cookie, animal, with frosting or icing",171837,"Cookies, animal, with frosting or icing",509.0,509.0,0.0,False,True
+2707970,"Cookie, butter or sugar",174971,"Cookies, sugar, commercially prepared, regular (includes vanilla)",464.0,464.0,0.0,False,False
+2707971,Marie biscuit,171867,"Cookies, Marie biscuit",406.0,406.0,0.0,False,True
+2707973,"Cookie, sugar wafer",172736,"Cookies, sugar wafers with creme filling, regular",502.0,502.0,0.0,False,False
+2707974,"Cookie, toffee bar",172716,"Cookies, chocolate chip, commercially prepared, regular, higher fat, enriched",492.0,492.0,0.0,False,False
+2707975,"Cookie, vanilla sandwich",172737,"Cookies, vanilla sandwich with creme filling",483.0,483.0,0.0,False,False
+2707976,"Cookie, vanilla sandwich, extra filling",172720,"Cookies, chocolate sandwich, with extra creme filling",497.0,497.0,0.0,False,False
+2707977,"Cookie, vanilla sandwich, reduced fat",171868,"Cookies, vanilla sandwich with creme filling, reduced fat",423.0,423.0,0.0,False,True
+2707978,"Cookie, butter or sugar, with chocolate icing or filling",174079,"Cookie, butter or sugar, with chocolate icing or filling",503.0,503.0,0.0,False,True
+2707980,"Cookie, tea, Japanese",172722,"Cookies, fortune",378.0,378.0,0.0,False,True
+2707981,"Cookie, vanilla wafer",174974,"Cookies, vanilla wafers, higher fat",455.0,455.0,0.0,False,False
+2707982,"Cookie, vanilla wafer, reduced fat",174973,"Cookies, vanilla wafers, lower fat",441.0,441.0,0.0,False,False
+2707983,"Cookie, vanilla with caramel, coconut, and chocolate coating",171835,"Cookie, vanilla with caramel, coconut, and chocolate coating",489.0,489.0,0.0,False,False
+2707984,"Cookie, rugelach",172721,"Cookies, fig bars",348.0,348.0,0.0,False,False
+2707985,"Cookie, chocolate chip, reduced sugar",172732,"Cookies, chocolate chip, commercially prepared, special dietary",450.0,450.0,0.0,False,False
+2707986,"Cookie, oatmeal, reduced sugar",172734,"Cookies, oatmeal, commercially prepared, special dietary",449.0,449.0,0.0,False,False
+2707987,"Cookie, sandwich, reduced sugar",172733,"Cookies, chocolate sandwich, with creme filling, special dietary",461.0,461.0,0.0,False,False
+2707988,"Cookie, sugar or plain, sugar free",171843,"Cookies, peanut butter, commercially prepared, sugar free",523.0,523.0,0.0,False,True
+2707989,"Cookie, sugar wafer, sugar free",174970,"Cookies, sugar wafer, with creme filling, sugar free",531.0,531.0,0.0,False,False
+2707990,"Cookie, peanut butter, sugar free",171843,"Cookies, peanut butter, commercially prepared, sugar free",523.0,523.0,0.0,False,True
+2707991,"Cookie, gluten free",171857,"Cookies, gluten-free, chocolate sandwich, with creme filling",474.0,474.0,0.0,False,True
+2707994,"Tart, all types",172784,"Pie, fried pies, fruit",316.0,316.0,0.0,False,False
+2707996,"Pie, apple, fast food",172784,"Pie, fried pies, fruit",316.0,316.0,0.0,False,False
+2708007,"Pie, custard",172783,"Pie, egg custard, commercially prepared",210.0,210.0,0.0,False,True
+2708017,Pie shell,175025,"Pie crust, standard-type, frozen, ready-to-bake, enriched, baked",508.0,508.0,0.0,False,True
+2708018,"Pie shell, graham cracker",167520,"Pie Crust, Cookie-type, Graham Cracker, Ready Crust",501.0,501.0,0.0,False,True
+2708031,"Cream puff, eclair, custard or cream filled, iced",167534,"Cream puff, eclair, custard or cream filled, iced",334.0,334.0,0.0,False,True
+2708033,"Cream puff, no filling or icing",174986,"Cream puff shell, prepared from recipe",360.0,360.0,0.0,False,True
+2708046,"Turnover, fruit",172784,"Pie, fried pies, fruit",316.0,316.0,0.0,False,False
+2708053,"Pastry, puff",172738,"Puff pastry, frozen, ready-to-bake, baked",558.0,558.0,0.0,False,True
+2708058,"Breakfast pastry, NFS",172755,"Danish pastry, fruit, enriched (includes apple, cinnamon, raisin, lemon, raspberry, strawberry)",371.0,371.0,0.0,False,False
+2708059,"Danish pastry, plain or spice",172753,"Danish pastry, cinnamon, enriched",403.0,403.0,0.0,False,False
+2708060,"Danish pastry, with fruit",172755,"Danish pastry, fruit, enriched (includes apple, cinnamon, raisin, lemon, raspberry, strawberry)",371.0,371.0,0.0,False,False
+2708061,"Danish pastry, with cheese",172754,"Danish pastry, cheese",374.0,374.0,0.0,False,False
+2708063,"Doughnut, cake type, plain",174990,"Doughnuts, cake-type, plain (includes unsugared, old-fashioned)",434.0,434.0,0.0,False,True
+2708072,"Doughnut, yeast type",172758,"Doughnuts, yeast-leavened, glazed, enriched (includes honey buns)",421.0,421.0,0.0,False,True
+2708077,Breakfast tart,167927,"Toaster Pastries, fruit, frosted (include apples, blueberry, cherry, strawberry)",385.0,385.0,0.0,False,True
+2708078,"Breakfast tart, lowfat",175069,"Tart, breakfast, low fat",372.0,372.0,0.0,False,False
+2708082,Cereal or granola bar (General Mills Fiber One Chewy Bar),173149,"Formulated bar, high fiber, chewy, oats and chocolate",389.0,389.0,0.0,False,True
+2708083,Cereal or granola bar (Kellogg's Nutri-Grain Cereal Bar),168862,"Snacks, KELLOGG, KELLOGG'S, NUTRI-GRAIN Cereal Bars, fruit",365.0,365.0,0.0,False,True
+2708084,Cereal or granola bar (Kellogg's Nutri-Grain Yogurt Bar),168862,"Snacks, KELLOGG, KELLOGG'S, NUTRI-GRAIN Cereal Bars, fruit",365.0,365.0,0.0,False,True
+2708085,Cereal or granola bar (Kellogg's Nutri-Grain Fruit and Nut Bar),173151,"Snacks, NUTRI-GRAIN FRUIT AND NUT BAR",403.0,403.0,0.0,False,True
+2708086,Milk 'n Cereal bar,174650,Milk and cereal bar,413.0,413.0,0.0,False,True
+2708087,Cereal or granola bar (Kellogg's Special K bar),173006,Rice and Wheat cereal bar,409.0,409.0,0.0,False,True
+2708088,Cereal or granola bar (Kashi Chewy),174793,"Snacks, granola bar, KASHI GOLEAN, chewy, mixed flavors",390.0,390.0,0.0,False,True
+2708089,Cereal or granola bar (Kashi Crunchy),174794,"Snacks, granola bar, KASHI TLC Bar, chewy, mixed flavors",429.0,429.0,0.0,False,True
+2708091,Cereal or granola bar (General Mills Nature Valley Chewy Trail Mix),173153,"Snacks, granola bar, GENERAL MILLS, NATURE VALLEY, CHEWY TRAIL MIX",415.0,415.0,0.0,False,True
+2708092,"Cereal or granola bar, with yogurt coating (General Mills Nature Valley Chewy Granola Bar)",174802,"Snacks, granola bar, GENERAL MILLS, NATURE VALLEY, with yogurt coating",423.0,423.0,0.0,False,True
+2708093,Cereal or granola bar (General Mills Nature Valley Sweet and Salty Granola Bar),174801,"Snacks, granola bar, GENERAL MILLS NATURE VALLEY, SWEET&SALTY NUT, peanut",487.0,487.0,0.0,False,True
+2708094,Cereal or granola bar (General Mills Nature Valley Crunchy Granola Bar),167542,"Snacks, granola bars, hard, plain",471.0,471.0,0.0,False,False
+2708095,Cereal or granola bar (Quaker Chewy Granola Bar),169674,"Snacks, granola bars, soft, uncoated, chocolate chip",418.0,418.0,0.0,False,False
+2708096,Cereal or granola bar (Quaker Chewy 90 Calorie Granola Bar),174800,"Snacks, granola bar, QUAKER, chewy, 90 Calorie Bar",408.0,408.0,0.0,False,True
+2708097,Cereal or granola bar (Quaker Chewy 25% Less Sugar Granola Bar),173145,"Snacks, granola bar, chewy, reduced sugar, all flavors",412.0,412.0,0.0,False,True
+2708098,Cereal or granola bar (Quaker Chewy Dipps Granola Bar),173154,"Snacks, granola bar, QUAKER, DIPPS, all flavors",480.0,480.0,0.0,False,False
+2708099,Cereal or granola bar (Quaker Granola Bites),173146,"Snacks, granola bites, mixed flavors",451.0,451.0,0.0,False,True
+2708100,"Snack bar, oatmeal",174795,"Snacks, granola bars, QUAKER OATMEAL TO GO, all flavors",389.0,389.0,0.0,False,True
+2708101,"Cereal or Granola bar, NFS",167542,"Snacks, granola bars, hard, plain",471.0,471.0,0.0,False,False
+2708102,"Cereal or granola bar, lowfat, NFS",174800,"Snacks, granola bar, QUAKER, chewy, 90 Calorie Bar",408.0,408.0,0.0,False,True
+2708103,"Cereal or granola bar, nonfat",168861,"Snacks, granola bar, fruit-filled, nonfat",342.0,342.0,0.0,False,True
+2708104,"Cereal or granola bar, reduced sugar, NFS",173145,"Snacks, granola bar, chewy, reduced sugar, all flavors",412.0,412.0,0.0,False,True
+2708106,"Cereal or granola bar, peanuts , oats, sugar, wheat germ",167542,"Snacks, granola bars, hard, plain",471.0,471.0,0.0,False,False
+2708107,"Cereal or granola bar, chocolate coated, NFS",173154,"Snacks, granola bar, QUAKER, DIPPS, all flavors",480.0,480.0,0.0,False,False
+2708108,"Cereal or granola bar, with coconut, chocolate coated",169863,"Snacks, granola bar, with coconut, chocolate coated",531.0,531.0,0.0,False,True
+2708109,"Cereal or granola bar with nuts, chocolate coated",168095,"Granola bar, soft, milk chocolate coated, peanut butter",536.0,536.0,0.0,False,True
+2708110,"Cereal or granola bar, oats, nuts, coated with non-chocolate coating",173148,"Snacks, granola bars, soft, almond, confectioners coating",455.0,455.0,0.0,False,True
+2708111,"Cereal or granola bar, coated with non-chocolate coating",167547,"Snacks, granola bars, soft, coated, milk chocolate coating, peanut butter",508.0,508.0,0.0,False,False
+2708112,"Cereal or granola bar, high fiber, coated with non-chocolate yogurt coating",173149,"Formulated bar, high fiber, chewy, oats and chocolate",389.0,389.0,0.0,False,True
+2708113,"Cereal or granola bar, with rice cereal",169687,"Snacks, KELLOGG, KELLOGG'S RICE KRISPIES TREATS Squares",417.0,417.0,0.0,False,True
+2708114,"Breakfast bar, NFS",167734,"Breakfast bar, corn flake crust with fruit",376.0,376.0,0.0,False,True
+2708115,"Breakfast bar, date, with yogurt coating",172721,"Cookies, fig bars",348.0,348.0,0.0,False,False
+2708116,"Breakfast bar, cereal crust with fruit filling, lowfat",167734,"Breakfast bar, corn flake crust with fruit",376.0,376.0,0.0,False,True
+2708117,Nutrition bar (Balance Original Bar),173159,"Snack, BALANCE, original bar",415.0,415.0,0.0,False,True
+2708118,Nutrition bar (Clif Bar),174799,"Snacks, CLIF BAR, mixed flavors",346.0,346.0,0.0,False,False
+2708119,Nutrition bar (Clif Kids Organic Zbar),173477,Clif Z bar,416.0,416.0,0.0,False,False
+2708120,Nutrition bar (PowerBar),173137,"Formulated bar, POWER BAR, chocolate",363.0,363.0,0.0,False,True
+2708121,Nutrition bar (Slim Fast Original Meal Bar),173139,"Formulated bar, SLIM-FAST OPTIMA meal bar, milk chocolate peanut",386.0,386.0,0.0,False,True
+2708122,Nutrition bar (Snickers Marathon Protein Bar),174786,"Formulated bar, MARS SNACKFOOD US, SNICKERS MARATHON Protein Performance Bar, Caramel Nut Rush",415.0,415.0,0.0,False,True
+2708123,Nutrition bar (South Beach Living Meal Bar),173139,"Formulated bar, SLIM-FAST OPTIMA meal bar, milk chocolate peanut",386.0,386.0,0.0,False,True
+2708124,Nutrition bar (South Beach Living High Protein Bar),173158,"Formulated Bar, SOUTH BEACH protein bar",412.0,412.0,0.0,False,True
+2708125,Nutrition bar (Tiger's Milk),167946,"SCHIFF,TIGER'S MILK BAR",387.0,387.0,0.0,False,False
+2708126,Nutrition bar (Zone Perfect Classic Crunch),174792,"Formulated bar, ZONE PERFECT CLASSIC CRUNCH BAR, mixed flavors",426.0,426.0,0.0,False,True
+2708129,Baby Toddler bar,171388,"Babyfood, fortified cereal bar, fruit filling",344.0,344.0,0.0,False,True
+2708132,"Crackers, NFS",174982,"Crackers, standard snack-type, regular",510.0,510.0,0.0,False,True
+2708133,Graham crackers,174957,"Cookies, graham crackers, plain or honey (includes cinnamon)",430.0,430.0,0.0,False,False
+2708134,Graham crackers (Teddy Grahams),174957,"Cookies, graham crackers, plain or honey (includes cinnamon)",430.0,430.0,0.0,False,False
+2708135,"Graham crackers, chocolate covered",174958,"Cookies, graham crackers, chocolate-coated",500.0,500.0,0.0,False,False
+2708136,"Crackers, oatmeal",174985,"Crackers, wheat, regular",455.0,455.0,0.0,False,False
+2708137,"Crackers, Cuban",172724,"Cookies, molasses",430.0,430.0,0.0,False,False
+2708138,"Graham crackers, reduced fat",174083,"Cookies, graham crackers, plain or honey, lowfat",386.0,386.0,0.0,False,True
+2708139,"Graham crackers, sandwich, with filling",172737,"Cookies, vanilla sandwich with creme filling",483.0,483.0,0.0,False,False
+2708141,"Crackers, butter, reduced sodium",172823,"Crackers, whole-wheat, low salt",443.0,443.0,0.0,False,False
+2708142,"Crackers, matzo, reduced sodium",172740,"Crackers, matzo, plain",395.0,395.0,0.0,False,False
+2708144,"Crackers, wheat, reduced sodium",172823,"Crackers, whole-wheat, low salt",443.0,443.0,0.0,False,False
+2708145,"Crackers, woven wheat, reduced sodium",172823,"Crackers, whole-wheat, low salt",443.0,443.0,0.0,False,False
+2708146,"Crackers, butter, plain",174982,"Crackers, standard snack-type, regular",510.0,510.0,0.0,False,True
+2708147,"Crackers, butter, flavored",174982,"Crackers, standard snack-type, regular",510.0,510.0,0.0,False,True
+2708148,"Crackers, butter (Ritz)",174982,"Crackers, standard snack-type, regular",510.0,510.0,0.0,False,True
+2708149,"Crackers, butter, reduced fat",167934,"Crackers, wheat, reduced fat",444.0,444.0,0.0,False,True
+2708150,"Crackers, cheese",174975,"Crackers, cheese, regular",489.0,489.0,0.0,False,False
+2708151,"Crackers, cheese (Cheez-It)",174975,"Crackers, cheese, regular",489.0,489.0,0.0,False,False
+2708152,"Crackers, cheese (Goldfish)",174975,"Crackers, cheese, regular",489.0,489.0,0.0,False,False
+2708153,"Crackers, cheese, reduced fat",167941,"Crackers, cheese, reduced fat",418.0,418.0,0.0,False,True
+2708154,"Crackers, cheese, reduced sodium",175060,"Crackers, cheese, low sodium",503.0,503.0,0.0,False,False
+2708155,"Crackers, cheese, whole grain",174084,"Crackers, cheese, whole grain",412.0,412.0,0.0,False,True
+2708156,"Crackers, crispbread",172739,"Crackers, crispbread, rye",366.0,366.0,0.0,False,False
+2708158,"Crackers, matzo",172740,"Crackers, matzo, plain",395.0,395.0,0.0,False,False
+2708159,"Crackers, milk",174980,"Crackers, milk",446.0,446.0,0.0,False,False
+2708160,"Crackers, oyster",172746,"Crackers, saltines (includes oyster, soda, soup)",418.0,418.0,0.0,False,False
+2708161,"Chips, rice",173155,"Snacks, brown rice chips",384.0,384.0,0.0,False,True
+2708162,Rice cake,168107,"Rice cake, cracker (include hain mini rice cakes)",392.0,392.0,0.0,False,True
+2708163,"Crackers, rice",173161,Rice crackers,416.0,416.0,0.0,False,True
+2708165,Popcorn cake,167550,"Snacks, popcorn, cakes",384.0,384.0,0.0,False,False
+2708167,"Crackers, saltine",172746,"Crackers, saltines (includes oyster, soda, soup)",418.0,418.0,0.0,False,False
+2708168,"Crackers, saltine, reduced fat",175068,"Crackers, saltines, fat-free, low-sodium",393.0,393.0,0.0,False,False
+2708169,"Crackers, saltine, multigrain",167942,"Crackers, saltines, whole wheat (includes multi-grain)",398.0,398.0,0.0,False,True
+2708170,"Crackers, multigrain",171838,"Crackers, multigrain",482.0,482.0,0.0,False,True
+2708171,"Crackers, sandwich",174984,"Crackers, standard snack-type, sandwich, with peanut butter filling",494.0,494.0,0.0,False,False
+2708172,"Crackers, sandwich, peanut butter filled",174984,"Crackers, standard snack-type, sandwich, with peanut butter filling",494.0,494.0,0.0,False,False
+2708174,"Crackers, sandwich, reduced fat, peanut butter filled",171848,"Crackers, sandwich-type, peanut butter filled, reduced fat",437.0,437.0,0.0,False,True
+2708175,"Crackers, whole grain, sandwich, peanut butter filled",171855,"Crackers, whole grain, sandwich-type, with peanut butter filling",465.0,465.0,0.0,False,True
+2708176,"Crackers, sandwich, cheese filled",174983,"Crackers, standard snack-type, sandwich, with cheese filling",477.0,477.0,0.0,False,False
+2708178,"Crackers, water",171856,"Crackers, water biscuits",384.0,384.0,0.0,False,True
+2708179,"Crackers, wonton",169735,"Noodles, flat, crunchy, Chinese restaurant",521.0,521.0,0.0,False,False
+2708183,"Crackers, woven wheat, reduced fat",167933,"Crackers, whole-wheat, reduced fat",416.0,416.0,0.0,False,True
+2708187,"Crackers, wheat, reduced fat",167934,"Crackers, wheat, reduced fat",444.0,444.0,0.0,False,True
+2708188,"Crackers, gluten free, plain",174104,"Crackers, gluten-free, multi-seeded and multigrain",453.0,453.0,0.0,False,True
+2708189,"Crackers, gluten free, flavored",174104,"Crackers, gluten-free, multi-seeded and multigrain",453.0,453.0,0.0,False,True
+2708190,Baby Toddler crackers,171001,"Babyfood, Baby MUM MUM Rice Biscuits",391.0,391.0,0.0,False,True
+2708191,"Baby Toddler puffs, fruit",172252,"Babyfood, finger snacks, GERBER, GRADUATES, PUFFS, apple and cinnamon",344.0,344.0,0.0,False,False
+2708192,"Baby Toddler puffs, vegetable",172252,"Babyfood, finger snacks, GERBER, GRADUATES, PUFFS, apple and cinnamon",344.0,344.0,0.0,False,False
+2708195,Corn nuts,167950,"Snacks, KRAFT, CORNNUTS, plain",446.0,446.0,0.0,False,False
+2708198,"Corn chips, plain (Fritos)",167537,"Snacks, corn-based, extruded, chips, plain",539.0,539.0,0.0,False,False
+2708200,Cheese flavored corn snacks,167949,"Snacks, corn-based, extruded, puffs or twists, cheese-flavor",567.0,567.0,0.0,False,False
+2708201,"Cheese flavored corn snacks, reduced fat",168860,"Cheese puffs and twists, corn based, baked, low fat",432.0,432.0,0.0,False,True
+2708202,"Tortilla chips, plain",167558,"Snacks, tortilla chips, plain, white corn, salted",472.0,472.0,0.0,False,False
+2708203,Cheese flavored corn snacks (Cheetos),167949,"Snacks, corn-based, extruded, puffs or twists, cheese-flavor",567.0,567.0,0.0,False,False
+2708204,"Tortilla chips, flavored",167559,"Snacks, tortilla chips, nacho cheese",519.0,519.0,0.0,False,True
+2708206,"Tortilla chips, nacho cheese flavor (Doritos)",167559,"Snacks, tortilla chips, nacho cheese",519.0,519.0,0.0,False,True
+2708208,"Tortilla chips, other flavors (Doritos)",167559,"Snacks, tortilla chips, nacho cheese",519.0,519.0,0.0,False,True
+2708211,"Tortilla chips, low fat, unsalted",170254,"Snacks, tortilla chips, low fat, unsalted",416.0,416.0,0.0,False,True
+2708214,"Potato chips, restructured, multigrain",174804,"Snacks, potato chips, made from dried potatoes (preformed), multigrain",505.0,505.0,0.0,False,True
+2708215,Pita chips,173147,"Snacks, pita chips, salted",457.0,457.0,0.0,False,True
+2708236,"Popcorn, ready-to-eat, cheese flavored",167960,"Snacks, popcorn, cheese-flavor",526.0,526.0,0.0,False,False
+2708245,Onion flavored rings,167948,"Snacks, corn-based, extruded, onion-flavor",499.0,499.0,0.0,False,False
+2708246,Shrimp chips,173160,"Snacks, shrimp cracker",426.0,426.0,0.0,False,True
+2708247,"Pretzels, NFS",167555,"Snacks, pretzels, hard, plain, salted",384.0,384.0,0.0,False,False
+2708248,"Pretzels, hard, NFS",167555,"Snacks, pretzels, hard, plain, salted",384.0,384.0,0.0,False,False
+2708249,"Pretzels, hard, plain, salted",167555,"Snacks, pretzels, hard, plain, salted",384.0,384.0,0.0,False,False
+2708251,"Pretzels, hard, plain, unsalted",170249,"Snacks, pretzels, hard, plain, made with enriched flour, unsalted",381.0,381.0,0.0,False,False
+2708254,"Pretzels, hard, plain, gluten free",174806,"Snacks, Pretzels, gluten- free made with cornstarch and potato flour",389.0,389.0,0.0,False,True
+2708259,"Pretzels, hard, coated, NFS",173156,"Snack, Pretzel, hard chocolate coated",467.0,467.0,0.0,False,True
+2708260,"Pretzels, hard, chocolate coated",173156,"Snack, Pretzel, hard chocolate coated",467.0,467.0,0.0,False,True
+2708264,"Pretzels, hard, filled, NFS",167964,"Snacks, M&M MARS, COMBOS Snacks Cheddar Cheese Pretzel",463.0,463.0,0.0,False,False
+2708265,"Pretzels, hard, cheese filled",167964,"Snacks, M&M MARS, COMBOS Snacks Cheddar Cheese Pretzel",463.0,463.0,0.0,False,False
+2708272,"Pretzels, soft, ready-to-eat, unsalted, no butter",174790,"Pretzels, soft, unsalted",345.0,345.0,0.0,False,True
+2708279,"Pretzels, soft, from frozen, unsalted",174790,"Pretzels, soft, unsalted",345.0,345.0,0.0,False,True
+2708290,Multigrain chips (Sun Chips),174784,"Snacks, FRITOLAY, SUNCHIPS, Multigrain Snack, original flavor",491.0,491.0,0.0,False,True
+2708292,Bagel chips,173150,"Snacks, bagel chips, plain",451.0,451.0,0.0,False,True
+2708293,Cracker chips,174784,"Snacks, FRITOLAY, SUNCHIPS, Multigrain Snack, original flavor",491.0,491.0,0.0,False,True
+2708295,"Pancakes, plain, frozen",172771,"Pancakes plain, frozen, ready-to-heat (includes buttermilk)",233.0,233.0,0.0,True,True
+2708311,"Pancakes, gluten free",174106,"Pancakes, gluten-free, frozen, ready-to-heat",215.0,215.0,0.0,True,True
+2708313,"Waffle, plain, frozen",167517,"Waffle, buttermilk, frozen, ready-to-heat, toasted",309.0,309.0,0.0,False,True
+2708318,"Waffle, whole grain, reduced fat",174085,"Waffles, whole wheat, lowfat, frozen, ready-to-heat",257.0,257.0,0.0,True,True
+2708324,"Waffle, school",174085,"Waffles, whole wheat, lowfat, frozen, ready-to-heat",257.0,257.0,0.0,False,True
+2708330,"Waffle, gluten free",174105,"Waffles, gluten-free, frozen, ready-to-heat",263.0,263.0,0.0,True,True
+2708339,"French toast sticks, fast food / restaurant",172035,"Fast foods, french toast sticks",340.0,400.0,17.6,False,False
+2708354,"Noodles, chow mein",169735,"Noodles, flat, crunchy, Chinese restaurant",521.0,521.0,0.0,False,False
+2708359,"Pasta, gluten free",173265,"Pasta, gluten-free, corn and rice flour, cooked",179.0,179.0,0.0,False,False
+2708477,Wheat germ,173896,"Cereals ready-to-eat, wheat germ, toasted, plain",382.0,382.0,0.0,False,False
+2708488,Wheat bran,169722,"Wheat bran, crude",216.0,216.0,0.0,False,False
+2708489,"Oats, raw",173904,"Cereals, oats, regular and quick, not fortified, dry",379.0,379.0,0.0,False,False
+2708491,"Baby Toddler cereal, barley, dry",171358,"Babyfood, cereal, barley, dry fortified",376.0,376.0,0.0,False,False
+2708492,"Baby Toddler cereal, oatmeal, dry",171360,"Babyfood, cereal, oatmeal, dry fortified",394.0,394.0,0.0,False,True
+2708493,"Baby Toddler cereal, rice, dry",170969,"Babyfood, cereal, rice, dry fortified",390.0,390.0,0.0,False,False
+2708496,"Baby Toddler cereal, multigrain, dry",171000,"Babyfood, Multigrain whole grain cereal, dry fortified",407.0,407.0,0.0,False,True
+2708570,"Tamale, NFS",168067,"Restaurant, Latino, tamale, pork",174.0,174.0,0.0,False,True
+2708571,"Tamale, beef",168067,"Restaurant, Latino, tamale, pork",174.0,174.0,0.0,False,True
+2708572,"Tamale, pork",168067,"Restaurant, Latino, tamale, pork",174.0,174.0,0.0,False,True
+2708573,"Tamale, chicken",168067,"Restaurant, Latino, tamale, pork",174.0,174.0,0.0,False,True
+2708574,"Tamale, no meat",167664,"Restaurant, Latino, tamale, corn",186.0,186.0,0.0,False,True
+2708575,Tamale casserole with meat,168067,"Restaurant, Latino, tamale, pork",174.0,174.0,0.0,False,True
+2708608,"Pupusa, cheese only",167662,"Restaurant, Latino, pupusas con queso (pupusas, cheese)",256.0,256.0,0.0,False,True
+2708609,"Pupusa, with beans",167661,"Restaurant, Latino, pupusas con frijoles (pupusas, bean)",229.0,229.0,0.0,False,True
+2708610,"Pupusa, meat",167663,"Restaurant, Latino, pupusas del cerdo (pupusas, pork)",232.0,232.0,0.0,False,True
+2708612,"Pizza, cheese, from frozen, thin crust",170373,"Pizza, cheese topping, thin crust, frozen, cooked",263.0,263.0,0.0,False,True
+2708613,"Pizza, cheese, from frozen, thick crust",170317,"Pizza, cheese topping, regular crust, frozen, cooked",268.0,268.0,0.0,False,True
+2708614,"Pizza, cheese, from restaurant or fast food, NS as to type of crust",173292,"Fast Food, Pizza Chain, 14"" pizza, cheese topping, regular crust",266.0,266.0,0.0,False,True
+2708615,"Pizza, cheese, from restaurant or fast food, thin crust",173292,"Fast Food, Pizza Chain, 14"" pizza, cheese topping, regular crust",266.0,266.0,0.0,False,True
+2708616,"Pizza, cheese, from restaurant or fast food, medium crust",173292,"Fast Food, Pizza Chain, 14"" pizza, cheese topping, regular crust",266.0,266.0,0.0,False,True
+2708617,"Pizza, cheese, from restaurant or fast food, thick crust",173293,"Fast Food, Pizza Chain, 14"" pizza, cheese topping, thick crust",271.0,271.0,0.0,False,True
+2708618,"Pizza, cheese, stuffed crust",170773,"Fast Food, Pizza Chain, 14"" pizza, cheese topping, stuffed crust",274.0,274.0,0.0,False,True
+2708620,"Pizza, cheese, from school lunch, thin crust",170792,"School Lunch, pizza, cheese topping, thin crust, whole grain, frozen, cooked",247.0,247.0,0.0,False,True
+2708621,"Pizza, cheese, from school lunch, thick crust",170779,"School Lunch, pizza, cheese topping, thick crust, whole grain, frozen, cooked",254.0,254.0,0.0,False,True
+2708638,"Pizza with pepperoni, from restaurant or fast food, NS as to type of crust",173295,"Fast Food, Pizza Chain, 14"" pizza, pepperoni topping, regular crust",282.0,282.0,0.0,False,True
+2708639,"Pizza with pepperoni, from restaurant or fast food, thin crust",173295,"Fast Food, Pizza Chain, 14"" pizza, pepperoni topping, regular crust",282.0,282.0,0.0,False,True
+2708640,"Pizza with pepperoni, from restaurant or fast food,  medium crust",173295,"Fast Food, Pizza Chain, 14"" pizza, pepperoni topping, regular crust",282.0,282.0,0.0,False,True
+2708641,"Pizza with pepperoni, from restaurant or fast food, thick crust",173296,"Fast Food, Pizza Chain, 14"" pizza, pepperoni topping, thick crust",287.0,287.0,0.0,False,True
+2708643,"Pizza with pepperoni, from school lunch, thin crust",170780,"School Lunch, pizza, pepperoni topping, thin crust, whole grain, frozen, cooked",254.0,254.0,0.0,False,True
+2708645,"Pizza with pepperoni, from school lunch, thick crust",170781,"School Lunch, pizza, pepperoni topping, thick crust, whole grain, frozen, cooked",259.0,259.0,0.0,False,True
+2708649,"Pizza with meat other than pepperoni, from restaurant or fast food, NS as to type of crust",170367,"Fast Food, Pizza Chain, 14"" pizza, sausage topping, regular crust",280.0,280.0,0.0,False,True
+2708650,"Pizza with meat other than pepperoni, from restaurant or fast food, thin crust",170367,"Fast Food, Pizza Chain, 14"" pizza, sausage topping, regular crust",280.0,280.0,0.0,False,True
+2708651,"Pizza with meat other than pepperoni, from restaurant or fast food, medium crust",170367,"Fast Food, Pizza Chain, 14"" pizza, sausage topping, regular crust",280.0,280.0,0.0,False,True
+2708652,"Pizza with meat other than pepperoni, from restaurant or fast food, thick crust",170365,"Fast Food, Pizza Chain, 14"" pizza, sausage topping, thick crust",282.0,282.0,0.0,False,True
+2708655,"Pizza, with meat other than pepperoni, from school lunch, thin crust",170782,"School Lunch, pizza, sausage topping, thin crust, whole grain, frozen, cooked",250.0,250.0,0.0,False,True
+2708656,"Pizza, with meat other than pepperoni, from school lunch, thick crust",170793,"School Lunch, pizza, sausage topping, thick crust, whole grain, frozen, cooked",257.0,257.0,0.0,False,True
+2708660,"Pizza with meat and vegetables, from frozen, thin crust",170715,"Pizza, meat and vegetable topping, regular crust, frozen, cooked",276.0,276.0,0.0,False,True
+2708661,"Pizza with meat and vegetables, from frozen, medium crust",170715,"Pizza, meat and vegetable topping, regular crust, frozen, cooked",276.0,276.0,0.0,False,True
+2708662,"Pizza with meat and vegetables, from frozen, thick crust",170715,"Pizza, meat and vegetable topping, regular crust, frozen, cooked",276.0,276.0,0.0,False,True
+2708686,Pizza rolls,168957,"Pizza rolls, frozen, unprepared",328.0,345.0,5.2,True,True
+2708708,"Wonton, dumpling or pot sticker, steamed",169773,"Potsticker or wonton, pork and vegetable, frozen, unprepared",136.0,113.0,-16.9,False,True
+2708720,Pierogi,169779,"Dumpling, potato- or cheese-filled, frozen",195.0,195.0,0.0,False,True
+2708750,Lasagna with meat,173334,"Lasagna with meat & sauce, frozen entree",124.0,139.0,12.1,True,True
+2708751,"Lasagna with meat, canned",173329,"Ravioli, meat-filled, with tomato sauce or meat sauce, canned",97.0,97.0,0.0,False,True
+2708752,"Lasagna with meat, from restaurant",169850,"Restaurant, Italian, lasagna with meat",185.0,185.0,0.0,False,True
+2708754,"Lasagna with meat, frozen",173334,"Lasagna with meat & sauce, frozen entree",124.0,124.0,0.0,False,True
+2708758,"Lasagna, meatless",173333,"Lasagna, cheese, frozen, prepared",130.0,130.0,0.0,True,True
+2708765,"Ravioli, meat-filled, with tomato sauce or meat sauce, canned",173329,"Ravioli, meat-filled, with tomato sauce or meat sauce, canned",97.0,97.0,0.0,False,True
+2708768,"Ravioli, cheese-filled, with tomato sauce",172113,"Ravioli, cheese with tomato sauce, frozen, not prepared, includes regular and light entrees",111.0,98.0,-11.7,False,True
+2708769,"Ravioli, cheese-filled, with tomato sauce, canned",173328,"Ravioli, cheese-filled, canned",77.0,77.0,0.0,False,True
+2708792,"Tortellini, cheese-filled, no sauce",172094,"Tortellini, pasta with cheese filling, fresh-refrigerated, as purchased",307.0,236.0,-23.1,True,True
+2708798,"Lo mein, NFS",167677,"Restaurant, Chinese, vegetable lo mein, without meat",121.0,121.0,0.0,False,True
+2708799,"Lo mein, meatless",167677,"Restaurant, Chinese, vegetable lo mein, without meat",121.0,121.0,0.0,False,True
+2708812,"Macaroni or noodles with cheese, from restaurant",169839,"Restaurant, family style, macaroni & cheese, from kids' menu",151.0,151.0,0.0,False,True
+2708814,"Macaroni or noodles with cheese, canned",173325,"Macaroni and Cheese, canned entree",82.0,82.0,0.0,False,True
+2708951,"Rice, fried, meatless",167668,"Restaurant, Chinese, fried rice, without meat",174.0,174.0,0.0,False,True
+2708952,"Rice, fried, NFS",167668,"Restaurant, Chinese, fried rice, without meat",174.0,174.0,0.0,False,True
+2709084,"Spanish rice, from restaurant",167665,"Restaurant, Mexican, spanish rice",185.0,185.0,0.0,False,True
+2709164,"Clementine, raw",169105,"Tangerines, (mandarin oranges), raw",53.0,53.0,0.0,False,False
+2709165,"Grapefruit, raw",174673,"Grapefruit, raw, pink and red, all areas",42.0,42.0,0.0,False,False
+2709166,"Grapefruit, canned",173035,"Grapefruit, sections, canned, water pack, solids and liquids",36.0,36.0,0.0,False,False
+2709167,"Kumquat, raw",168154,"Kumquats, raw",71.0,71.0,0.0,False,False
+2709168,"Lemon, raw",167746,"Lemons, raw, without peel",29.0,29.0,0.0,False,False
+2709170,"Lime, raw",168155,"Limes, raw",30.0,30.0,0.0,False,False
+2709173,"Orange, canned, juice pack",169106,"Tangerines, (mandarin oranges), canned, juice pack",37.0,37.0,0.0,False,False
+2709175,"Tangerine, raw",169105,"Tangerines, (mandarin oranges), raw",53.0,53.0,0.0,False,False
+2709176,"Grapefruit juice, 100%, freshly squeezed",173039,"Grapefruit juice, white, raw",39.0,39.0,0.0,False,True
+2709179,"Grapefruit juice, 100%, with calcium added",173038,"Grapefruit juice, pink or red, with added calcium",39.0,39.0,0.0,False,True
+2709180,"Lemon juice, 100%, NS as to form",167747,"Lemon juice, raw",22.0,22.0,0.0,False,False
+2709181,"Lemon juice, 100%, freshly squeezed",167747,"Lemon juice, raw",22.0,22.0,0.0,False,False
+2709182,"Lemon juice, 100%, canned or bottled",167748,"Lemon juice from concentrate, canned or bottled",17.0,17.0,0.0,False,False
+2709183,"Lime juice, 100%, NS as to form",168156,"Lime juice, raw",25.0,25.0,0.0,False,False
+2709184,"Lime juice, 100%, freshly squeezed",168156,"Lime juice, raw",25.0,25.0,0.0,False,False
+2709185,"Lime juice, 100%, canned or bottled",168157,"Lime juice, canned or bottled, unsweetened",21.0,21.0,0.0,False,False
+2709187,"Orange juice, 100%,  freshly squeezed",169098,"Orange juice, no pulp, not fortified, not from concentrate, refrigerated",45.0,47.0,4.4,False,True
+2709191,"Orange juice, 100%, frozen, not reconstituted",169923,"Orange juice, frozen concentrate, unsweetened, undiluted",148.0,148.0,0.0,False,False
+2709193,"Tangerine juice, 100%",169925,"Tangerine juice, raw",43.0,43.0,0.0,True,True
+2709196,"Apple, dried",171691,"Apples, dried, sulfured, uncooked",243.0,243.0,0.0,False,False
+2709197,"Apricot, dried",173941,"Apricots, dried, sulfured, uncooked",241.0,241.0,0.0,False,False
+2709198,"Blueberries, dried",168158,"Blueberries, dried, sweetened",317.0,317.0,0.0,False,False
+2709199,"Cherries, dried",171708,"Cherries, tart, dried, sweetened (Includes foods for USDA's Food Distribution Program)",333.0,333.0,0.0,False,True
+2709200,Banana chips,168849,"Snacks, banana chips",519.0,519.0,0.0,False,False
+2709201,"Currants, dried",171724,"Currants, zante, dried",290.0,290.0,0.0,False,False
+2709202,"Cranberries, dried",171723,"Cranberries, dried, sweetened (Includes foods for USDA's Food Distribution Program)",308.0,308.0,0.0,False,False
+2709203,Date,171726,"Dates, deglet noor",282.0,282.0,0.0,False,False
+2709204,"Fig, dried",174665,"Figs, dried, uncooked",249.0,277.0,11.2,False,True
+2709205,"Mango, dried",169091,"Mango, dried, sweetened",319.0,319.0,0.0,False,False
+2709207,"Peach, dried",169934,"Peaches, dried, sulfured, uncooked",239.0,239.0,0.0,False,False
+2709208,"Pear, dried",169121,"Pears, dried, sulfured, uncooked",262.0,262.0,0.0,False,False
+2709211,"Prune, dried",168162,"Plums, dried (prunes), uncooked",240.0,240.0,0.0,False,False
+2709212,Raisins,168165,"Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)",299.0,299.0,0.0,False,False
+2709217,"Applesauce, unsweetened",167772,"Applesauce, unsweetened, with added vitamin C",42.0,52.0,23.8,False,True
+2709219,Apple pie filling,168822,"Pie fillings, apple, canned",100.0,100.0,0.0,False,False
+2709221,"Apricot, raw",171697,"Apricots, raw",48.0,48.0,0.0,False,False
+2709223,"Avocado, raw",171705,"Avocados, raw, all commercial varieties",160.0,160.0,0.0,False,False
+2709226,"Cantaloupe, raw",169092,"Melons, cantaloupe, raw",34.0,38.0,11.8,False,True
+2709228,"Starfruit, raw",171715,"Carambola, (starfruit), raw",31.0,31.0,0.0,False,False
+2709229,"Cherries, maraschino",167766,"Maraschino cherries, canned, drained",165.0,165.0,0.0,False,False
+2709231,"Cherries, raw",171719,"Cherries, sweet, dark red, raw",63.0,71.0,12.7,False,True
+2709233,"Cherries, frozen",171719,"Cherries, sweet, dark red, raw",63.0,71.0,12.7,False,True
+2709235,"Fig, raw",173021,"Figs, raw",74.0,74.0,0.0,False,False
+2709238,"Guava, raw",173044,"Guavas, common, raw",68.0,68.0,0.0,False,False
+2709239,"Kiwi fruit, raw",168153,"Kiwifruit, green, raw",61.0,64.0,4.9,False,True
+2709240,Lychee,169086,"Litchis, raw",66.0,66.0,0.0,False,False
+2709241,"Honeydew melon, raw",169911,"Melons, honeydew, raw",36.0,36.0,0.0,False,False
+2709242,"Mango, raw",169910,"Mangos, raw",60.0,60.0,0.0,False,False
+2709244,"Mango, frozen",169910,"Mangos, raw",60.0,60.0,0.0,False,False
+2709245,"Nectarine, raw",169914,"Nectarines, raw",44.0,43.0,-2.3,False,True
+2709246,"Papaya, raw",169926,"Papayas, raw",43.0,43.0,0.0,False,False
+2709248,"Passion fruit, raw",169108,"Passion-fruit, (granadilla), purple, raw",97.0,97.0,0.0,False,False
+2709249,"Peach, raw",169928,"Peaches, yellow, raw",39.0,46.0,17.9,False,True
+2709253,"Peach, frozen",169928,"Peaches, yellow, raw",39.0,46.0,17.9,False,True
+2709255,"Pear, Asian, raw",168177,"Pears, asian, raw",42.0,42.0,0.0,False,False
+2709259,"Persimmon, raw",169941,"Persimmons, japanese, raw",70.0,70.0,0.0,False,False
+2709260,"Pineapple, raw",169124,"Pineapple, raw",50.0,60.0,20.0,False,True
+2709264,"Pineapple, frozen",169124,"Pineapple, raw",50.0,60.0,20.0,False,True
+2709265,"Plum, raw",169949,"Plums, raw",46.0,46.0,0.0,False,False
+2709267,"Pomegranate, raw",169134,"Pomegranates, raw",83.0,83.0,0.0,False,False
+2709269,Tamarind,167763,"Tamarinds, raw",239.0,239.0,0.0,False,False
+2709270,"Watermelon, raw",167765,"Watermelon, raw",30.0,30.0,0.0,False,False
+2709273,"Blackberries, raw",173946,"Blackberries, raw",43.0,43.0,0.0,False,False
+2709274,"Blackberries, frozen",171710,"Blackberries, frozen, unsweetened",64.0,64.0,0.0,False,False
+2709275,"Blueberries, raw",171711,"Blueberries, raw",57.0,64.0,12.3,False,True
+2709276,"Bluberries, canned",168179,"Blueberries, canned, light syrup, drained",88.0,88.0,0.0,False,False
+2709277,"Blueberries, frozen",173950,"Blueberries, frozen, unsweetened (Includes foods for USDA's Food Distribution Program)",51.0,51.0,0.0,False,False
+2709278,Blueberry pie filling,167738,"Pie fillings, blueberry, canned",181.0,181.0,0.0,False,True
+2709279,"Cranberries, raw",171722,"Cranberries, raw",46.0,46.0,0.0,False,False
+2709280,Cranberry sauce,173961,"Cranberry sauce, canned, sweetened",159.0,159.0,0.0,False,False
+2709281,"Raspberries, raw",167755,"Raspberries, raw",52.0,57.0,9.6,False,True
+2709282,"Raspberries, frozen",167755,"Raspberries, raw",52.0,57.0,9.6,False,True
+2709283,"Strawberries, raw",167762,"Strawberries, raw",32.0,36.0,12.5,False,True
+2709284,"Strawberries, canned",168172,"Strawberries, canned, heavy syrup pack, solids and liquids",92.0,92.0,0.0,False,False
+2709285,"Strawberries, frozen",168173,"Strawberries, frozen, unsweetened (Includes foods for USDA's Food Distribution Program)",35.0,35.0,0.0,False,False
+2709316,"Fruit juice blend, 100% juice",168197,"Juice, apple and grape blend, with added ascorbic acid",50.0,50.0,0.0,False,False
+2709318,"Cranberry juice blend, 100% juice, with calcium added",168212,"Cranberry juice blend, 100% juice, bottled, with added vitamin C and calcium",45.0,45.0,0.0,False,True
+2709319,Apple cider,173933,"Apple juice, canned or bottled, unsweetened, without added ascorbic acid",46.0,46.0,0.0,False,True
+2709321,"Apple juice, 100%, with calcium added",167800,"Apple juice, canned or bottled, unsweetened, with added ascorbic acid, calcium, and potassium",48.0,48.0,0.0,False,True
+2709322,"Blackberry juice, 100%",173947,"Blackberry juice, canned",38.0,38.0,0.0,False,True
+2709324,"Cranberry juice, 100%, not a blend",168117,"Cranberry juice, not fortified, from concentrate, shelf stable",46.0,32.0,-30.4,False,True
+2709326,"Grape juice, 100%, with calcium added",168207,"Grape juice, canned or bottled, unsweetened, with added ascorbic acid and calcium",62.0,62.0,0.0,False,True
+2709327,"Papaya juice, 100%",169107,"Papaya nectar, canned",57.0,57.0,0.0,False,False
+2709328,"Passion fruit juice, 100%",169109,"Passion-fruit juice, purple, raw",51.0,51.0,0.0,False,False
+2709329,"Pineapple juice, 100%",168187,"Pineapple juice, canned or bottled, unsweetened, with added ascorbic acid",53.0,53.0,0.0,False,True
+2709330,"Pomegranate juice, 100%",167787,"Pomegranate juice, bottled",54.0,54.0,0.0,False,False
+2709331,"Prune juice, 100%",167753,"Prune juice, canned",71.0,71.0,0.0,False,False
+2709333,"Watermelon juice, 100%",167765,"Watermelon, raw",30.0,30.0,0.0,False,False
+2709339,"Fruit smoothie, bottled",168214,"Fruit juice smoothie, NAKED JUICE, strawberry banana",50.0,50.0,0.0,False,True
+2709340,"Fruit nectar, NFS",167785,"Mango nectar, canned",51.0,51.0,0.0,False,False
+2709341,Apricot nectar,171704,"Apricot nectar, canned, with added ascorbic acid",56.0,56.0,0.0,False,False
+2709344,Guava nectar,168210,"Guava nectar, with sucralose, canned",48.0,48.0,0.0,False,False
+2709345,Mango nectar,167785,"Mango nectar, canned",51.0,51.0,0.0,False,False
+2709346,Peach nectar,169117,"Peach nectar, canned, with sucralose, without added ascorbic acid",49.0,49.0,0.0,False,False
+2709347,Papaya nectar,169107,"Papaya nectar, canned",57.0,57.0,0.0,False,False
+2709349,Pear nectar,169940,"Pear nectar, canned, without added ascorbic acid",60.0,60.0,0.0,False,False
+2709350,"Soursop, nectar",168196,"Guanabana nectar, canned",59.0,59.0,0.0,False,False
+2709351,Vinegar,173469,"Vinegar, cider",21.0,21.0,0.0,False,False
+2709363,"Baby Toddler apples, Stage 1",173512,"Babyfood, fruit, applesauce, strained",41.0,41.0,0.0,False,False
+2709364,"Baby Toddler apples, Stage 2",172278,"Babyfood, fruit, applesauce, junior",37.0,37.0,0.0,False,False
+2709365,"Baby Toddler bananas, Stage 1",167732,"Babyfood, banana no tapioca, strained",91.0,91.0,0.0,False,True
+2709366,"Baby Toddler bananas, Stage 2",167732,"Babyfood, banana no tapioca, strained",91.0,91.0,0.0,False,True
+2709367,"Baby Toddler peaches, Stage 1",171336,"Babyfood, fruit, peaches, strained",65.0,65.0,0.0,False,True
+2709368,"Baby Toddler peaches, Stage 2",171337,"Babyfood, fruit, peaches, junior",65.0,65.0,0.0,False,True
+2709369,"Baby Toddler pears, Stage 1",171338,"Babyfood, fruit, pears, strained",42.0,42.0,0.0,False,False
+2709370,"Baby Toddler pears, Stage 2",170943,"Babyfood, fruit, pears, junior",44.0,44.0,0.0,False,False
+2709371,Baby Toddler prunes,171340,"Babyfood, prunes, without vitamin c, strained",100.0,100.0,0.0,False,True
+2709372,Baby Toddler mangoes,169910,"Mangos, raw",60.0,60.0,0.0,True,False
+2709374,"Baby Toddler juice, apple",170959,"Babyfood, juice, apple",47.0,47.0,0.0,False,True
+2709375,"Baby Toddler juice, grape",168144,"Babyfood, grape juice, no sugar, canned",62.0,62.0,0.0,False,True
+2709377,"Baby Toddler juice, pear",167718,"Babyfood, juice, pear",43.0,43.0,0.0,False,False
+2709378,"Baby Toddler juice, fruit and vegetable",169042,"Babyfood, juice, apple-sweet potato",47.0,47.0,0.0,False,True
+2709380,Baby Toddler pudding,171380,"Babyfood, dessert, custard pudding, vanilla, junior",86.0,86.0,0.0,False,True
+2709381,Baby Toddler yogurt melts,173520,"Babyfood, snack, GERBER, GRADUATES, YOGURT MELTS",380.0,380.0,0.0,False,True
+2709422,"Potato chips, plain",169677,"Snacks, potato chips, plain, salted",532.0,532.0,0.0,False,False
+2709423,"Potato chips, barbecue flavored",167962,"Snacks, potato chips, barbecue-flavor",487.0,487.0,0.0,False,False
+2709424,"Potato chips, sour cream and onion flavored",167962,"Snacks, potato chips, barbecue-flavor",487.0,487.0,0.0,False,False
+2709425,"Potato chips, cheese flavored",167962,"Snacks, potato chips, barbecue-flavor",487.0,487.0,0.0,False,False
+2709426,"Potato chips, other flavored",167962,"Snacks, potato chips, barbecue-flavor",487.0,487.0,0.0,False,False
+2709427,"Potato chips, ruffled, plain",169677,"Snacks, potato chips, plain, salted",532.0,532.0,0.0,False,False
+2709428,"Potato chips, ruffled, barbecue flavored",167962,"Snacks, potato chips, barbecue-flavor",487.0,487.0,0.0,False,False
+2709429,"Potato chips, ruffled, sour cream and onion flavored",167962,"Snacks, potato chips, barbecue-flavor",487.0,487.0,0.0,False,False
+2709430,"Potato chips, ruffled, cheese flavored",167962,"Snacks, potato chips, barbecue-flavor",487.0,487.0,0.0,False,False
+2709431,"Potato chips, ruffled, other flavored",167962,"Snacks, potato chips, barbecue-flavor",487.0,487.0,0.0,False,False
+2709434,"Potato chips, baked, plain",169046,"Snacks, potato chips, white, restructured, baked",469.0,469.0,0.0,False,True
+2709437,"Potato chips, restructured, reduced fat, lightly salted",167553,"Snacks, potato chips, made from dried potatoes, reduced fat",502.0,502.0,0.0,False,False
+2709441,"Potato chips, popped, plain",169046,"Snacks, potato chips, white, restructured, baked",469.0,469.0,0.0,False,True
+2709444,"Potato sticks, plain",168854,"Snacks, potato sticks",522.0,522.0,0.0,False,False
+2709460,"Potato, french fries, from frozen, baked",169264,"Potatoes, french fried, all types, salt added in processing, frozen, home-prepared, oven heated",158.0,158.0,0.0,False,False
+2709461,"Potato, french fries, fast food",170698,"Fast foods, potato, french fried in vegetable oil",312.0,312.0,0.0,False,True
+2709462,"Potato, french fries, restaurant",169836,"Restaurant, family style, french fries",289.0,289.0,0.0,False,True
+2709478,"Potato, hash brown, from fast food",173273,"Fast foods, potatoes, hash browns, round pieces or patty",272.0,272.0,0.0,False,False
+2709480,"Potato, hash brown, from restaurant",173273,"Fast foods, potatoes, hash browns, round pieces or patty",272.0,272.0,0.0,False,False
+2709493,"Potato, mashed, from fast food",170699,"Fast foods, potato, mashed",89.0,89.0,0.0,False,False
+2709495,"Potato, mashed, ready-to-heat",169768,"Potatoes, mashed, ready-to-eat",106.0,106.0,0.0,False,True
+2709507,"Potato, mashed, ready-to-heat, NFS",169768,"Potatoes, mashed, ready-to-eat",106.0,106.0,0.0,False,True
+2709515,"Potato tots, frozen, baked",170047,"Potato puffs, frozen, unprepared",178.0,187.0,5.1,True,False
+2709532,"Potato salad with egg, made with mayonnaise",173343,Potato salad with egg,157.0,157.0,0.0,False,True
+2709560,"Plantain, raw",169130,"Plantains, yellow, raw",122.0,122.0,0.0,False,False
+2709563,Plantain chips,173142,"Snacks, plantain chips, salted",531.0,531.0,0.0,False,True
+2709569,Taro chips,168865,"Snacks, taro chips",498.0,498.0,0.0,False,False
+2709570,"Beet greens, raw",170375,"Beet greens, raw",22.0,22.0,0.0,False,False
+2709572,"Broccoli raab, raw",170381,"Broccoli raab, raw",22.0,22.0,0.0,False,False
+2709574,"Chard, raw",169991,"Chard, swiss, raw",19.0,19.0,0.0,False,False
+2709576,"Collards, raw",170406,"Collards, raw",32.0,32.0,0.0,False,False
+2709586,"Cress, raw",168407,"Cress, garden, raw",32.0,32.0,0.0,False,False
+2709588,"Dandelion greens, raw",169226,"Dandelion greens, raw",45.0,45.0,0.0,False,False
+2709599,"Kale, raw",168421,"Kale, raw",35.0,43.0,22.9,False,True
+2709606,"Mustard greens, raw",169256,"Mustard greens, raw",27.0,27.0,0.0,False,False
+2709613,"Radicchio, raw",168564,"Radicchio, raw",23.0,23.0,0.0,False,False
+2709617,"Spinach, canned, cooked, no added fat",169286,"Spinach, canned, regular pack, drained solids",23.0,23.0,0.0,True,False
+2709639,"Watercress, raw",170068,"Watercress, raw",11.0,11.0,0.0,False,False
+2709643,"Broccoli, raw",170379,"Broccoli, raw",34.0,39.0,14.7,False,True
+2709657,"Broccoli, chinese, raw",169404,"Broccoli, chinese, raw",26.0,26.0,0.0,False,False
+2709666,"Carrots, canned, cooked, no added fat",170396,"Carrots, canned, regular pack, drained solids",25.0,25.0,0.0,True,True
+2709678,"Carrots, canned, reduced sodium, cooked, no added fat",169340,"Carrots, canned, no salt added, solids and liquids",23.0,23.0,0.0,True,False
+2709683,"Carrot juice, 100%",170491,"Carrot juice, canned",40.0,40.0,0.0,False,False
+2709693,"Winter squash, raw",168448,"Pumpkin, raw",26.0,26.0,0.0,False,False
+2709711,"Sweet potato fries, frozen",167606,"Sweet Potatoes, french fried, frozen as packaged, salt added in processing",182.0,192.0,5.5,True,False
+2709714,"Sweet potato fries, school",167606,"Sweet Potatoes, french fried, frozen as packaged, salt added in processing",182.0,192.0,5.5,True,False
+2709717,"Sweet potato tots, school",167606,"Sweet Potatoes, french fried, frozen as packaged, salt added in processing",182.0,192.0,5.5,True,False
+2709727,Sun-dried tomatoes,168567,"Tomatoes, sun-dried",258.0,258.0,0.0,False,False
+2709728,"Tomato juice, 100%",170458,"Tomato juice, with added ingredients, from concentrate, shelf stable",17.0,23.0,35.3,False,True
+2709730,Tomato juice cocktail,170063,"Vegetable juice cocktail, canned",22.0,22.0,0.0,False,True
+2709731,"Tomato and vegetable juice, 100%",170063,"Vegetable juice cocktail, canned",22.0,22.0,0.0,False,True
+2709732,"Tomato and vegetable juice, 100%, low sodium",167708,"Tomato and vegetable juice, low sodium",22.0,22.0,0.0,False,True
+2709734,"Ketchup, reduced sodium",169381,"Catsup, low sodium",101.0,101.0,0.0,False,False
+2709735,Tomato chili sauce,171595,"Sauce, tomato chili sauce, bottled, with salt",92.0,92.0,0.0,False,True
+2709738,"Salsa, red",174524,"Sauce, salsa, ready-to-serve",29.0,34.0,17.2,False,True
+2709739,"Salsa, red, homemade",174524,"Sauce, salsa, ready-to-serve",29.0,34.0,17.2,False,True
+2709741,"Enchilada sauce, red",174074,"Sauce, enchilada, red, mild, ready to serve",30.0,30.0,0.0,False,True
+2709742,"Enchilada sauce, green",171824,"Sauce, salsa, verde, ready-to-serve",38.0,38.0,0.0,False,True
+2709743,"Salsa verde or salsa, green",171824,"Sauce, salsa, verde, ready-to-serve",38.0,38.0,0.0,False,True
+2709745,Spaghetti sauce,171192,"Sauce, pasta, spaghetti/marinara, ready-to-serve",50.0,51.0,2.0,False,True
+2709747,"Spaghetti sauce, reduced sodium",171597,"Sauce, pasta, spaghetti/marinara, ready-to-serve, low sodium",51.0,51.0,0.0,False,True
+2709748,"Spaghetti sauce, fat free",170054,"Tomato products, canned, sauce",24.0,24.0,0.0,False,False
+2709750,Barbecue sauce,174523,"Sauce, barbecue",172.0,172.0,0.0,False,True
+2709752,Steak sauce,171825,"Sauce, steak, tomato based",95.0,95.0,0.0,False,True
+2709753,Cocktail sauce,174067,"Sauce, cocktail, ready-to-serve",128.0,128.0,0.0,False,True
+2709764,"Sprouts, NFS",169957,"Mung beans, mature seeds, sprouted, raw",30.0,30.0,0.0,False,False
+2709765,"Alfalfa sprouts, raw",168384,"Alfalfa seeds, sprouted, raw",23.0,23.0,0.0,False,False
+2709766,Artichoke,168386,"Artichokes, (globe or french), cooked, boiled, drained, without salt",53.0,53.0,0.0,False,False
+2709767,"Asparagus, raw",168389,"Asparagus, raw",20.0,20.0,0.0,False,False
+2709768,"Bean sprouts, raw",169957,"Mung beans, mature seeds, sprouted, raw",30.0,30.0,0.0,False,False
+2709769,"Green beans, raw",169961,"Beans, snap, green, raw",31.0,40.0,29.0,False,True
+2709770,"Beets, raw",169145,"Beets, raw",43.0,43.0,0.0,False,False
+2709771,"Broccoflower, raw",169389,"Cauliflower, green, raw",31.0,31.0,0.0,False,False
+2709772,"Brussels sprouts, raw",170383,"Brussels sprouts, raw",43.0,43.0,0.0,False,False
+2709773,"Cabbage, green, raw",169975,"Cabbage, green, raw",25.0,31.0,24.0,False,True
+2709774,"Cabbage, Chinese, raw",170390,"Cabbage, chinese (pak-choi), raw",13.0,13.0,0.0,False,False
+2709775,"Cabbage, red, raw",169977,"Cabbage, red, raw",31.0,34.0,9.7,False,True
+2709776,"Cactus, raw",168571,"Nopales, raw",16.0,16.0,0.0,False,False
+2709777,"Cauliflower, raw",169986,"Cauliflower, raw",25.0,25.0,0.0,False,False
+2709778,"Celery, raw",169988,"Celery, raw",14.0,17.0,21.4,False,True
+2709779,"Fennel bulb, raw",169385,"Fennel, bulb, raw",31.0,31.0,0.0,False,False
+2709780,"Basil, raw",172232,"Basil, fresh",23.0,23.0,0.0,False,False
+2709781,"Chives, raw",169994,"Chives, raw",30.0,30.0,0.0,False,False
+2709782,"Cilantro, raw",169997,"Coriander (cilantro) leaves, raw",23.0,23.0,0.0,False,False
+2709783,"Corn, raw",169998,"Corn, sweet, yellow, raw",86.0,86.0,0.0,False,False
+2709784,"Cucumber, raw",168409,"Cucumber, with peel, raw",15.0,16.0,6.7,False,True
+2709785,"Eggplant, raw",169228,"Eggplant, raw",25.0,25.0,0.0,False,False
+2709786,"Garlic, raw",169230,"Garlic, raw",149.0,143.0,-4.0,False,True
+2709787,"Jicama, raw",170073,"Yambean (jicama), raw",38.0,38.0,0.0,False,True
+2709788,"Kohlrabi, raw",168424,"Kohlrabi, raw",27.0,27.0,0.0,False,False
+2709790,"Lettuce, Boston, raw",168431,"Lettuce, leaf, red, raw",13.0,18.0,38.5,False,True
+2709791,"Lettuce, arugula, raw",169387,"Arugula, raw",25.0,25.0,0.0,False,False
+2709794,"Onions, green, raw",170005,"Onions, spring or scallions (includes tops and bulb), raw",32.0,32.0,0.0,False,False
+2709796,"Parsley, raw",170416,"Parsley, fresh",36.0,36.0,0.0,False,False
+2709797,"Green peas, raw",170419,"Peas, green, raw",81.0,81.0,0.0,False,False
+2709800,"Peppers, sweet, green, raw",170427,"Peppers, bell, green, raw",20.0,23.0,15.0,False,True
+2709801,"Peppers, sweet, red, raw",170108,"Peppers, bell, red, raw",26.0,31.0,19.2,False,True
+2709802,"Peppers, banana, raw",169394,"Pepper, banana, raw",27.0,27.0,0.0,False,False
+2709803,Radish,169276,"Radishes, raw",16.0,16.0,0.0,False,True
+2709804,"Rutabaga, raw",168454,"Rutabagas, raw",37.0,37.0,0.0,False,False
+2709806,"Snowpeas, raw",170010,"Peas, edible-podded, raw",42.0,42.0,0.0,False,True
+2709807,"Summer squash, yellow, raw",168464,"Squash, summer, crookneck and straightneck, raw",19.0,19.0,0.0,False,False
+2709808,"Summer squash, green, raw",169291,"Squash, summer, zucchini, includes skin, raw",17.0,17.0,0.0,False,False
+2709809,"Turnip, raw",170465,"Turnips, raw",28.0,28.0,0.0,False,False
+2709811,Celery juice,169988,"Celery, raw",14.0,17.0,21.4,False,True
+2709814,"Coleslaw, fast food / restaurant",169026,"Restaurant, family style, coleslaw",159.0,159.0,0.0,False,True
+2709833,Aloe vera juice drink,174131,"Beverages, aloe vera juice drink, fortified with Vitamin C",15.0,15.0,0.0,False,True
+2709836,"Asparagus, canned, cooked, no added fat",169207,"Asparagus, canned, drained solids",19.0,19.0,0.0,True,False
+2709854,"Green beans, canned, cooked, no added fat",169143,"Beans, snap, green, canned, regular pack, drained solids",21.0,24.0,14.3,True,True
+2709865,"Green beans, canned, reduced sodium, cooked, no added fat",168505,"Beans, snap, green, canned, no salt added, drained solids",22.0,22.0,0.0,True,False
+2709873,"Beets, canned, cooked, no added fat",169966,"Beets, canned, drained solids",31.0,31.0,0.0,True,False
+2709912,"Corn, canned, cooked, no added fat",169214,"Corn, sweet, yellow, canned, whole kernel, drained solids",67.0,67.0,0.0,True,False
+2709923,"Corn, creamed",169215,"Corn, sweet, yellow, canned, cream style, regular pack",72.0,72.0,0.0,True,False
+2709924,"Corn, canned, reduced sodium, cooked, no added fat",169345,"Corn, sweet, yellow, canned, no salt added, solids and liquids (Includes foods for USDA's Food Distribution Program)",61.0,66.0,8.2,True,False
+2709961,"Green peas, canned, cooked, no added fat",170013,"Peas, green (includes baby and lesuer types), canned, drained solids, unprepared",68.0,68.0,0.0,True,False
+2709972,"Green peas, canned, reduced sodium, cooked, no added fat",170103,"Peas, green, canned, no salt added, solids and liquids",53.0,66.0,24.5,True,False
+2709979,Pimiento,168559,"Pimento, canned",23.0,28.0,21.7,False,False
+2710003,Water Chesnut,170067,"Waterchestnuts, chinese, canned, solids and liquids",50.0,78.0,56.0,False,False
+2710005,Yeast,175043,"Leavening agents, yeast, baker's, active dry",325.0,325.0,0.0,False,False
+2710006,Yeast extract spread,167717,Yeast extract spread,185.0,185.0,0.0,False,True
+2710064,"Chow mein or chop suey, meatless, no noodles",168084,"Restaurant, Chinese, vegetable chow mein, without meat or noodles",43.0,43.0,0.0,False,True
+2710071,"Beets, pickled",170480,"Beets, pickled, canned, solids and liquids",65.0,65.0,0.0,False,False
+2710077,Kimchi,170392,"Cabbage, kimchi",15.0,15.0,0.0,False,False
+2710078,"Pickles, dill",168558,"Pickles, cucumber, dill or kosher dill",12.0,14.0,16.7,False,True
+2710079,"Relish, pickle",168561,"Pickle relish, sweet",130.0,130.0,0.0,False,False
+2710080,"Pickles, sweet",169378,"Pickles, cucumber, sweet (includes bread and butter pickles)",91.0,91.0,0.0,False,True
+2710082,"Ginger root, pickled",169765,"Ginger root, pickled, canned, with artificial sweetener",20.0,20.0,0.0,False,False
+2710083,Horseradish,173472,"Horseradish, prepared",48.0,48.0,0.0,False,False
+2710085,Mustard,172234,"Mustard, prepared, yellow",60.0,69.0,15.0,False,True
+2710088,"Olives, NFS",169094,"Olives, ripe, canned (small-extra large)",116.0,116.0,0.0,False,False
+2710089,"Olives, green",169096,"Olives, pickled, canned or bottled, green",145.0,145.0,0.0,False,False
+2710090,"Olives, black",169094,"Olives, ripe, canned (small-extra large)",116.0,116.0,0.0,False,False
+2710093,Hot pepper sauce,174528,"Sauce, ready-to-serve, pepper, TABASCO",12.0,12.0,0.0,False,False
+2710095,"Peppers, hot, pickled",169766,"Peppers, hot pickled, canned",22.0,22.0,0.0,False,False
+2710103,Wasabi paste,171831,Wasabi,292.0,292.0,0.0,False,True
+2710118,"Baby Toddler carrots, Stage 1",173506,"Babyfood, vegetables, carrots, strained",26.0,26.0,0.0,False,False
+2710119,"Baby Toddler carrots, Stage 2",173507,"Babyfood, vegetables, carrots, junior",32.0,32.0,0.0,False,False
+2710120,"Baby Toddler squash, Stage 1",172274,"Babyfood, vegetables, squash, strained",28.0,28.0,0.0,False,True
+2710121,"Baby Toddler squash, Stage 2",172275,"Babyfood, vegetables, squash, junior",24.0,24.0,0.0,False,False
+2710122,"Baby Toddler sweet potatoes, Stage 1",172276,"Babyfood, vegetables, sweet potatoes strained",57.0,57.0,0.0,False,True
+2710123,"Baby Toddler sweet potatoes, Stage 2",172277,"Babyfood, vegetables, sweet potatoes, junior",60.0,60.0,0.0,False,True
+2710124,"Baby Toddler green beans, Stage 1",172272,"Babyfood, vegetables, green beans, junior",24.0,24.0,0.0,False,False
+2710125,"Baby Toddler green beans, Stage 2",172272,"Babyfood, vegetables, green beans, junior",24.0,24.0,0.0,False,False
+2710126,Baby Toddler beets,173505,"Babyfood, vegetables, beets, strained",34.0,34.0,0.0,False,False
+2710131,"Baby Toddler peas, Stage 1",170939,"Babyfood, vegetables, peas, strained",50.0,50.0,0.0,False,True
+2710132,"Baby Toddler peas, Stage 2",170939,"Babyfood, vegetables, peas, strained",50.0,50.0,0.0,False,True
+2710145,"Vegetable and fruit juice, 100% juice, with high vitamin C",174175,"Beverages, vegetable and fruit juice blend, 100% juice, with added vitamins A, C, E",46.0,46.0,0.0,False,True
+2710150,"Fruit and vegetable smoothie, bottled",167796,"Fruit juice smoothie, NAKED JUICE, GREEN MACHINE",53.0,53.0,0.0,False,False
+2710155,"Butter, stick",173410,"Butter, stick, salted",717.0,743.0,3.6,False,True
+2710156,"Butter, tub",173411,"Butter, whipped, with salt",731.0,731.0,0.0,False,False
+2710157,"Butter, light",173581,"Butter, light, stick, with salt",499.0,499.0,0.0,False,False
+2710161,"Butter replacement, liquid",173582,"Margarine-like, vegetable oil spread, 60% fat, tub, with salt",533.0,533.0,0.0,False,False
+2710163,"Butter replacement, powder",169894,"Butter replacement, without fat, powder",373.0,373.0,0.0,False,True
+2710166,Lard,171401,Lard,902.0,902.0,0.0,False,False
+2710167,"Shortening, NS as to vegetable or animal",173584,"Shortening, vegetable, household, composite",884.0,884.0,0.0,False,False
+2710168,"Ghee, clarified butter",173412,"Butter oil, anhydrous",876.0,876.0,0.0,False,False
+2710172,Sandwich spread,171409,"Sandwich spread, with chopped pickle, regular, unspecified oils",389.0,389.0,0.0,False,False
+2710173,Tartar sauce,171826,"Sauce, tartar, ready-to-serve",211.0,211.0,0.0,False,False
+2710174,Horseradish sauce,171833,"Sauce, horseradish",503.0,503.0,0.0,False,True
+2710181,Almond oil,171031,"Oil, almond",884.0,884.0,0.0,False,False
+2710182,Coconut oil,171412,"Oil, coconut",892.0,895.0,0.3,False,True
+2710183,Corn oil,171029,"Oil, corn",900.0,900.0,0.0,False,True
+2710184,Cottonseed oil,171024,"Oil, cottonseed, salad or cooking",884.0,884.0,0.0,False,False
+2710185,Flaxseed oil,167702,"Oil, flaxseed, cold pressed",884.0,884.0,0.0,False,False
+2710187,Peanut oil,171410,"Oil, peanut",884.0,900.0,1.8,False,True
+2710188,Canola oil,172336,"Oil, canola",884.0,900.0,1.8,False,True
+2710189,Safflower oil,171027,"Oil, safflower",884.0,900.0,1.8,False,True
+2710190,Sesame oil,171016,"Oil, sesame, salad or cooking",884.0,884.0,0.0,False,False
+2710191,Soybean oil,171411,"Oil, soybean",884.0,900.0,1.8,False,True
+2710193,Walnut oil,171030,"Oil, walnut",884.0,884.0,0.0,False,False
+2710194,Wheat germ oil,171014,"Oil, wheat germ",884.0,884.0,0.0,False,False
+2710195,"Salad dressing, NFS, for salads",173592,"Salad dressing, ranch dressing, regular",430.0,430.0,0.0,False,True
+2710197,Blue or roquefort cheese dressing,173562,"Salad dressing, blue or roquefort cheese dressing, commercial, regular",484.0,484.0,0.0,False,True
+2710198,Bacon and tomato dressing,167704,"Salad dressing, bacon and tomato",326.0,326.0,0.0,False,False
+2710199,Caesar dressing,169055,"Salad dressing, caesar dressing, regular",542.0,542.0,0.0,False,True
+2710200,Coleslaw dressing,169056,"Salad dressing, coleslaw",404.0,404.0,0.0,False,True
+2710201,French or Catalina dressing,171414,"Salad dressing, french dressing, commercial, regular",419.0,419.0,0.0,False,False
+2710202,Honey mustard dressing,171043,"Salad dressing, honey mustard, regular",464.0,464.0,0.0,False,True
+2710203,"Italian dressing, made with vinegar and oil",171019,"Salad dressing, italian dressing, commercial, regular",240.0,240.0,0.0,False,True
+2710204,"Mayonnaise, regular",171009,"Salad dressing, mayonnaise, regular",680.0,680.0,0.0,False,True
+2710205,Vegan mayonnaise,171406,"Salad dressing, mayonnaise, imitation, soybean",232.0,232.0,0.0,False,False
+2710206,Russian dressing,171005,"Salad dressing, russian dressing",355.0,355.0,0.0,False,False
+2710207,Mayonnaise-type salad dressing,171403,"Salad dressing, mayonnaise type, regular, with salt",250.0,250.0,0.0,False,False
+2710208,Avocado dressing,169057,"Salad dressing, green goddess, regular",427.0,427.0,0.0,False,True
+2710210,Poppy seed dressing,171044,"Salad dressing, poppyseed, creamy",399.0,399.0,0.0,False,True
+2710211,Sesame dressing,171006,"Salad dressing, sesame seed dressing, regular",443.0,443.0,0.0,False,False
+2710212,Ranch dressing,173592,"Salad dressing, ranch dressing, regular",430.0,430.0,0.0,False,True
+2710213,Thousand Island dressing,171402,"Salad dressing, thousand island, commercial, regular",379.0,379.0,0.0,False,True
+2710215,"Salad dressing, light, NFS",167684,"Creamy dressing, made with sour cream and/or buttermilk and oil, reduced calorie",160.0,160.0,0.0,False,True
+2710218,"French or Catalina dressing, light",171404,"Salad dressing, french dressing, reduced fat",222.0,222.0,0.0,False,False
+2710219,"Caesar dressing, light",169877,"Salad dressing, caesar, low calorie",110.0,110.0,0.0,False,False
+2710220,"Mayonnaise, light",173594,"Salad dressing, mayonnaise, light",238.0,238.0,0.0,False,True
+2710221,"Mayonnaise, reduced fat,  with olive oil",171443,"Mayonnaise, reduced fat, with olive oil",361.0,361.0,0.0,False,True
+2710222,"Mayonnaise-type salad dressing, light",171444,"Salad dressing, mayonnaise-type, light",158.0,158.0,0.0,False,True
+2710223,"Honey mustard dressing, light",171034,"Salad dressing, honey mustard dressing, reduced calorie",207.0,207.0,0.0,False,True
+2710224,"Italian dressing, light",171405,"Salad dressing, italian dressing, commercial, reduced fat",102.0,102.0,0.0,False,True
+2710225,"Ranch dressing, light",167684,"Creamy dressing, made with sour cream and/or buttermilk and oil, reduced calorie",160.0,160.0,0.0,False,True
+2710226,"Sesame dressing, light",171405,"Salad dressing, italian dressing, commercial, reduced fat",102.0,102.0,0.0,False,True
+2710227,"Thousand Island dressing, light",171008,"Salad dressing, thousand island dressing, reduced fat",195.0,195.0,0.0,False,False
+2710229,"Blue or roquefort cheese dressing, fat free",167699,"Salad dressing, blue or roquefort cheese dressing, fat-free",115.0,115.0,0.0,False,False
+2710230,"Caesar dressing, fat free",171045,"Salad dressing, caesar, fat-free",131.0,131.0,0.0,False,True
+2710232,"French or Catalina dressing, fat free",171420,"Salad dressing, french dressing, fat-free",132.0,132.0,0.0,False,True
+2710233,"Honey mustard dressing, fat free",171046,"Dressing, honey mustard, fat-free",169.0,169.0,0.0,False,False
+2710234,"Italian dressing, fat free",173590,"Salad dressing, italian dressing, fat-free",47.0,47.0,0.0,False,True
+2710235,"Mayonnaise, fat free",171003,"Salad dressing, KRAFT Mayo Fat Free Mayonnaise Dressing",64.0,64.0,0.0,False,True
+2710236,"Ranch dressing, fat free",168099,"Creamy dressing, made with sour cream and/or buttermilk and oil, reduced calorie, fat-free",107.0,107.0,0.0,False,False
+2710237,"Salad dressing, fat free, NFS",168099,"Creamy dressing, made with sour cream and/or buttermilk and oil, reduced calorie, fat-free",107.0,107.0,0.0,False,False
+2710238,"Thousand Island dressing, fat free",172356,"Salad dressing, thousand island dressing, fat-free",132.0,132.0,0.0,False,True
+2710239,"Bacon, for use with vegetables",168322,"Pork, cured, bacon, pre-sliced, cooked, pan-fried",468.0,468.0,0.0,False,False
+2710240,"Ham, for use with vegetables",169148,"Pork, cured, ham -- water added, whole, boneless, separable lean only, heated, roasted",117.0,117.0,0.0,False,True
+2710241,"Beef, for use with vegetables",171203,"Beef, chuck for stew, separable lean and fat, all grades, cooked, braised",191.0,191.0,0.0,False,True
+2710257,"Sugar, NFS",169655,"Sugars, granulated",387.0,401.0,3.6,False,True
+2710258,"Sugar, white, granulated or lump",169655,"Sugars, granulated",387.0,401.0,3.6,False,True
+2710259,"Sugar, white, confectioner's, powdered",169656,"Sugars, powdered",389.0,389.0,0.0,False,False
+2710260,"Sugar, brown",168833,"Sugars, brown",380.0,380.0,0.0,False,False
+2710263,"Sugar substitute, sucralose, powder",170257,"Sweeteners, tabletop, sucralose, SPLENDA packets",336.0,336.0,0.0,False,False
+2710265,"Sugar substitute, stevia, liquid",169878,"Syrups, sugar free",51.0,51.0,0.0,False,True
+2710268,"Sugar substitute, liquid, NFS",169878,"Syrups, sugar free",51.0,51.0,0.0,False,True
+2710269,"Sugar substitute, saccharin, powder",169072,"Sweeteners, tabletop, saccharin (sodium saccharin)",360.0,360.0,0.0,False,True
+2710271,"Sugar substitute, aspartame, powder",169657,"Sweeteners, tabletop, aspartame, EQUAL, packets",365.0,365.0,0.0,False,True
+2710273,Pancake syrup,168838,"Syrups, table blends, pancake, with 2% maple",265.0,265.0,0.0,False,False
+2710274,Corn syrup,168837,"Syrups, corn, light",283.0,283.0,0.0,False,False
+2710275,Blueberry syrup,167953,Fruit syrup,341.0,341.0,0.0,False,True
+2710276,Chocolate syrup,170681,"Syrup, NESTLE, chocolate",269.0,269.0,0.0,False,True
+2710277,"Chocolate syrup, light",168834,"Syrups, chocolate, HERSHEY'S Genuine Chocolate Flavored Lite Syrup",153.0,153.0,0.0,False,True
+2710279,Strawberry drink syrup,167957,"Syrup, fruit flavored",261.0,261.0,0.0,False,True
+2710280,"Pancake syrup, light",169577,"Syrups, table blends, pancake, reduced-calorie",165.0,165.0,0.0,False,False
+2710281,Honey,169640,Honey,304.0,304.0,0.0,False,False
+2710282,Agave liquid sweetener,170277,"Sweetener, syrup, agave",310.0,310.0,0.0,False,True
+2710283,Molasses,168820,Molasses,290.0,290.0,0.0,False,False
+2710284,"Topping, butterscotch or caramel",168841,"Toppings, butterscotch or caramel",216.0,216.0,0.0,False,False
+2710285,"Topping, chocolate",168835,"Syrups, chocolate, fudge-type",350.0,350.0,0.0,False,True
+2710286,"Topping, fruit",168758,"Toppings, strawberry",254.0,254.0,0.0,False,False
+2710287,"Topping, marshmallow",169664,"Toppings, marshmallow cream",322.0,322.0,0.0,False,True
+2710288,"Topping, nuts and syrup",169666,"Toppings, nuts in syrup",448.0,448.0,0.0,False,True
+2710289,Chocolate hazelnut spread,168000,Chocolate-flavored hazelnut spread,539.0,539.0,0.0,False,True
+2710290,"Icing, chocolate",168795,"Frostings, chocolate, creamy, ready-to-eat",397.0,397.0,0.0,False,False
+2710291,"Icing, white",169620,"Frostings, vanilla, creamy, ready-to-eat",418.0,418.0,0.0,False,True
+2710293,"Caramel dip, light",168841,"Toppings, butterscotch or caramel",216.0,216.0,0.0,False,False
+2710296,Sweet and sour sauce,174066,"Sauce, sweet and sour, ready-to-serve",154.0,154.0,0.0,False,True
+2710298,Duck sauce,171823,"Sauce, duck, ready-to-serve",245.0,245.0,0.0,False,True
+2710300,Jelly,169642,Jellies,266.0,266.0,0.0,False,False
+2710301,Jam,169641,Jams and preserves,278.0,278.0,0.0,False,True
+2710302,Fruit butter,168816,"Fruit butters, apple",173.0,173.0,0.0,False,True
+2710303,Marmalade,168819,"Marmalade, orange",246.0,246.0,0.0,False,False
+2710304,"Jam or jelly, sugar free",169879,"Jellies, no sugar (with sodium saccharin), any flavors",121.0,121.0,0.0,False,True
+2710305,"Jam or jelly, reduced sugar",167706,"Jams, preserves, marmalade, reduced sugar",151.0,151.0,0.0,False,True
+2710306,"Jam or jelly, fruit juice sweetened",170280,"Jams, preserves, marmalades, sweetened with fruit juice",212.0,212.0,0.0,False,True
+2710310,Gelatin dessert,169596,"Gelatin desserts, dry mix, prepared with water",60.0,60.0,0.0,False,False
+2710313,"Gelatin dessert, sugar free",169598,"Gelatin desserts, dry mix, reduced calorie, with aspartame, prepared with water",20.0,20.0,0.0,False,True
+2710317,Italian Ice,169638,"Frozen novelties, ice type, lime",128.0,128.0,0.0,False,False
+2710318,"Italian Ice, no sugar added",168132,"Frozen novelties, ice type, pop, with low calorie sweetener",24.0,24.0,0.0,False,True
+2710319,"Popsicle, NFS",168813,"Frozen novelties, ice type, pop",79.0,79.0,0.0,False,True
+2710320,Popsicle,168813,"Frozen novelties, ice type, pop",79.0,79.0,0.0,False,True
+2710321,"Popsicle, no sugar added",168132,"Frozen novelties, ice type, pop, with low calorie sweetener",24.0,24.0,0.0,False,True
+2710322,Freezer pop,168813,"Frozen novelties, ice type, pop",79.0,79.0,0.0,False,True
+2710323,Snow cone,169638,"Frozen novelties, ice type, lime",128.0,128.0,0.0,False,False
+2710324,"Snow cone, no sugar added",168132,"Frozen novelties, ice type, pop, with low calorie sweetener",24.0,24.0,0.0,False,True
+2710328,Chocolate candy,167587,"Candies, milk chocolate",535.0,535.0,0.0,False,True
+2710331,Chocolate candy with cereal,168755,"Candies, milk chocolate, with rice cereal",511.0,511.0,0.0,False,False
+2710333,Chocolate chips,167976,"Candies, semisweet chocolate",480.0,480.0,0.0,False,False
+2710336,Dark chocolate candy,170274,"Candies, chocolate, dark, NFS (45-59% cacao solids 90%; 60-69% cacao solids 5%; 70-85% cacao solids 5%)",550.0,550.0,0.0,False,True
+2710339,White chocolate candy,167571,"Candies, white chocolate",539.0,539.0,0.0,False,False
+2710344,"Chocolate candy, cream filled",167978,"Candies, sweet chocolate coated fondant",366.0,366.0,0.0,False,False
+2710348,Chocolate candy with dried fruit,169576,"Candies, milk chocolate coated raisins",390.0,390.0,0.0,False,False
+2710349,"Chocolate candy, sugar free",169881,"Candies, chocolate covered, low sugar or low calorie",590.0,590.0,0.0,False,True
+2710352,"Candy, licorice",167989,"Candies, gumdrops, starch jelly pieces",396.0,396.0,0.0,False,True
+2710353,"Candy, marshmallow",167995,"Candies, marshmallows",318.0,318.0,0.0,False,False
+2710357,"Candy, peanut brittle",169586,"Candies, peanut brittle, prepared-from-recipe",486.0,486.0,0.0,False,True
+2710359,"Candy, gummy",167989,"Candies, gumdrops, starch jelly pieces",396.0,396.0,0.0,False,True
+2710360,"Candy, hard",167990,"Candies, hard",394.0,394.0,0.0,False,True
+2710361,"Candy, lollipop",167990,"Candies, hard",394.0,394.0,0.0,False,True
+2710363,"Candy, cotton",169655,"Sugars, granulated",387.0,401.0,3.6,False,True
+2710365,"Chocolate candy, candy shell",169583,"Candies, MARS SNACKFOOD US, M&M's Milk Chocolate Candies",492.0,492.0,0.0,False,True
+2710367,"Candy, fruit snacks",167541,"Snacks, fruit leather, rolls",371.0,371.0,0.0,False,True
+2710368,"Candy, fruit leather",167541,"Snacks, fruit leather, rolls",371.0,371.0,0.0,False,True
+2710370,"Candy, non chocolate, sugar free",169880,"Candies, hard, dietetic or low calorie (sorbitol)",394.0,394.0,0.0,False,True
+2710371,Chewing gum,168771,Chewing gum,360.0,360.0,0.0,False,False
+2710372,"Chewing gum, sugar free",169882,"Chewing gum, sugarless",268.0,268.0,0.0,False,False
+2710373,"Coffee, NS as to type",171890,"Beverages, coffee, brewed, prepared with tap water",1.0,1.0,0.0,False,True
+2710374,"Coffee, NS as to brewed or instant",171890,"Beverages, coffee, brewed, prepared with tap water",1.0,1.0,0.0,False,True
+2710375,"Coffee, brewed",171890,"Beverages, coffee, brewed, prepared with tap water",1.0,1.0,0.0,False,True
+2710378,"Coffee, espresso",171891,"Beverages, coffee, brewed, espresso, restaurant-prepared",9.0,9.0,0.0,False,True
+2710379,"Coffee, espresso, decaffeinated",174125,"Beverages, coffee, brewed, espresso, restaurant-prepared, decaffeinated",9.0,9.0,0.0,False,True
+2710380,"Coffee, brewed, flavored",171890,"Beverages, coffee, brewed, prepared with tap water",1.0,1.0,0.0,False,True
+2710470,"Coffee and chicory, brewed",171890,"Beverages, coffee, brewed, prepared with tap water",1.0,1.0,0.0,False,True
+2710478,"Coffee, bottled/canned",171880,"Beverages, coffee, ready to drink, milk based, sweetened",71.0,71.0,0.0,False,True
+2710480,"Coffee, instant, not reconstituted",171893,"Beverages, coffee, instant, regular, powder",353.0,353.0,0.0,False,False
+2710481,"Coffee, instant, decaffeinated, not reconstituted",174133,"Beverages, coffee, instant, decaffeinated, powder",351.0,351.0,0.0,False,True
+2710484,"Coffee, instant, decaffeinated, pre-lightened and pre-sweetened with sugar, not reconstituted",174154,"Beverages, coffee, instant, vanilla, sweetened, decaffeinated, with non dairy creamer",465.0,465.0,0.0,False,True
+2710486,Coffee substitute,174139,"Beverages, coffee substitute, cereal grain beverage, prepared with water",6.0,6.0,0.0,False,True
+2710488,"Tea, hot, leaf, black",173227,"Beverages, tea, black, brewed, prepared with tap water",1.0,1.0,0.0,False,True
+2710489,"Tea, hot, leaf, black, decaffeinated",174871,"Beverages, tea, black, brewed, prepared with tap water, decaffeinated",1.0,1.0,0.0,False,True
+2710490,"Tea, hot, leaf, green",171917,"Beverages, tea, green, brewed, regular",1.0,1.0,0.0,False,True
+2710492,"Tea, hot, leaf, oolong",174120,"Beverages, tea, Oolong, brewed",1.0,1.0,0.0,False,True
+2710496,"Tea, iced, instant, black, pre-sweetened with low calorie sweetener",173231,"Beverages, tea, instant, lemon, diet",2.0,2.0,0.0,False,True
+2710500,"Tea, iced, instant, green, pre-sweetened with sugar",174128,"Beverages, tea, green, ready-to-drink, sweetened",27.0,27.0,0.0,False,True
+2710501,"Tea, iced, instant, green, pre-sweetened with low calorie sweetener",171885,"Beverages, tea, green, ready-to-drink, diet",4.0,4.0,0.0,False,True
+2710502,"Tea, hot, herbal",173232,"Beverages, tea, herb, other than chamomile, brewed",1.0,1.0,0.0,False,True
+2710505,"Tea, hot, chamomile",174156,"Beverages, tea, herb, brewed, chamomile",1.0,1.0,0.0,False,True
+2710510,"Tea, iced, instant, black, unsweetened, dry",173230,"Beverages, tea, instant, unsweetened, powder",315.0,315.0,0.0,False,True
+2710511,"Tea, iced, instant, black, pre-sweetened, dry",175089,"Beverages, tea, instant, lemon, sweetened, powder",401.0,401.0,0.0,False,True
+2710517,"Tea, iced, brewed, black, unsweetened",173227,"Beverages, tea, black, brewed, prepared with tap water",1.0,1.0,0.0,False,True
+2710520,"Tea, iced, brewed, black, decaffeinated, unsweetened",174871,"Beverages, tea, black, brewed, prepared with tap water, decaffeinated",1.0,1.0,0.0,False,True
+2710523,"Tea, iced, brewed, green, unsweetened",171917,"Beverages, tea, green, brewed, regular",1.0,1.0,0.0,False,True
+2710527,"Tea, iced, bottled, black",171888,"Beverages, tea, black, ready-to-drink, lemon, sweetened",45.0,45.0,0.0,False,True
+2710528,"Tea, iced, bottled, black, decaffeinated",173212,"Beverages, tea, black, ready to drink, decaffeinated",38.0,38.0,0.0,False,False
+2710529,"Tea, iced, bottled, black, diet",171892,"Beverages, tea, black, ready-to-drink, lemon, diet",1.0,1.0,0.0,False,True
+2710532,"Tea, iced, bottled, black, decaffeinated, unsweetened",174871,"Beverages, tea, black, brewed, prepared with tap water, decaffeinated",1.0,1.0,0.0,False,True
+2710533,"Tea, iced, bottled, green",174128,"Beverages, tea, green, ready-to-drink, sweetened",27.0,27.0,0.0,False,True
+2710534,"Tea, iced, bottled, green, diet",171885,"Beverages, tea, green, ready-to-drink, diet",4.0,4.0,0.0,False,True
+2710536,"Soft drink, NFS",174852,"Beverages, carbonated, cola, regular",42.0,42.0,0.0,False,False
+2710537,"Soft drink, NFS, diet",175099,"Beverages, carbonated, low calorie, cola or pepper-type, with aspartame, contains caffeine",2.0,2.0,0.0,False,True
+2710538,"Water, tonic",171869,"Beverages, carbonated, tonic water",34.0,34.0,0.0,False,True
+2710541,"Soft drink, cola",174852,"Beverages, carbonated, cola, regular",42.0,42.0,0.0,False,False
+2710542,"Soft drink, cola, diet",175099,"Beverages, carbonated, low calorie, cola or pepper-type, with aspartame, contains caffeine",2.0,2.0,0.0,False,True
+2710543,"Soft drink, cola, decaffeinated",174851,"Beverages, carbonated, cola, without caffeine",41.0,41.0,0.0,False,True
+2710544,"Soft drink, cola, decaffeinated, diet",174850,"Beverages, carbonated, low calorie, cola or pepper-type, with aspartame, without caffeine",1.0,1.0,0.0,False,True
+2710545,"Soft drink, pepper type",174852,"Beverages, carbonated, cola, regular",42.0,42.0,0.0,False,False
+2710546,"Soft drink, pepper type, diet",175099,"Beverages, carbonated, low calorie, cola or pepper-type, with aspartame, contains caffeine",2.0,2.0,0.0,False,True
+2710547,"Soft drink, pepper type, decaffeinated",174851,"Beverages, carbonated, cola, without caffeine",41.0,41.0,0.0,False,True
+2710548,"Soft drink, pepper type, decaffeinated, diet",174850,"Beverages, carbonated, low calorie, cola or pepper-type, with aspartame, without caffeine",1.0,1.0,0.0,False,True
+2710549,"Soft drink, cream soda",173199,"Carbonated beverage, cream soda",51.0,51.0,0.0,False,False
+2710551,"Soft drink, fruit flavored, caffeine free",173206,"Beverages, carbonated, SPRITE, lemon-lime, without caffeine",40.0,40.0,0.0,False,True
+2710553,"Soft drink, fruit flavored, caffeine containing",174828,"Beverages, yellow green colored citrus soft drink with caffeine",49.0,49.0,0.0,False,False
+2710555,"Soft drink, ginger ale",174846,"Beverages, carbonated, ginger ale",34.0,34.0,0.0,False,True
+2710557,"Soft drink, root beer",171871,"Beverages, carbonated, root beer",41.0,41.0,0.0,False,True
+2710559,"Soft drink, chocolate flavored",171921,"Carbonated beverage, chocolate-flavored soda",42.0,42.0,0.0,False,True
+2710560,"Soft drink, chocolate flavored, diet",175099,"Beverages, carbonated, low calorie, cola or pepper-type, with aspartame, contains caffeine",2.0,2.0,0.0,False,True
+2710561,"Soft drink, cola, fruit or vanilla flavored",174852,"Beverages, carbonated, cola, regular",42.0,42.0,0.0,False,False
+2710562,"Soft drink, cola, chocolate flavored",174852,"Beverages, carbonated, cola, regular",42.0,42.0,0.0,False,False
+2710563,"Soft drink, cola, fruit or vanilla flavored, diet",175099,"Beverages, carbonated, low calorie, cola or pepper-type, with aspartame, contains caffeine",2.0,2.0,0.0,False,True
+2710564,"Soft drink, cola, chocolate flavored, diet",175099,"Beverages, carbonated, low calorie, cola or pepper-type, with aspartame, contains caffeine",2.0,2.0,0.0,False,True
+2710567,Fruit juice drink,171915,"Beverages, Tropical Punch, ready-to-drink",10.0,10.0,0.0,False,True
+2710570,"Lemonade, fruit juice drink",171884,"Beverages, The COCA-COLA company, Minute Maid, Lemonade",46.0,46.0,0.0,False,False
+2710572,"Lemonade, frozen concentrate, not reconstituted",173216,"Lemonade, frozen concentrate, white",196.0,196.0,0.0,False,False
+2710573,Fruit flavored drink,174179,"Beverages, Fruit flavored drink, less than 3% juice, not fortified with vitamin C",64.0,64.0,0.0,False,True
+2710575,"Margarita mix, nonalcoholic",174811,"Beverages, Whiskey sour mix, bottled",87.0,87.0,0.0,False,True
+2710578,"Fruit flavored drink, with high vitamin C",174180,"Beverages, Fruit flavored drink containing less than 3% fruit juice, with high vitamin C",27.0,27.0,0.0,False,True
+2710579,"Cranberry juice drink, with high vitamin C",171903,"Cranberry juice cocktail, bottled",54.0,54.0,0.0,False,True
+2710580,"Fruit juice drink, with high vitamin C",171947,"Beverages, fruit juice drink, greater than 3% juice, high vitamin C",46.0,46.0,0.0,False,True
+2710581,"Vegetable and fruit juice drink, with high vitamin C",173197,"Beverages, Mixed vegetable and fruit juice drink, with added nutrients",29.0,29.0,0.0,False,True
+2710582,Fruit juice drink (Sunny D),171945,"Beverages, fruit juice drink, greater than 3% fruit juice, high vitamin C and added thiamin",54.0,54.0,0.0,False,True
+2710585,"Fruit juice drink, with high vitamin C, light",168123,"Beverages, cranberry-apple juice drink, low calorie, with vitamin C added",19.0,19.0,0.0,False,True
+2710586,"Fruit juice drink, light",174176,"Beverages, fruit juice drink, reduced sugar, with vitamin E added",39.0,39.0,0.0,False,False
+2710588,"Cranberry juice drink, with high vitamin C, light",168123,"Beverages, cranberry-apple juice drink, low calorie, with vitamin C added",19.0,19.0,0.0,False,True
+2710590,"Orange juice beverage, 40-50% juice, light",173178,"Beverages, Orange juice, light, No pulp",21.0,21.0,0.0,False,False
+2710591,"Apple juice beverage, 40-50% juice, light",174112,"Beverages, Apple juice drink, light, fortified with vitamin C",22.0,22.0,0.0,False,True
+2710592,"Lemonade, fruit juice drink, light",171878,"Beverages, Lemonade fruit juice drink light, fortified with vitamin E and C",21.0,21.0,0.0,False,True
+2710594,"Vegetable and fruit juice drink, with high vitamin C, diet",174173,"Beverages, Vegetable and fruit juice drink, reduced calorie, with low-calorie sweetener, added vitamin C",4.0,4.0,0.0,False,True
+2710595,"Vegetable and fruit juice drink, with high vitamin C, light",174173,"Beverages, Vegetable and fruit juice drink, reduced calorie, with low-calorie sweetener, added vitamin C",4.0,4.0,0.0,False,True
+2710600,Fruit juice drink (Capri Sun),174176,"Beverages, fruit juice drink, reduced sugar, with vitamin E added",39.0,39.0,0.0,False,False
+2710601,"Fruit juice drink, added calcium (Sunny D)",175105,"Beverages, orange breakfast drink, ready-to-drink, with added nutrients",53.0,53.0,0.0,False,True
+2710609,"Wine, nonalcoholic",174157,"Beverages, Wine, non-alcoholic",6.0,6.0,0.0,False,True
+2710610,"Beer, nonalcoholic",174863,"Malt beverage, includes non-alcoholic beer",37.0,37.0,0.0,False,True
+2710612,"Fruit flavored drink, with high vitamin C, powdered, not reconstituted",173235,"Beverages, orange-flavor drink, breakfast type, powder",386.0,386.0,0.0,False,False
+2710613,"Fruit flavored drink, powdered, not reconstituted",174860,"Beverages, lemonade-flavor drink, powder",380.0,380.0,0.0,False,False
+2710614,"Fruit flavored drink, powdered, not reconstituted, diet",167681,"Beverages, fruit-flavored drink, dry powdered mix, low calorie, with aspartame",218.0,218.0,0.0,False,False
+2710615,"Sports drink, dry concentrate, not reconstituted",174860,"Beverages, lemonade-flavor drink, powder",380.0,380.0,0.0,False,False
+2710616,Beer,168746,"Alcoholic beverage, beer, regular, all",43.0,43.0,0.0,False,True
+2710617,"Beer, light",168749,"Alcoholic beverage, beer, light",29.0,29.0,0.0,False,True
+2710618,"Beer, higher alcohol",171906,"Alcoholic beverages, beer, higher alcohol",58.0,58.0,0.0,False,True
+2710619,"Alcoholic malt beverage, sweetened",174141,"Alcoholic beverage, malt beer, hard lemonade",68.0,68.0,0.0,False,True
+2710620,Alcoholic malt beverage,171906,"Alcoholic beverages, beer, higher alcohol",58.0,58.0,0.0,False,True
+2710621,Hard cider,174146,"Beverages, AMBER, hard cider",56.0,56.0,0.0,False,False
+2710625,"Liqueur, coffee flavored",175097,"Alcoholic beverage, liqueur, coffee, 53 proof",336.0,336.0,0.0,False,False
+2710688,"Wine, red",173190,"Alcoholic beverage, wine, table, red",85.0,85.0,0.0,False,True
+2710689,"Wine, white",174837,"Alcoholic beverage, wine, table, white",82.0,82.0,0.0,False,True
+2710690,"Wine, rose",171908,"Alcoholic beverages, wine, rose",83.0,83.0,0.0,False,True
+2710691,"Wine, rice",167723,"Alcoholic beverage, rice (sake)",134.0,134.0,0.0,False,True
+2710692,"Wine, dessert, sweet",173176,"Alcoholic beverage, wine, dessert, sweet",160.0,160.0,0.0,False,False
+2710693,"Wine, light",169071,"Alcoholic beverage, wine, light",49.0,49.0,0.0,False,True
+2710694,Wine cooler,174141,"Alcoholic beverage, malt beer, hard lemonade",68.0,68.0,0.0,False,True
+2710699,Brandy,174815,"Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,231.0,0.0,False,False
+2710700,Whiskey,174815,"Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,231.0,0.0,False,False
+2710701,Scotch,174815,"Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,231.0,0.0,False,False
+2710702,Gin,174815,"Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,231.0,0.0,False,False
+2710703,Rum,174815,"Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,231.0,0.0,False,False
+2710704,Vodka,174815,"Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,231.0,0.0,False,False
+2710705,Tequila,174815,"Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,231.0,0.0,False,False
+2710709,"Water, non-carbonated, flavored",171926,"Water, non-carbonated, bottles, natural fruit flavors, sweetened with low calorie sweetener",1.0,1.0,0.0,False,True
+2710710,"Water beverage, fruit flavored",171940,"Water, with corn syrup and/or sugar and low calorie sweetener, fruit flavored",18.0,18.0,0.0,False,True
+2710711,"Water, enhanced, regular",174161,"Beverages, Water with added vitamins and minerals, bottles, sweetened, assorted fruit flavors",22.0,22.0,0.0,False,True
+2710714,"Nutritional drink or shake, ready-to-drink (Boost)",171873,"Beverages, chocolate drink, milk and soy based, ready to drink, fortified",101.0,101.0,0.0,False,True
+2710715,"Nutritional drink or shake, ready-to-drink (Boost Plus)",173169,"Beverages, NESTLE, Boost plus, nutritional drink, ready-to-drink",138.0,138.0,0.0,False,True
+2710717,"Nutritional drink or shake, ready-to-drink (Ensure)",174823,"Beverages, ABBOTT, ENSURE, Nutritional Shake, Ready-to-Drink",105.0,105.0,0.0,False,True
+2710718,"Nutritional drink or shake, ready-to-drink (Ensure Plus)",167727,"Beverages, ABBOTT, ENSURE PLUS, ready-to-drink",141.0,141.0,0.0,False,True
+2710719,"Nutritional drink or shake, ready-to-drink, sugar free (Glucerna)",170892,"Nutritional supplement for people with diabetes, liquid",88.0,88.0,0.0,False,False
+2710720,"Nutritional drink or shake, ready-to-drink (Muscle Milk)",174814,"Beverages, CYTOSPORT, Muscle Milk, ready-to-drink",52.0,52.0,0.0,False,True
+2710722,"Nutritional drink or shake, ready-to-drink (Slim Fast)",173171,"Beverages, UNILEVER, SLIMFAST, meal replacement, regular, ready-to-drink,  3-2-1 Plan",57.0,57.0,0.0,False,False
+2710723,"Nutritional drink or shake, ready-to-drink, sugar free (Slim Fast)",173171,"Beverages, UNILEVER, SLIMFAST, meal replacement, regular, ready-to-drink,  3-2-1 Plan",57.0,57.0,0.0,False,False
+2710724,"Nutritional drink or shake, high protein, ready-to-drink (Slim Fast)",173170,"Beverages, SLIMFAST, Meal replacement,  High Protein Shake, Ready-To-Drink, 3-2-1 plan",61.0,61.0,0.0,False,True
+2710725,"Nutritional drink or shake, ready-to-drink, NFS",174823,"Beverages, ABBOTT, ENSURE, Nutritional Shake, Ready-to-Drink",105.0,105.0,0.0,False,True
+2710726,"Nutritional drink or shake, high protein, ready-to-drink, NFS",173170,"Beverages, SLIMFAST, Meal replacement,  High Protein Shake, Ready-To-Drink, 3-2-1 plan",61.0,61.0,0.0,False,True
+2710727,"Nutritional drink or shake, high protein, light, ready-to-drink, NFS",173169,"Beverages, NESTLE, Boost plus, nutritional drink, ready-to-drink",138.0,138.0,0.0,False,True
+2710728,"Nutritional drink or shake, liquid, soy-based",173169,"Beverages, NESTLE, Boost plus, nutritional drink, ready-to-drink",138.0,138.0,0.0,False,True
+2710729,Nutritional powder mix (Carnation Instant Breakfast),169073,"Beverage, instant breakfast powder, chocolate, not reconstituted",353.0,353.0,0.0,False,False
+2710730,"Nutritional powder mix, sugar free (Carnation Instant Breakfast)",169897,"Beverage, instant breakfast powder, chocolate, sugar-free, not reconstituted",358.0,358.0,0.0,False,False
+2710731,Nutritional powder mix (EAS Whey Protein Powder),173167,"Beverages, ABBOTT, EAS whey protein powder",385.0,385.0,0.0,False,True
+2710732,Nutritional powder mix (EAS Soy Protein Powder),174813,"Beverages, ABBOTT, EAS soy protein powder",405.0,405.0,0.0,False,False
+2710733,"Nutritional powder mix, high protein (Herbalife)",174181,"Beverages, nutritional shake mix, high protein, powder",392.0,392.0,0.0,False,True
+2710734,Nutritional powder mix (Isopure),173177,"Beverages, Whey protein powder isolate",359.0,359.0,0.0,False,True
+2710735,Nutritional powder mix (Muscle Milk),173459,"Protein supplement, milk based, Muscle Milk, powder",411.0,411.0,0.0,False,True
+2710736,"Nutritional powder mix, light (Muscle Milk)",173460,"Protein supplement, milk based, Muscle Milk Light, powder",396.0,396.0,0.0,False,True
+2710737,Nutritional powder mix (Slim Fast),173172,"Beverages, UNILEVER, SLIMFAST Shake Mix, powder, 3-2-1 Plan",448.0,448.0,0.0,False,True
+2710738,"Nutritional powder mix, sugar free (Slim Fast)",173172,"Beverages, UNILEVER, SLIMFAST Shake Mix, powder, 3-2-1 Plan",448.0,448.0,0.0,False,True
+2710739,"Nutritional powder mix, high protein (Slim Fast)",173174,"Beverages, UNILEVER, SLIMFAST Shake Mix, high protein, whey powder, 3-2-1 Plan,",433.0,433.0,0.0,False,True
+2710740,"Nutritional powder mix, NFS",169073,"Beverage, instant breakfast powder, chocolate, not reconstituted",353.0,353.0,0.0,False,False
+2710741,"Nutritional powder mix, high protein, NFS",174181,"Beverages, nutritional shake mix, high protein, powder",392.0,392.0,0.0,False,True
+2710742,"Nutritional powder mix, whey based, NFS",173180,"Beverages, Protein powder whey based",352.0,352.0,0.0,False,True
+2710743,"Nutritional powder mix, protein, soy based, NFS",173181,"Beverages, Protein powder soy based",388.0,388.0,0.0,False,True
+2710744,"Nutritional powder mix, protein, light, NFS",173460,"Protein supplement, milk based, Muscle Milk Light, powder",396.0,396.0,0.0,False,True
+2710745,"Nutritional powder mix, protein, NFS",173180,"Beverages, Protein powder whey based",352.0,352.0,0.0,False,True
+2710746,Energy drink (Full Throttle),174172,"Beverages, Energy drink, FULL THROTTLE",46.0,46.0,0.0,False,False
+2710747,Energy drink (Monster),171935,"Beverages, Energy Drink, Monster, fortified with vitamins C, B2, B3, B6, B12",47.0,47.0,0.0,False,True
+2710748,Energy drink (Mountain Dew AMP),174171,"Beverages, Energy drink, AMP",46.0,46.0,0.0,False,False
+2710749,Energy drink (No Fear),174821,"Beverages, Energy Drink with carbonated water and high fructose corn syrup",62.0,62.0,0.0,False,True
+2710750,Energy drink (No Fear Motherload),174821,"Beverages, Energy Drink with carbonated water and high fructose corn syrup",62.0,62.0,0.0,False,True
+2710751,Energy drink (NOS),173165,"Beverages, THE COCA-COLA COMPANY, NOS energy drink, Original, grape, loaded cherry, charged citrus, fortified with vitamins B6 and B12",44.0,44.0,0.0,False,True
+2710752,Energy drink (Red Bull),173210,"Beverages, Energy drink, RED BULL",43.0,43.0,0.0,False,True
+2710753,Energy drink (Rockstar),171937,"Beverages, Energy drink, ROCKSTAR",58.0,58.0,0.0,False,False
+2710754,Energy drink (SoBe Energize Energy Juice Drink),174108,"Beverages,  Energy drink, Citrus",45.0,45.0,0.0,False,True
+2710755,Energy drink (Vault),171943,"Beverages, Energy drink, VAULT, citrus flavor",49.0,49.0,0.0,False,False
+2710756,Energy Drink,173210,"Beverages, Energy drink, RED BULL",43.0,43.0,0.0,False,True
+2710757,"Energy drink, low calorie (Monster)",173162,"Beverages, MONSTER energy drink, low carb",5.0,5.0,0.0,False,True
+2710758,"Energy drink, sugar free (Monster)",173162,"Beverages, MONSTER energy drink, low carb",5.0,5.0,0.0,False,True
+2710759,"Energy drink, sugar free (Mountain Dew AMP)",171936,"Beverages, Energy drink, AMP, sugar free",2.0,2.0,0.0,False,False
+2710760,"Energy drink, sugar free (No Fear)",174822,"Beverages, Energy Drink, sugar free",4.0,4.0,0.0,False,True
+2710761,"Energy drink, sugar-free (NOS)",174809,"Beverages, THE COCA-COLA COMPANY, NOS Zero, energy drink, sugar-free with guarana, fortified with vitamins B6 and B12",4.0,4.0,0.0,False,True
+2710762,Energy drink (Ocean Spray Cran-Energy Juice Drink),174816,"Beverages, OCEAN SPRAY, Cran-Energy, Cranberry Energy Juice Drink",15.0,15.0,0.0,False,True
+2710763,"Energy drink, sugar-free (Red Bull)",171870,"Beverages, Energy drink, RED BULL, sugar free, with added caffeine, niacin, pantothenic acid, vitamins B6 and B12",5.0,5.0,0.0,False,True
+2710764,"Energy drink, sugar free (Rockstar)",171938,"Beverages, Energy drink, ROCKSTAR, sugar free",4.0,4.0,0.0,False,True
+2710765,"Energy drink, sugar free (Vault)",174177,"Beverages, Energy drink, VAULT Zero, sugar-free, citrus flavor",1.0,1.0,0.0,False,False
+2710766,Energy drink (XS),171870,"Beverages, Energy drink, RED BULL, sugar free, with added caffeine, niacin, pantothenic acid, vitamins B6 and B12",5.0,5.0,0.0,False,True
+2710767,Energy drink (XS Gold Plus),171870,"Beverages, Energy drink, RED BULL, sugar free, with added caffeine, niacin, pantothenic acid, vitamins B6 and B12",5.0,5.0,0.0,False,True
+2710769,Sports drink (Gatorade G),173660,"Beverages, PEPSICO QUAKER, Gatorade, G performance O 2, ready-to-drink.",26.0,26.0,0.0,False,True
+2710770,Sports drink (Powerade),175108,"Beverages, COCA-COLA, POWERADE, lemon-lime flavored, ready-to-drink",32.0,32.0,0.0,False,True
+2710771,"Sports drink, NFS",173660,"Beverages, PEPSICO QUAKER, Gatorade, G performance O 2, ready-to-drink.",26.0,26.0,0.0,False,True
+2710772,"Sports drink, low calorie (Gatorade G2)",174178,"Beverages, PEPSICO QUAKER, Gatorade G2, low calorie",8.0,8.0,0.0,False,True
+2710774,"Sports drink, low calorie",174178,"Beverages, PEPSICO QUAKER, Gatorade G2, low calorie",8.0,8.0,0.0,False,True
+2710775,"Fluid replacement, electrolyte solution",169883,"Fluid replacement, electrolyte solution (include PEDIALYTE)",10.0,10.0,0.0,False,True
+2710777,"Fruit juice, acai blend",173175,"Beverages, Acai berry drink, fortified",62.0,62.0,0.0,False,True
+2710791,"Spinach, cooked, as ingredient",168462,"Spinach, mature",23.0,33.0,43.5,True,True
+2710792,"Broccoli, cooked, as ingredient",170379,"Broccoli, raw",34.0,41.0,20.6,True,True
+2710793,"Carrots, cooked, as ingredient",170393,"Carrots, mature, raw",41.0,50.0,22.0,True,True
+2710795,"Tomatoes, cooked, as ingredient",170457,"Tomatoes, red, ripe, raw, year round average",18.0,22.0,22.2,True,False
+2710796,"Onions, cooked, as ingredient",170000,"Onions, raw",40.0,47.0,17.5,True,False
+2710798,"Green pepper, cooked, as ingredient",170427,"Peppers, bell, green, raw",20.0,25.0,25.0,True,True
+2710799,"Red pepper, cooked, as ingredient",170108,"Peppers, bell, red, raw",26.0,33.0,26.9,True,True
+2710800,"Cabbage, cooked, as ingredient",169975,"Cabbage, green, raw",25.0,32.0,28.0,True,True
+2710801,"Cauliflower, cooked, as ingredient",169986,"Cauliflower, raw",25.0,26.0,4.0,True,False
+2710802,"Eggplant, cooked, as ingredient",169228,"Eggplant, raw",25.0,27.0,8.0,True,False
+2710803,"Green beans, cooked, as ingredient",169961,"Beans, snap, green, raw",31.0,42.0,35.5,True,True
+2710805,"Celery, cooked, as ingredient",169988,"Celery, raw",14.0,18.0,28.6,True,True
